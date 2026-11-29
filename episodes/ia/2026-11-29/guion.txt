@@ -1,0 +1,105 @@
+## Titulares
+Lucía: Buen día, hoy es domingo veintinueve de noviembre y esto es Radar IA.
+Martín: Buen día. Hoy hay seguridad, recortes, agentes que salen de compras y un consejo para hacer gráficos.
+Lucía: Arranquemos por lo más pesado. Microsoft publicó un informe sobre ARTEX.
+Martín: ¿Qué es ARTEX?
+Lucía: Un framework de pentesting con IA que salió en julio. Coordina agentes de IA que corren herramientas como Nmap casi sin supervisión, y los atacantes le suman otras como Sqlmap o Metasploit.
+Martín: O sea, una herramienta de pruebas de seguridad que se maneja sola.
+Lucía: Exacto. Y según Microsoft ya la usan grupos estatales y criminales, como Salt Typhoon, Onyx Sleet o Storm cero nueve cuatro cero.
+Martín: ¿Y trae técnicas nuevas?
+Lucía: No, y eso es lo interesante. No inventa nada. Lo que cambia es la velocidad: pasa del reconocimiento al acceso privilegiado en minutos.
+Martín: Para mí es la noticia del día, justamente porque no tiene nada de ciencia ficción. Son los ataques de siempre, pero sin una persona frenando entre paso y paso.
+Lucía: Microsoft recomienda detección por comportamiento y reducir la exposición. El link está en las notas.
+Martín: Y se conecta con algo que contamos el martes: OpenAI y Cisco presentaron Shirudo, un runtime abierto para proteger servidores Linux mientras se prepara el parche.
+Lucía: Defensas automáticas contra ataques automáticos. Ese parece ser el partido.
+Martín: Segunda. SAP planea recortar al menos diez mil puestos mientras pivotea a IA.
+Lucía: ¿Cuánto es eso sobre el total?
+Martín: Cerca del nueve por ciento de una plantilla de más de ciento diez mil. Sobre todo en desarrollo, ingeniería y ventas.
+Lucía: ¿Quién lo dice?
+Martín: Bloomberg, citado por The Decoder. Ojo: la cifra no es final y SAP no hizo comentarios.
+Lucía: Entonces es un "se dice que", con buena fuente pero sin confirmar.
+Martín: Sí. Lo traemos porque muchas empresas medianas de la región corren SAP. Si el proveedor reordena todo alrededor de la IA, cambian el roadmap, el soporte y lo que se les pide a los consultores.
+Lucía: Tercera, y es de comercio. Human Security estima que el tráfico de agentes de IA a sitios de retail en Cyber Week va a ser unas ciento cincuenta veces el del año pasado.
+Martín: Ciento cincuenta veces suena enorme. ¿Qué miden?
+Lucía: Buena pregunta. Miden cargas de página, no compras.
+Martín: Ah, bueno, eso baja bastante el número.
+Lucía: Igual hay datos que llaman la atención. Muse, el agente de Meta, sería cerca del setenta por ciento de ese tráfico. Y las visitas a la página de pago serían unas ciento sesenta veces más.
+Martín: ¿Y compran?
+Lucía: Acá viene el freno: según otra firma, Human Forward, cerca de la mitad de los grandes retailers no deja que un agente complete la compra.
+Martín: Mi lectura es que el dato está inflado como titular, pero la pregunta es real. Si tenés una tienda online, tenés que decidir si dejás pasar a estos agentes o los bloqueás. Y cómo los separás en tu analítica.
+Lucía: Sale en BigGo Finance, con datos de Human Security.
+Martín: Cuarta. OpenAI unifica Chat y Work dentro de ChatGPT, con un solo medidor de uso.
+Lucía: ¿Ya está para todos?
+Martín: No. Lo empezaron a desplegar con un grupo chico de usuarios Pro. La extensión general es en diciembre.
+Lucía: ¿Y qué cambia para quien lo usa mucho?
+Martín: Instant sigue ilimitado. Pero los usuarios más intensivos podrían llegar antes al límite. Lo cuenta TechCrunch.
+Lucía: Y esto suma a lo que contamos ayer: OpenAI corrigió un error de facturación en GPT seis punto dos, y los límites se agotan hasta un cuarenta por ciento más rápido.
+Martín: Dos noticias seguidas en la misma dirección. Si pagás ChatGPT para tu equipo, conviene mirar cuánto te está rindiendo el plan este mes y el que viene.
+Lucía: Quinta, y es fea. Character AI está en quiebra y quiere subastar los historiales de chat de más de veintiún millones de cuentas.
+Martín: ¿Los chats privados?
+Lucía: Sí. De esas cuentas, unos dos millones cien mil son de menores. La subasta es el uno de diciembre.
+Martín: ¿Y nadie la frena?
+Lucía: Cuarenta y dos fiscales generales están intentando frenarla. Y la empresa había prometido no vender esos datos.
+Martín: Esto para mí es la lección más práctica de la semana. Cuando cargás datos en un proveedor de IA, la pregunta no es solo qué hace hoy con ellos. Es qué pasa si quiebra.
+Lucía: Lo cuenta TechCrunch.
+Martín: Y la sexta es más tranquila. Simon Willison escribió que las ilustraciones generadas con código sirven más que las de los modelos de imagen.
+Lucía: ¿Con código quiere decir SVG?
+Martín: SVG y otras imágenes definidas en código. Su argumento es que se pueden editar y no tienen la deriva de los modelos de imagen.
+Lucía: ¿Lo probó?
+Martín: Armó un póster con Gemini cuatro Neon en varias rondas, y dice que verificó las cifras. Los modelos de imagen los deja para el fotorrealismo.
+Lucía: Me parece sensato. Un gráfico que podés abrir y corregir vale más que uno lindo que no podés tocar.
+
+## Para desarrolladores
+Martín: Vamos a lo que le cambia el día a quien programa o arma datos.
+Lucía: Para mí lo primero es ARTEX. Si exponés una API o un panel, asumí que alguien lo va a escanear en minutos, no en días.
+Martín: Y que el escaneo no se cansa. Lo que recomienda Microsoft es reducir exposición y mirar comportamiento.
+Lucía: En concreto: revisar qué tenés abierto a internet que no hace falta. Credenciales viejas. Cuentas sin segundo factor.
+Martín: Nada nuevo, pero ahora el atacante es más rápido que tu calendario de revisiones.
+Lucía: Lo segundo, la nota de Willison. Si generás gráficos para informes, pedile al modelo el código del gráfico, no la imagen.
+Martín: Y lo versionás en el repo como cualquier otro archivo. Si cambia un número, cambiás una línea.
+Lucía: Willison dice que verificó las cifras del suyo. Que esté en código no quiere decir que esté bien.
+Martín: Tercero, para quien maneja analítica de un comercio. El tráfico de agentes ensucia las métricas.
+Lucía: Si las visitas a la página de pago se multiplican y las ventas no, puede ser un agente mirando, no un cliente arrepentido.
+Martín: Conviene separar ese tráfico antes de sacar conclusiones de un embudo.
+Lucía: Y cuarto, lo de Character AI aplicado al código. Antes de mandar datos de clientes a una API, fijate qué dice el contrato sobre retención.
+Martín: El martes contamos que Claude Platform sumó Zero Data Retention en beta. Y unos días antes, que OpenRouter retiró proveedores y endpoints de retención cero tras un reporte de Dragos.
+Lucía: O sea, la retención es un tema que vuelve. Vale la pena tenerlo anotado en cada integración.
+
+## Oportunidades de consultoría
+Martín: Hoy no vamos con la pyme. Pensé en estudios y profesionales independientes. Un estudio contable o jurídico chico, por ejemplo.
+Lucía: ¿Por qué ellos?
+Martín: Porque juntan las dos noticias más fuertes del día. Manejan datos sensibles de clientes. Y casi nunca tienen a alguien mirando la seguridad.
+Lucía: ¿Cuál es el problema concreto?
+Martín: Que no saben qué tienen expuesto ni qué datos de clientes andan cargando en herramientas de IA. Con ataques que van de reconocimiento a acceso en minutos, eso pesa más.
+Lucía: ¿Y qué se automatiza?
+Martín: Dos cosas. Primero, un informe periódico de exposición: qué cuentas no tienen segundo factor, qué accesos hay desde lugares raros, qué servicios están abiertos a internet sin necesidad.
+Lucía: Eso sale de los registros del correo y de la nube que ya usan.
+Martín: Exacto. Segundo, un inventario simple de qué herramientas de IA usa el estudio y qué datos se cargan en cada una. Con lo que dice cada contrato sobre retención.
+Lucía: Lo de Character AI es el ejemplo perfecto para explicar por qué importa.
+Martín: ¿Qué haría falta?
+Lucía: Acceso de administrador a la consola del correo y de la nube. Una persona del estudio que sepa qué herramientas se usan. Y un informe que una persona no técnica pueda leer.
+Martín: Y aclararlo bien: es reducir exposición y ordenar, no garantizar que no los van a atacar. Nadie puede prometer eso.
+
+## Una cosa para probar hoy
+Lucía: La cosa para probar hoy sale de la nota de Willison. Un gráfico en SVG en menos de media hora.
+Martín: Contame el paso a paso.
+Lucía: Uno: elegí una tabla chica tuya. Diez o quince filas, por ejemplo ventas por mes.
+Martín: Datos que no sean sensibles, ya que venimos hablando de eso.
+Lucía: Bien ahí. Dos: pegala en el modelo que uses y pedile un gráfico de barras en SVG, con títulos y etiquetas. Que te devuelva solo el código.
+Martín: Tres: guardalo en un archivo con extensión punto svg y abrilo en el navegador.
+Lucía: Cuatro: revisá cada barra contra tu tabla. Ese es el paso que no hay que saltear.
+Martín: Cinco: cambiá un número a mano en el archivo, o pedile al modelo que cambie el color de una barra. Fijate que todo lo demás quede igual.
+Lucía: Eso es lo que Willison llama no tener deriva. Con un modelo de imagen, cada vuelta te cambia el dibujo entero.
+Martín: Y si te gusta, guardalo en el repo junto al informe.
+
+## Quedaron afuera
+Lucía: Antes de cerrar, lo que quedó afuera. Si quieren que sigamos alguno, avísennos.
+Martín: Primero, un hilo en Hacker News. Un fundador cuenta que Anthropic lo acusó de usar la API para destilar un modelo y le dio veinticuatro horas para probar lo contrario.
+Lucía: No entró porque es el testimonio de una sola parte y Anthropic no respondió.
+Martín: Segundo, un resumen semanal dice que OpenAI retira GPT cinco punto seis Sol y Terra el veintitrés de diciembre, y los GPT personalizados el once de diciembre.
+Lucía: Quedó afuera porque es fuente secundaria sin verificar. Y lo de los GPT personalizados sale de un comentario del autor.
+Martín: Tercero, el regulador de competencia británico dijo que la ley de consumo aplica a agentes personales como Muse. Meta cambió sus términos después de hablar con ellos.
+Lucía: Interesante, por el tema de Cyber Week, pero es regulación del Reino Unido con poco impacto directo en la región.
+Martín: Y cuarto, Hugging Face mostró un modelo que genera clips de video con sonido de diez segundos en unos veintidós segundos, sobre hardware de AWS.
+Lucía: Muy técnico y con poco impacto práctico para nosotros. Por eso no entró.
+Martín: Eso es todo por hoy. Gracias por escuchar Radar IA, nos escuchamos mañana.
