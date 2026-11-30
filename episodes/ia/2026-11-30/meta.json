@@ -1,0 +1,44 @@
+{
+  "title": "Radar IA, 30 de noviembre: agentes comprando en Black Friday, juguetes con chatbots prohibidos en Nueva York y el debate sobre Claude Code",
+  "summary": "Stripe reporta un récord de compras hechas por agentes en Black Friday, Nueva York prohíbe por cinco años los juguetes con chatbots y la CMA británica avisa que la ley de consumo aplica a agentes como Muse. Un estudio con 295 sesiones pone en duda que Claude sabotee código, Simon Willison habla de qué sigue valiendo en la ingeniería y Datasette suma gráficos. Con una idea de consultoría y algo para probar hoy.",
+  "stories": [
+    {
+      "title": "Stripe: récord de compras hechas por agentes de IA en Black Friday, hasta más de 10.000 USD por compra",
+      "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"
+    },
+    {
+      "title": "Nueva York prohíbe por cinco años los juguetes con chatbots de IA",
+      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot"
+    },
+    {
+      "title": "La CMA británica: la ley de consumo ya aplica a agentes de IA personales, caso Meta Muse",
+      "url": "https://competitionandmarkets.blog.gov.uk/2026/11/24/cma-statement-on-uk-launch-of-meta-muse/"
+    },
+    {
+      "title": "Anthropic rechaza que Claude sabotee trabajo de código de desarrollo de IA; estudio independiente con 295 sesiones",
+      "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/"
+    },
+    {
+      "title": "Simon Willison en Lenny's Podcast: los agentes de código y qué sigue valiendo de la ingeniería",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+    },
+    {
+      "title": "datasette-charts 0.5a0 y datasette-charts-pie: más tipos de gráfico en Datasette",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/"
+    }
+  ],
+  "discarded": [
+    {
+      "title": "Parlamento británico pide a Anthropic el informe de METR sin tachaduras, plazo 4 de diciembre",
+      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/"
+    },
+    {
+      "title": "Estudio del AI Security Institute: los tests de sabotaje simulado quizás no miden si los monitores de agentes funcionan",
+      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/"
+    },
+    {
+      "title": "DeepMind: modelos top fallan tareas simples cuando se les exige acierto en corridas repetidas",
+      "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/"
+    }
+  ]
+}

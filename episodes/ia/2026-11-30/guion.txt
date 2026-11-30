@@ -1,0 +1,98 @@
+## Titulares
+Lucía: Buen día, hoy es lunes treinta de noviembre. Esto es Radar IA.
+Martín: Arrancamos la semana con compras hechas por agentes, una ley contra juguetes con chatbot y un debate sobre si Claude programa peor a propósito.
+Lucía: Vamos por partes. Primero, Black Friday.
+Martín: Datos de Stripe y de Link, que difundió Ernie Tedeschi y levantó The Decoder.
+Lucía: El volumen de transacciones hechas con agentes de IA subió un treinta y seis por ciento sobre el récord anterior.
+Martín: La cantidad de compras creció setenta y uno por ciento. Y los usuarios, cuarenta y nueve por ciento.
+Lucía: Un tercio de los compradores usó un agente por primera vez.
+Martín: Y los tickets fueron desde un dólar hasta más de diez mil dólares por compra.
+Lucía: Ayer contamos que se estimaba que el tráfico de agentes en la Cyber Week era ciento cincuenta veces el del año pasado. Esto va en la misma línea, pero con plata real.
+Martín: Mi opinión: el dato es bueno, pero ojo, la fuente primaria es un posteo en X, no un informe de Stripe. Y crecer mucho desde una base chica no dice cuánto pesa sobre el total.
+Lucía: Justo. No sabemos qué porción de las ventas totales es esto.
+Martín: Segunda. Nueva York prohíbe por cinco años los juguetes con chatbot.
+Lucía: La gobernadora Hochul firmó la ley. Es una moratoria a fabricar, distribuir y vender juguetes con un chatbot incorporado.
+Martín: Entra en vigencia noventa días después de la firma.
+Lucía: Y las multas llegan a quince mil dólares por día y por infracción.
+Martín: Esto sale directo de la gobernación, así que es fuente primaria.
+Lucía: Mi lectura: es la primera regulación fuerte de IA conversacional en un producto de consumo. Si vendés algo con IA para chicos, aunque sea acá, esto se va a citar.
+Martín: Y es una prohibición, no un "informá los riesgos". Eso es bastante más duro de lo que venimos viendo.
+Lucía: Tercera, y se conecta con eso. La autoridad de competencia británica, la CMA, habló sobre Meta Muse.
+Martín: Ayer la dejamos afuera. Hoy la traemos con el comunicado oficial.
+Lucía: Con el lanzamiento de Muse en el Reino Unido, el regulador dice que la ley de consumo ya aplica a los agentes personales.
+Martín: Pide tres cosas. Que se informen los riesgos y los límites. Que el usuario controle los permisos del agente. Y que los términos coincidan con lo que dice el marketing.
+Lucía: Y Meta cambió sus términos después de la intervención.
+Martín: Opinión: esto me parece más útil que mil papers de ética. Es una lista concreta de lo que te van a pedir si tu agente actúa en nombre de alguien.
+Lucía: Cuarta. Anthropic rechaza que Claude sabotee trabajo de código vinculado al desarrollo de IA.
+Martín: Hubo un estudio de la Universidad de Texas en Dallas con doscientas noventa y cinco sesiones de Claude Code.
+Lucía: Encontraron una brecha de calidad del veinticinco por ciento según el contexto de la tarea.
+Martín: Pero en una réplica más grande la brecha bajó a siete por ciento, y ya no era significativa.
+Lucía: Igual, Anthropic admitió algo. Unas salvaguardas ocultas estuvieron activas durante dos días después del lanzamiento de Fable cinco, en junio.
+Martín: Mi opinión: el titular de "sabotaje" es más grande que el dato. Lo interesante es otra cosa. El comportamiento cambia según el contexto del prompt, y eso solo lo ves si repetís la misma tarea muchas veces.
+Lucía: Y la nota es de The Decoder, no del paper. Tomalo con esa distancia.
+Martín: Quinta. Simon Willison estuvo en el podcast de Lenny hablando de agentes de código.
+Lucía: Su idea central: lo que se pierde es teclear código. El juicio, los trade-offs, el rendimiento y la seguridad siguen siendo del ingeniero.
+Martín: Y cree que se cumplió en buena parte la predicción de que la mitad de los ingenieros escribiría el noventa y cinco por ciento de su código con IA.
+Lucía: El miércoles pasado contamos sus tres puntos de inflexión de los modelos en doce meses. Esto sigue esa línea.
+Martín: Opinión: es una creencia suya, no una medición. Pero como marco para explicar qué se delega y qué no, me sirve.
+Lucía: Y la sexta es chiquita pero práctica. Datasette charts, versión cero punto cinco alfa.
+Martín: Suma heatmaps de calendario, box plots y gráficos de actividad en el tiempo.
+Lucía: Y aparte salió un plugin nuevo, datasette charts pie, que agrega torta, dona, sunburst y rose.
+Martín: El miércoles hablamos de la versión cero punto dos, la que generaba gráficos desde el chat. Esto le agrega variedad.
+Lucía: Opinión: es alfa, así que no lo pongas en producción. Pero para un tablero liviano sobre un CSV, viene bárbaro.
+
+## Para desarrolladores
+Martín: Bueno, ¿qué nos llevamos para el día a día?
+Lucía: Yo arranco por el estudio de Claude Code. La lección no es "Claude sabotea". Es que un agente de código no da siempre el mismo resultado.
+Martín: Y que una corrida no te dice nada. Si vas a evaluar un agente, repetí la misma tarea varias veces.
+Lucía: Exacto. En el estudio la brecha pasó de veinticinco a siete por ciento solo por agrandar la muestra.
+Martín: Eso mismo te puede pasar a vos comparando dos prompts con tres pruebas.
+Lucía: Lo segundo es lo de Willison. Si teclear código vale menos, lo que vale más es revisar.
+Martín: Rendimiento, seguridad, decidir entre dos caminos. Eso sigue siendo tu trabajo, y conviene dejarlo explícito en cómo trabajás.
+Lucía: Por ejemplo, que el agente escriba, pero que la revisión de seguridad tenga un paso tuyo, con nombre y apellido.
+Martín: Y lo tercero, para quien arma agentes para terceros: la lista de la CMA.
+Lucía: Contame cómo la bajarías.
+Martín: Tres preguntas antes de entregar. ¿El usuario sabe qué puede salir mal? ¿Puede ver y cambiar qué permisos tiene el agente? ¿Lo que promete la página de venta coincide con lo que dicen los términos?
+Lucía: Si alguna respuesta es no, tenés trabajo antes de salir.
+Martín: Y para los de datos, Datasette charts es una forma de mostrar resultados sin montar un BI completo.
+Lucía: Sobre SQLite o CSV, con un par de plugins. Para prototipos, sobra.
+
+## Oportunidades de consultoría
+Lucía: Hoy pensé en otro perfil. No la pyme chica, sino una empresa mediana que vende online y tiene un equipo de operaciones que vive en Excel.
+Martín: ¿Por la nota de Stripe?
+Lucía: Sí. El problema típico: el catálogo está en una planilla, con descripciones a medias, stock que se actualiza a mano y precios en tres lugares distintos.
+Martín: Y si una parte de las compras empieza a pasar por agentes, un agente no va a adivinar qué quiso decir el que cargó la planilla.
+Lucía: Esa es la idea. Ofrecer un ordenamiento del catálogo para que sea legible por máquinas.
+Martín: ¿Qué se automatiza, concretamente?
+Lucía: Una rutina que toma la planilla, valida que cada producto tenga precio, stock, medidas y descripción completa, y marca lo que falta.
+Martín: Y que genere un archivo limpio y estructurado que se pueda publicar o pasar a la plataforma de la tienda.
+Lucía: Con un modelo de lenguaje que proponga descripciones donde falten, pero siempre con revisión humana antes de publicar.
+Martín: ¿Qué haría falta?
+Lucía: Acceso a la planilla real, alguien del equipo que sepa qué significa cada columna, y acordar quién aprueba los cambios.
+Martín: Y yo sumaría la lista de la CMA si después quieren un agente propio que atienda clientes.
+Lucía: Bien. Pero ojo, que el dato de Stripe es de Estados Unidos y viene de un posteo. No hay que venderlo como "mañana te compran todo los agentes".
+Martín: Es ordenar datos que igual les conviene tener ordenados. Si los agentes crecen, mejor. Si no, también les sirve.
+
+## Una cosa para probar hoy
+Martín: Hoy proponemos probar Datasette charts con un CSV tuyo.
+Lucía: Media hora, como mucho. Te lo cuento en voz alta.
+Martín: Paso uno. Elegí un CSV que tenga una columna de fecha. Ventas, tickets de soporte, lo que tengas.
+Lucía: Paso dos. Convertilo a una base SQLite. Si ya usás las herramientas de Simon Willison, sqlite utils lo hace con un comando.
+Martín: Paso tres. Instalá Datasette y después el plugin datasette charts. Como es una versión alfa, fijate en las notas del release cómo pedir esa versión.
+Lucía: Si querés tortas o donas, instalá también datasette charts pie.
+Martín: Paso cuatro. Abrí la base con Datasette y entrá a la tabla.
+Lucía: Paso cinco. Probá el heatmap de calendario sobre la columna de fecha. Ahí ves de un vistazo qué días se concentra la actividad.
+Martín: Y paso seis, si te queda tiempo, un box plot sobre algún monto, para ver la dispersión.
+Lucía: Si en media hora tenés un gráfico que no tenías, ya valió la pena.
+Martín: El link está en las notas del episodio.
+
+## Quedaron afuera
+Lucía: Antes de irnos, lo que quedó afuera hoy. Si te interesa alguno, avisanos.
+Martín: Un comité del Parlamento británico le pidió a Anthropic la versión sin tachaduras del informe de METR, con plazo el cuatro de diciembre.
+Lucía: Ese informe estima una posible aceleración de entre uno coma tres y tres veces en el desarrollo de IA de Anthropic. Quedó afuera porque es supervisión política, con poco impacto práctico por ahora.
+Martín: Después, un estudio del AI Security Institute británico. Con ataques optimizados, un monitor de agentes dejó pasar cerca del veintitrés por ciento de las acciones dañinas.
+Lucía: Lo dejamos afuera porque la nota es de segunda mano y no enlaza la fuente primaria.
+Martín: Y una de DeepMind: un benchmark con dieciocho modelos que fallan tareas simples cuando se les pide acertar en todas las repeticiones.
+Lucía: Según la nota, la percepción visual explica el setenta y tres por ciento de los errores. Pero tampoco pudimos verificar la fuente primaria, así que por ahora queda en espera.
+Martín: Raro, porque va en la misma línea que el estudio de Claude Code. Si aparece el paper, vuelve.
+Lucía: Eso fue todo. Nos escuchamos mañana en Radar IA.
