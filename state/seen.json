@@ -1649,6 +1649,36 @@
       "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
       "title": "Simon Willison: ilustraciones generadas con código son más útiles que las de modelos de imagen",
       "date": "2026-11-29"
+    },
+    {
+      "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows",
+      "title": "Stripe: récord de compras hechas por agentes de IA en Black Friday, hasta más de 10.000 USD por compra",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+      "title": "Nueva York prohíbe por cinco años los juguetes con chatbots de IA",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://competitionandmarkets.blog.gov.uk/2026/11/24/cma-statement-on-uk-launch-of-meta-muse",
+      "title": "La CMA británica: la ley de consumo ya aplica a agentes de IA personales, caso Meta Muse",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development",
+      "title": "Anthropic rechaza que Claude sabotee trabajo de código de desarrollo de IA; estudio independiente con 295 sesiones",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
+      "title": "Simon Willison en Lenny's Podcast: los agentes de código y qué sigue valiendo de la ingeniería",
+      "date": "2026-11-30"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts",
+      "title": "datasette-charts 0.5a0 y datasette-charts-pie: más tipos de gráfico en Datasette",
+      "date": "2026-11-30"
     }
   ]
 }
