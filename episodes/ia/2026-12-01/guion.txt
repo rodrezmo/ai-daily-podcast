@@ -1,0 +1,107 @@
+## Titulares
+Lucía: Buen día. Es martes uno de diciembre y esto es Radar IA.
+Martín: Arrancamos diciembre con seis noticias. Y la primera es de las que no se ven seguido.
+Lucía: Anthropic frena. Dario Amodei publicó un texto que se llama "We Must Pace the Frontier, parte dos".
+Martín: Ahí cuenta que retrasan al menos seis semanas el preentrenamiento de su próxima generación de modelos. Iba a arrancar en noviembre y pasa a enero.
+Lucía: Y frenan los lanzamientos amplios porque, dicen, las salvaguardas contra el mal uso todavía no están listas.
+Martín: Además pasan más de cien personas a proyectos de seguridad.
+Lucía: Y proponen cinco principios para una ley. Entre ellos, evaluación obligatoria y pruebas del gobierno con poder de frenar un lanzamiento.
+Martín: Y una espera de sesenta a noventa días antes de que un modelo construya a su sucesor.
+Lucía: Ojo con la fuente. Nosotros lo leímos en The Decoder, que resume el post de Amodei. Lo primario es el post.
+Martín: Mi opinión: es un gesto fuerte. Pero también es una empresa pidiendo reglas que dice que ya cumple. Las dos cosas pueden ser ciertas.
+Lucía: La semana pasada contamos que OpenAI propuso límites comunes entre laboratorios. El tema está en el aire.
+Martín: Para quien usa la API, lo concreto es que el próximo Claude grande va a tardar más.
+Lucía: Segunda. Amazon mete documentos, planillas y presentaciones en AWS Quick.
+Martín: Quick Docs entra en preview en diciembre. Sheets y Slides, en enero.
+Lucía: Lo interesante es que los agentes trabajan adentro del archivo. Comentan y editan con control de cambios.
+Martín: Sheets soporta más de quinientas funciones y tablas dinámicas. E importa y exporta Word, Excel y PowerPoint.
+Lucía: También trae un catálogo para siete industrias, como finanzas, legal o telecomunicaciones, y un modo voz.
+Martín: ¿Y el precio?
+Lucía: No está en el anuncio. The Decoder habla de planes de veinte y cuarenta dólares por usuario, pero Amazon no lo confirmó.
+Martín: El viernes contamos que Google va a exigir que los agentes entren a Workspace solo por sus servidores MCP desde febrero de dos mil veintisiete.
+Lucía: O sea que todos quieren que el agente viva adentro de su suite.
+Martín: Mi opinión: lo que importa acá es el control de cambios. Un agente que edita una planilla contable sin dejar rastro es un problema.
+Lucía: Tercera. Cursor deja de llamarse Cursor.
+Martín: SpaceXSI, que lo compró en agosto por unos sesenta mil millones de dólares, retira la marca. La app de escritorio ahora se llama Grok Build.
+Lucía: Y la terminal usa el arnés de agentes de Cursor con modelos de terceros, como los de Anthropic y Google.
+Martín: El dato práctico: si tu equipo usa Cursor en Slack o en GitHub, tiene que migrar a Build desde el siete de diciembre.
+Lucía: O sea, el lunes que viene.
+Martín: Lo leímos en The Decoder, que cita el anuncio en el blog de Grok.
+Lucía: Mi opinión: pagar esa plata y tirar la marca a los pocos meses dice mucho. Si dependés de una herramienta, mirá quién es el dueño.
+Martín: Cuarta, y esta me gusta. IBM publicó Granite Docling versión dos en el blog de Hugging Face.
+Lucía: Son modelos chicos para convertir documentos. Hay dos tamaños, uno de dos mil millones de parámetros y otro de quinientos millones.
+Martín: Pasan cada página a un formato intermedio, y Docling lo convierte en Markdown, HTML o JSON.
+Lucía: El de quinientos millones procesa casi dieciocho páginas y media por segundo en una GPU.
+Martín: Y la licencia es Apache dos punto cero.
+Lucía: IBM dice que lidera en precisión en diez benchmarks de conversión. Eso lo dice IBM, ojo.
+Martín: La semana pasada hablamos de Nemotron tres punto cinco Parse, otro modelo chico para convertir páginas en datos estructurados.
+Lucía: Se está llenando de modelos chicos para leer PDFs. Para quien trabaja con datos, es buena noticia.
+Martín: Quinta. Ai2 presentó Olmicro, cinco modelos base, abiertos y chicos.
+Lucía: Van de doscientos setenta y cinco millones a dos mil setecientos millones de parámetros.
+Martín: Son híbridos. Ochenta por ciento de capas recurrentes y veinte por ciento de atención. Con contexto de sesenta y cuatro mil tokens.
+Lucía: El más grande saca cincuenta y seis coma cinco en OlmoBaseEval. SmolLM tres, de tres mil millones, saca cincuenta y seis coma siete.
+Martín: Casi lo mismo. Pero con la mitad de tokens de entrenamiento.
+Lucía: Y con el contexto lleno usa un giga y medio de memoria de contexto. Un modelo de atención completa usa siete y medio.
+Martín: Casi cinco veces menos.
+Lucía: Un detalle: la nota no dice la licencia. Antes de usarlo en algo serio, hay que chequearlo.
+Martín: Mi opinión: son modelos base, no asistentes listos. Sirven para experimentar, no para enchufar mañana.
+Lucía: Y sexta. El instituto británico de seguridad de IA, el AISI, publicó algo incómodo sobre los monitores de agentes.
+Martín: Un monitor es otro modelo que mira lo que hace el agente y avisa si hace algo dañino.
+Lucía: Probaron un monitor basado en GPT cinco punto cuatro.
+Martín: Con ataques estándar, las acciones dañinas que se le escapaban eran menos del medio por ciento.
+Lucía: Con prompts optimizados, subió a seis coma cuatro por ciento.
+Martín: Con aprendizaje por refuerzo, casi veintiuno por ciento. Y editando los logs, cerca de veintitrés.
+Lucía: La conclusión es que un test simulado no prueba que el monitor aguante en producción.
+Martín: Mi opinión: es la más importante del día para quien despliega agentes. Si un proveedor te muestra una tasa de detección, preguntá contra qué ataques la midió.
+
+## Para desarrolladores
+Lucía: Bajemos a tierra. ¿Qué cambia para quien programa o arma datos?
+Martín: Lo más urgente es Cursor. Si tenés integraciones en Slack o en GitHub, anotá el siete de diciembre.
+Lucía: Fijate qué automatizaciones dependen de eso antes de que algo se rompa un lunes a la mañana.
+Martín: Lo segundo es Granite Docling. Si tenés un pipeline que saca datos de PDFs, vale la pena compararlo con lo que usás hoy.
+Lucía: Corre en Transformers, vLLM, MLX-VLM y Docling. Hay varias formas de meterlo según tu infraestructura.
+Martín: Y como es abierto, los documentos no tienen que salir de tu máquina. Para facturas o legajos, eso pesa.
+Lucía: Lo tercero es lo del AISI. Si ponés un agente con un monitor arriba, no te quedes solo con el monitor.
+Martín: El ataque que más le ganó fue editar los logs.
+Lucía: Entonces, que el agente no pueda tocar sus propios logs. Eso es diseño, no modelo. Y se puede hacer hoy.
+Martín: Y sobre Anthropic: si tu producto espera un Claude nuevo pronto, planificá con lo que hay.
+Lucía: Olmicro lo dejaría para curiosear. Es interesante por la memoria, pero falta saber la licencia.
+
+## Oportunidades de consultoría
+Martín: Vamos con la idea de consultoría. Hoy no es la pyme.
+Lucía: Hoy son los estudios contables chicos y los profesionales independientes.
+Martín: Contame el problema.
+Lucía: Les llegan facturas, extractos y comprobantes en PDF o escaneados, por mail o por WhatsApp. Y alguien los tipea a mano en una planilla.
+Martín: Y en época de vencimientos eso es un cuello de botella.
+Lucía: La idea es armar un circuito que tome esos documentos, los pase por Granite Docling y saque los campos que importan a una planilla.
+Martín: Fecha, CUIT, importe, tipo de comprobante.
+Lucía: Y lo central: que alguien del estudio revise y apruebe antes de que eso se cargue en ningún lado.
+Martín: ¿Qué haría falta?
+Lucía: Una muestra real de documentos, una máquina donde correr el modelo, y acordar qué campos se sacan y en qué formato.
+Martín: Como el modelo es abierto y puede correr local, los datos de los clientes del estudio no tienen que pasar por un servicio externo.
+Lucía: Yo arrancaría con una prueba chica, unos cien documentos, y mediría cuántos salen bien sin tocarlos. Eso define si sigue o no.
+Martín: Es una idea para charlar, no una promesa. Hay escaneos que ningún modelo va a leer bien.
+
+## Una cosa para probar hoy
+Lucía: Lo de hoy para probar, en menos de media hora.
+Martín: Granite Docling contra tres documentos tuyos.
+Lucía: Paso uno: elegí tres PDFs distintos. Uno limpio, uno escaneado y uno con una tabla.
+Martín: Que no tengan datos sensibles de nadie, por las dudas.
+Lucía: Paso dos: entrá al post de IBM Granite en el blog de Hugging Face, el link está en las notas, y seguí el ejemplo con Docling usando el modelo de quinientos millones.
+Martín: El chico, que es el más rápido.
+Lucía: Paso tres: pedí la salida en Markdown para leerla, y en JSON para ver la estructura.
+Martín: Paso cuatro: abrí el original al lado y revisá la tabla y los números. Fila por fila.
+Lucía: Paso cinco: anotá qué falló. Si se comió una columna, si cambió un número, si el escaneado salió mal.
+Martín: Con eso, en media hora sabés si te sirve. Y si te sobra tiempo, probás el de dos mil millones con el mismo documento y comparás.
+
+## Quedaron afuera
+Lucía: Ahora, lo que quedó afuera hoy.
+Martín: El presidente de un comité del Parlamento británico le pidió a Anthropic el informe de METR sin tachaduras, con plazo hasta el cuatro de diciembre.
+Lucía: Ese informe estimaba un riesgo sustancial de que el desarrollo de IA en Anthropic se acelere entre uno coma tres y tres veces. Quedó afuera porque el impacto práctico es indirecto y la respuesta vence el viernes cuatro de diciembre.
+Martín: DeepMind tiene un benchmark nuevo, "Humanity's First Exam", que mide si un modelo acierta tareas cotidianas de forma consistente al repetirlas. Ninguno acierta todas las corridas.
+Lucía: No entró porque no hay fuente primaria ni cifras verificables. La nota está detrás de un muro de pago.
+Martín: También circula que Anthropic habría usado Claude para encontrar un posible fallo en criptografía pensada para resistir computadoras cuánticas.
+Lucía: Lo dice Nadim Kobeissi y todavía no hay nada publicado. Además no afecta RSA ni la criptografía actual. Es un rumor, por eso afuera.
+Martín: Y en GitHub Copilot para JetBrains, la variante fast de Claude Opus cuatro punto ocho quedó deprecada. Más allá de eso hay poco detalle.
+Lucía: Si querés que sumemos alguna, avisanos.
+Martín: Eso es todo por hoy. Nos escuchamos mañana en Radar IA.
