@@ -1679,6 +1679,36 @@
       "url": "https://simonwillison.net/2026/Nov/28/datasette-charts",
       "title": "datasette-charts 0.5a0 y datasette-charts-pie: más tipos de gráfico en Datasette",
       "date": "2026-11-30"
+    },
+    {
+      "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation",
+      "title": "Anthropic pausa lanzamientos de modelos de frontera, mueve a más de 100 personas a seguridad y propone cinco principios de ley",
+      "date": "2026-12-01"
+    },
+    {
+      "url": "https://aboutamazon.com/news/aws/aws-quick-ai-for-work",
+      "title": "AWS Quick suma Docs, Sheets y Slides con agentes que editan dentro del archivo",
+      "date": "2026-12-01"
+    },
+    {
+      "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august",
+      "title": "Cursor pasa a llamarse Grok Build: SpaceXSI absorbe la herramienta y la marca",
+      "date": "2026-12-01"
+    },
+    {
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "title": "Granite Docling V2: modelos compactos de IBM para convertir documentos, Apache 2.0",
+      "date": "2026-12-01"
+    },
+    {
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "title": "Ai2 presenta Olmicro: cinco modelos base abiertos y chicos, de 275M a 2,7B",
+      "date": "2026-12-01"
+    },
+    {
+      "url": "https://aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading",
+      "title": "UK AISI: los tests de ataque simulado pueden exagerar qué tan bien funcionan los monitores de agentes",
+      "date": "2026-12-01"
     }
   ]
 }
