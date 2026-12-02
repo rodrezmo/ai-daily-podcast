@@ -1,0 +1,124 @@
+## Titulares
+Lucía: Buen día, es miércoles dos de diciembre y esto es Radar IA.
+Martín: Hola, hola. Hoy hay modelo abierto gigante, agentes que usan el navegador y algo para medir cuánto tráfico manda la búsqueda con IA.
+Lucía: Arranquemos por lo grande. Amazon presentó Ergo, un modelo de pesos abiertos.
+Martín: ¿Grande cuánto?
+Lucía: Un billón cien mil millones de parámetros. Pero activos por vez son cincuenta y cinco mil millones.
+Martín: O sea, no prende todo el modelo en cada respuesta.
+Lucía: Exacto. Tiene contexto de un millón de tokens y los pesos están en Hugging Face.
+Martín: ¿Y para qué lo pensaron?
+Lucía: Para código y agentes. Amazon reporta setenta y cuatro coma dos por ciento en DeepSWE.
+Martín: Ojo que ese número lo pone Amazon. Nadie lo midió por fuera todavía.
+Lucía: Sí, la nota lo aclara. Lo que sí es concreto es el precio en Bedrock: un dólar por millón de tokens de entrada y tres de salida.
+Martín: Eso es barato.
+Lucía: Y la licencia permite uso comercial gratis. Salvo una excepción.
+Martín: A ver.
+Lucía: Los revendedores de IA que facturen más de veinte millones de dólares necesitan un acuerdo aparte.
+Martín: Bueno, eso no le toca a casi nadie que nos escuche. Mi opinión: es una buena noticia, pero hasta que haya pruebas independientes, lo trato como una promesa barata.
+Lucía: Segunda. Codex ahora puede manejar un navegador y un escritorio.
+Martín: ¿En tu compu?
+Lucía: No, dentro de una máquina virtual de OpenAI, en Codex Cloud. La idea es que construya una app web, la pruebe y reproduzca errores.
+Martín: Y las tareas siguen corriendo aunque cierres la laptop.
+Lucía: Sí, con vista en vivo, un link de preview privado y acceso por ese ese hache.
+Martín: ¿Quién lo tiene?
+Lucía: El acceso a la nube de Codex incluye Plus, Pro y Business, aunque el navegador y el escritorio no están disponibles para todas las tareas.
+Martín: Me parece el paso lógico. Que el agente pruebe lo que escribe vale más que otro punto en un benchmark.
+Lucía: Igual acordate de lo que contamos el viernes pasado, con ShellBench. Los mejores agentes fallaban más de un tercio de las tareas cotidianas.
+Martín: Justo. Que pueda probar no quiere decir que pruebe bien. Hay que mirar lo que hizo.
+Lucía: Tercera. Mistral lanzó Multimodal Embed, un modelo de embeddings abierto y multimodal.
+Martín: Traducilo.
+Lucía: Pone imágenes, video y texto en un mismo espacio vectorial. Así podés buscar una foto con una frase, o al revés.
+Martín: ¿Licencia?
+Lucía: Apache dos punto cero, pesos en Hugging Face. Y corre en una sola GPU, una H cien o una H doscientos.
+Martín: ¿Y qué tan bueno es?
+Lucía: Según Mistral, en treinta y siete pruebas, entre los modelos más grandes solo lo supera en recuperación Qwen tres VL Embedding, de ocho mil millones de parámetros.
+Martín: Y este tiene un poco más de mil millones. Si se confirma, es muy buena relación tamaño y resultado.
+Lucía: Ojo, es el dato de Mistral. Pero esta sí sale de la fuente primaria, el blog de Mistral.
+Martín: Cuarta. Google sumó métricas de búsqueda con IA en Search Console.
+Lucía: ¿Qué muestra?
+Martín: Clics y tasa de clics de AI Overviews y de AI Mode. También grupos de consultas parecidas y la cuota de enlaces del sitio.
+Lucía: O sea, ya se puede ver cuánto te llega desde ahí.
+Martín: Y agrega informes para canales verificados de YouTube, Instagram, TikTok y X, más grupos de propiedades.
+Lucía: ¿Ya está para todos?
+Martín: No, el despliegue es gradual. Mi opinión: es de lo más útil del día si medís tráfico web. Por fin hay un número y no una sensación.
+Lucía: Quinta, para los que programan en Python. Astral sacó ty uno punto cero.
+Martín: El verificador de tipos.
+Lucía: Ese. Lo declaran listo para producción. Y OpenAI lo usa como verificador por defecto en millones de líneas de Python.
+Martín: ¿Con qué resultado?
+Lucía: En su migración interna, una aceleración mediana de veinticuatro veces y setenta y tres por ciento menos de memoria.
+Martín: Eso es mucho. Aunque es el caso de OpenAI, en tu proyecto puede dar distinto.
+Lucía: Claro. Y tiene soporte para Django con django-types.
+Martín: Esta la cuenta Simon Willison en su blog.
+Lucía: Y la sexta. OpenAI y AWS amplían su alianza.
+Martín: ¿Qué hay de nuevo?
+Lucía: Clientes elegibles de AWS pueden usar GPT seis Cyber, GPT seis Sol y GPT seis Luna. Y GPT seis punto dos Cyber llega pronto a Bedrock.
+Martín: ¿Algo más que modelos?
+Lucía: Amazon Bedrock Managed Agents for OpenAI, en preview pública. Agentes administrados, digamos.
+Martín: El jueves pasado contamos que Codex CLI había sumado Bedrock en el setup. Viene todo en la misma dirección.
+Lucía: Y hay plata de por medio. OpenAI financia hasta veinticinco millones de dólares en créditos de AWS.
+Martín: ¿Para quién?
+Lucía: Cincuenta mil dólares por cliente elegible de servicios esenciales. Y vencen el treinta y uno de marzo de dos mil veintisiete.
+Martín: Mi lectura: si tu empresa ya vive en AWS, te ahorra pelearte con otra nube. Más que eso, no sé.
+
+## Para desarrolladores
+Lucía: Bueno, ¿qué cambia en el día a día de quien programa?
+Martín: Para mí, lo primero es ty. Es lo más inmediato. Si tenés un proyecto de Python con chequeo de tipos lento en el CI, es algo para medir ya.
+Lucía: Y en el editor también se nota, si es tan rápido como dicen.
+Martín: Segundo, Ergo. Funciona con Claude Code, con Codex y con OpenCode.
+Lucía: O sea, lo podés enchufar en la herramienta que ya usás.
+Martín: Y si querés correrlo por tu cuenta, se puede con vLLM o con SGLang.
+Lucía: Aunque correr un modelo de ese tamaño en casa no es para cualquiera. Lo práctico para la mayoría es Bedrock.
+Martín: Sí, y a ese precio da para probarlo como agente de código barato y comparar con lo que usás hoy.
+Lucía: Lo de Codex con navegador me parece lo más interesante para web. Le pedís una tarea, la deja corriendo y después mirás el preview.
+Martín: Pero revisás. Siempre revisás.
+Lucía: Y para el que arma datos, el embedding de Mistral. Si tenés documentos con imágenes, facturas, catálogos, planos, podés buscarlos sin pasar todo a texto antes.
+Martín: Ayer contamos lo de Granite Docling V2, los modelos chicos de IBM para convertir documentos. Combinan bien: uno extrae y el otro busca.
+Lucía: Y una más para quien arma informes. Lo de Search Console.
+Martín: Claro. Si le hacés tableros de tráfico web a alguien, ahora podés separar los clics que vienen de AI Overviews y de AI Mode.
+Lucía: Y con los grupos de consultas parecidas, eso permite ver qué temas aparecen en la búsqueda con IA.
+Martín: Eso sí, el despliegue es gradual. Puede que todavía no lo veas en todas las propiedades.
+
+## Oportunidades de consultoría
+Lucía: Hoy pienso en un perfil distinto. Estudios y profesionales independientes.
+Martín: ¿Por ejemplo?
+Lucía: Un estudio de arquitectura o de ingeniería chico. Tienen años de planos, fotos de obra y presupuestos en carpetas.
+Martín: Y cuando necesitan algo, alguien abre carpeta por carpeta.
+Lucía: Ese es el problema. La idea es un buscador interno con el modelo de Mistral.
+Martín: ¿Qué se automatiza?
+Lucía: La indexación. Cada plano, foto o documento entra al mismo espacio vectorial que el texto.
+Martín: Entonces escribís "fachada con ladrillo visto" y te devuelve las fotos y los planos parecidos.
+Lucía: Esa es la idea. Y si hay documentos escaneados, se puede sumar algo como Granite Docling para sacar el texto.
+Martín: ¿Qué haría falta?
+Lucía: Primero, ordenar dónde están los archivos y quién tiene permiso para verlos. Segundo, una GPU, porque el modelo corre en una H cien o una H doscientos.
+Martín: Eso hay que verlo con cada estudio. Puede ser alquilada.
+Lucía: Y como la licencia es Apache, no hay problema en usarlo para un cliente.
+Martín: Lo plantearía como una prueba chica, con una sola carpeta, y ver si de verdad encuentra lo que buscan.
+Lucía: Sin prometer nada. Si no encuentra bien, se dice.
+
+## Una cosa para probar hoy
+Martín: Para hoy, probá ty en un proyecto tuyo de Python. Media hora alcanza.
+Lucía: Contá el paso a paso.
+Martín: Uno: elegí un proyecto real, no uno de juguete. Mejor si ya tiene anotaciones de tipos.
+Lucía: Dos.
+Martín: Instalalo en un entorno aparte, con pip o con uv, para no tocar lo que ya tenés.
+Lucía: Tres.
+Martín: Corré el verificador que usás hoy y anotá cuánto tarda.
+Lucía: Cuatro.
+Martín: Corré ty check en la misma carpeta y anotá el tiempo también.
+Lucía: Y cinco, comparar.
+Martín: Exacto. Mirá el tiempo, pero sobre todo mirá qué errores marca cada uno. Si encuentra cosas distintas, ahí está lo interesante.
+Lucía: Y si usás Django, sumá django-types antes de correrlo.
+Martín: Con eso ya sabés si te conviene meterlo en el CI.
+
+## Quedaron afuera
+Lucía: Ahora, lo que quedó afuera. Decinos si querés que alguno entre.
+Martín: Ai2 publicó DR Tulu dos, un agente abierto de investigación profunda de cuatro mil millones de parámetros.
+Lucía: Lo interesante es que entrenarlo contra una búsqueda simulada costó unos diecisiete dólares, contra unos cuatro mil quinientos en la web real. Quedó afuera porque es más de nicho investigador.
+Martín: Hugging Face sacó su informe del estado del código abierto. Dice que el Hub supera los tres millones de modelos públicos y que los abiertos cuestan unas diez veces menos que los cerrados.
+Lucía: Es un panorama con mucha cifra agregada y poco para hacer mañana. Por eso no entró.
+Martín: Se dice que Anthropic habría usado Claude para encontrar un posible fallo en criptografía post cuántica.
+Lucía: Lo cuenta un investigador, pero Anthropic no lo confirmó y no hay paper publicado. Afuera hasta que haya algo.
+Martín: Y según un informe, Google planea convertir Search en un agente que manda mails, compra y llama a negocios.
+Lucía: Apunta a dos mil veintisiete en adelante, Google no comentó y no está confirmado. Humo, por ahora.
+Martín: Eso es todo por hoy. Los links están en las notas.
+Lucía: Nos escuchamos mañana. Chau.

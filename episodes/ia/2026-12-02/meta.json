@@ -1,0 +1,48 @@
+{
+  "title": "Radar IA, 2 de diciembre: Amazon abre Ergo, Codex maneja el navegador y Google mide el tráfico de la búsqueda con IA",
+  "summary": "Amazon presenta Ergo, un modelo de pesos abiertos de 1,1 billones de parámetros, y Codex Cloud suma control de navegador y escritorio. Mistral lanza un modelo de embeddings multimodal abierto, Search Console mide el tráfico de la búsqueda con IA, ty llega a 1.0 y OpenAI y AWS amplían su alianza. También, qué quedó afuera.",
+  "stories": [
+    {
+      "title": "Amazon presenta Ergo, modelo de pesos abiertos de 1,1 billones de parámetros para código y agentes",
+      "url": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/"
+    },
+    {
+      "title": "Codex gana control de navegador y escritorio en Codex Cloud",
+      "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/"
+    },
+    {
+      "title": "Mistral lanza Multimodal Embed, su primer modelo de embeddings abierto y multimodal",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/"
+    },
+    {
+      "title": "Google suma métricas de búsqueda con IA a Search Console",
+      "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights"
+    },
+    {
+      "title": "ty 1.0: el verificador de tipos de Python de Astral llega a producción y OpenAI lo adopta",
+      "url": "https://simonwillison.net/2026/Dec/1/ty/"
+    },
+    {
+      "title": "OpenAI y AWS amplían su alianza: modelos GPT-6 de ciberseguridad en Bedrock y agentes administrados en preview",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+    }
+  ],
+  "discarded": [
+    {
+      "title": "Ai2 publica DR Tulu 2, agente abierto de investigación profunda de 4B entrenado en entornos simulados",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2"
+    },
+    {
+      "title": "Hugging Face: estado del código abierto, otoño 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+    },
+    {
+      "title": "Anthropic habría usado Claude para hallar un posible fallo en criptografía post-cuántica (sin confirmar)",
+      "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/"
+    },
+    {
+      "title": "Google planea, según informes, convertir Search en un agente personal que envía mails, compra y llama a negocios",
+      "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/"
+    }
+  ]
+}
