@@ -1709,6 +1709,36 @@
       "url": "https://aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading",
       "title": "UK AISI: los tests de ataque simulado pueden exagerar qué tan bien funcionan los monitores de agentes",
       "date": "2026-12-01"
+    },
+    {
+      "url": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million",
+      "title": "Amazon presenta Ergo, modelo de pesos abiertos de 1,1 billones de parámetros para código y agentes",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously",
+      "title": "Codex gana control de navegador y escritorio en Codex Cloud",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://mistral.ai/news/mistral-multimodal-embed",
+      "title": "Mistral lanza Multimodal Embed, su primer modelo de embeddings abierto y multimodal",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+      "title": "Google suma métricas de búsqueda con IA a Search Console",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/1/ty",
+      "title": "ty 1.0: el verificador de tipos de Python de Astral llega a producción y OpenAI lo adopta",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "title": "OpenAI y AWS amplían su alianza: modelos GPT-6 de ciberseguridad en Bedrock y agentes administrados en preview",
+      "date": "2026-12-02"
     }
   ]
 }
