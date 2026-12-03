@@ -1,0 +1,44 @@
+{
+  "title": "Radar IA, 3 de diciembre: los agentes encuentran bugs que el fuzzing no ve, Claude llega a los centros de datos propios y por qué el WER engaña con tus audios",
+  "summary": "Anthropic muestra que un agente de revisión de código, con el invariante a mano, encuentra casi todos los bugs lógicos de una prueba que el fuzzing no ve. AWS lleva Claude a centros de datos propios, Hugging Face mide el acierto de datos críticos en transcripción y publica su informe de modelos abiertos, y Ai2 e IBM aportan agentes web abiertos y lecciones sobre el arnés. También, qué quedó afuera.",
+  "stories": [
+    {
+      "title": "Anthropic: la revisión de código agéntica encuentra bugs lógicos que el fuzzing no ve",
+      "url": "https://www.anthropic.com/research/finding-logic-bugs"
+    },
+    {
+      "title": "Ai2 publica MolmoWeb 2, agentes web visuales abiertos de 4B a 27B",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2"
+    },
+    {
+      "title": "AWS lleva Claude a los centros de datos propios y lanza Claude Managed Agents en Bedrock",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+    },
+    {
+      "title": "Voice Code Bench: medir si la transcripción acierta los datos críticos, no solo el WER",
+      "url": "https://huggingface.co/blog/voice-code-bench"
+    },
+    {
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+    },
+    {
+      "title": "Harness engineering: cómo IBM subió su agente CUGA en el benchmark VAKRA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
+    }
+  ],
+  "discarded": [
+    {
+      "title": "Ocho empresas firman declaración conjunta sobre migración a criptografía post-cuántica",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+    },
+    {
+      "title": "OpenAI y Salesforce amplían su alianza: plugin de Salesforce, dots y Slack Voice",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership/"
+    },
+    {
+      "title": "Canva: modelo propio, evals y MCP para todos",
+      "url": "https://latent.space/p/canva/"
+    }
+  ]
+}

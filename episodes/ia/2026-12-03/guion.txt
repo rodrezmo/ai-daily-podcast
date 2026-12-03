@@ -1,0 +1,117 @@
+## Titulares
+Lucía: Buen día, es jueves tres de diciembre de dos mil veintiséis y esto es Radar IA.
+Martín: Hoy tenemos seis notas. Varias de agentes, una de transcripción de audio y un informe de modelos abiertos que trae números para hacer cuentas.
+Lucía: Arranco con Anthropic. Publicaron una investigación sobre revisión de código con agentes para encontrar bugs lógicos.
+Martín: ¿Bugs lógicos como cuáles?
+Lucía: Armaron una prueba con veintiún bugs históricos de proyectos conocidos: SQLite, zstd, brotli y una librería de imágenes PNG.
+Lucía: La revisión con agentes redescubrió once a ciegas, sin pistas.
+Martín: ¿Y el fuzzing?
+Lucía: Ni uno. El fuzzing y la ejecución simbólica no encontraron ninguno a ciegas.
+Martín: Eso sí me llama la atención.
+Lucía: Y cuando le daban al agente el invariante, o sea, la regla que el código tenía que cumplir, encontró veinte de veintiuno.
+Martín: Ahí está la clave, me parece. Decirle qué tiene que ser cierto cambia todo.
+Lucía: Además dicen que con Claude Mythos cinco punto dos redescubrieron quince. Y reportan vulnerabilidades en Caliptra y en macOS, y más de cien bugs en el verificador de eBPF.
+Martín: Mi opinión: es una investigación de la propia Anthropic, así que hay que leerla con eso en mente. Pero trae números concretos y casos reales, no un video de marketing.
+Lucía: Y conecta con lo del viernes pasado, cuando contamos que Anthropic lanzó Claude Ship, agentes que revisan, arreglan y aprueban cambios de código.
+Martín: Segunda. Ai2 publicó MolmoWeb dos, una familia de agentes web visuales abiertos, de cuatro mil millones a veintisiete mil millones de parámetros.
+Lucía: Agentes que miran la pantalla y navegan sitios, ¿no?
+Martín: Exacto. El modelo más grande llega a poco más de setenta y cinco por ciento en Online-Mind2Web.
+Martín: Eso queda por encima de GLM cinco punto tres Flash, que tiene casi setenta y uno, y de Claude Opus cuatro punto seis, con casi sesenta y seis.
+Lucía: ¿Y en WebVoyager?
+Martín: Noventa y cuatro por ciento.
+Lucía: Lo que más me gusta es que liberan todo: pesos, datos, código de entrenamiento y el arnés de evaluación.
+Martín: Coincido. Que sea abierto de punta a punta vale más que el número del benchmark. Igual, un benchmark de navegación no es tu sitio con captcha y sesiones que se caen.
+Lucía: Tercera. AWS y Anthropic anunciaron Claude on-premises, o sea, corriendo en los centros de datos del propio cliente.
+Martín: Eso no lo habíamos visto antes.
+Lucía: Va con AWS AI Factories, sobre chips Trainium o GPUs de Nvidia. Y dicen que Nitro versión siete aísla los prompts y las salidas.
+Lucía: También lanzan Claude Managed Agents en Bedrock.
+Martín: ¿Fecha? ¿Precio?
+Lucía: Ninguno de los dos. Y ojo, esto sale en TechCrunch, no en una fuente primaria.
+Martín: Entonces es un anuncio con buena dirección y sin letra chica todavía. Para organizaciones reguladas puede ser importante, pero hoy no se puede planificar con eso.
+Lucía: Ayer, de paso, contamos que OpenAI y AWS también ampliaron su alianza, con modelos GPT seis de ciberseguridad en Bedrock y agentes administrados en preview.
+Martín: AWS está juntando a todos en el mismo lugar.
+Martín: Cuarta, y esta me gusta mucho. Hugging Face presentó Voice Code Bench.
+Martín: Es un benchmark de transcripción que mide si el modelo acierta los datos críticos, no solo cuántas palabras le erra.
+Lucía: O sea, más allá del WER, la tasa de error por palabra.
+Martín: Claro. Son trescientos clips de audio de trabajo con casi mil quinientos valores anotados.
+Martín: Whisper large versión tres y Parakeet TDT tienen casi el mismo WER, alrededor del diez por ciento.
+Lucía: ¿Y en los datos?
+Martín: Whisper acierta algo más de ochenta y siete por ciento de las entidades. Parakeet, casi setenta y nueve.
+Lucía: Ocho puntos y medio de diferencia con el mismo WER. Eso es mucho.
+Martín: Mi opinión: es de lo más útil de la semana. Si transcribís audios con montos o códigos, el WER te puede engañar. Y los pesos, el dataset y el código de puntaje son públicos.
+Lucía: Quinta. Hugging Face publicó su informe de otoño sobre el estado del código abierto en su plataforma.
+Lucía: El Hub ya supera los tres millones de modelos públicos.
+Martín: Eso es cantidad, no calidad. ¿Qué dato tiene más jugo?
+Lucía: El de DeepSWE, un benchmark de tareas de programación. GLM cinco punto tres y Kimi K tres resuelven sesenta y nueve por ciento de las tareas.
+Lucía: Claude Fable cinco resuelve setenta. Pero los abiertos cuestan cerca de setenta por ciento menos por tarea.
+Martín: Un punto de diferencia a menos de un tercio del costo. Eso da para pensar.
+Lucía: Pero en ciencia el hueco es grande. En Terminal-Bench-Science es trece contra sesenta y tres por ciento.
+Martín: Bien que lo digan. No es "lo abierto ya alcanzó a todo". Depende mucho de la tarea.
+Martín: Y la sexta, de IBM Research. Lo que llaman harness engineering, la ingeniería del arnés.
+Lucía: Todo lo que rodea al modelo: herramientas, instrucciones, cómo se encadenan los pasos.
+Martín: Eso. Su agente CUGA, con el mismo modelo, GPT-OSS de ciento veinte mil millones de parámetros, pasó de doce a casi sesenta y ocho por ciento en selección de herramientas.
+Martín: Y en preguntas de varios pasos, de diecinueve a casi cincuenta y tres.
+Lucía: ¿Y en lo que es más de datos?
+Martín: En las APIs de BI llegó a cuarenta y siete por ciento, contra casi cuarenta y dos de una referencia hecha con LangGraph ReAct.
+Lucía: Ahí la ventaja es más chica.
+Martín: Sí. Y ellos mismos aclaran que es una sola corrida con un solo modelo. Así que lo tomo como pista, no como ley.
+Lucía: Y va en línea con ShellBench, del viernes pasado, que decía que los mejores agentes fallan más de un tercio de las tareas cotidianas.
+Martín: Exacto. El modelo solo no alcanza.
+
+## Para desarrolladores
+Lucía: Bueno, ¿qué le cambia todo esto a quien programa o arma datos?
+Martín: Para mí lo más fuerte es lo de Anthropic. Si vas a pedirle a un agente que revise código, dale el invariante.
+Lucía: Once a ciegas contra veinte con la regla escrita.
+Martín: Eso. No le digas "buscá bugs". Decile "este total nunca puede ser negativo" o "esta lista siempre tiene que quedar ordenada".
+Lucía: Y es algo que ya sabés de tu propio código. Solo hay que escribirlo.
+Martín: Segundo, lo de IBM. Antes de cambiar de modelo, revisá el arnés.
+Lucía: Cómo describís las herramientas, cuántas le das, cómo le pasás los resultados.
+Martín: Ellos con el mismo modelo multiplicaron por más de cinco el acierto en selección de herramientas.
+Lucía: Con la aclaración de que es una corrida sola.
+Martín: Sí, sí. Pero como orden de prioridades me sirve.
+Lucía: Tercero, el informe de Hugging Face. Para tareas de programación tipo DeepSWE, un modelo abierto anda muy parecido y sale bastante menos.
+Lucía: Para tareas científicas, no.
+Martín: O sea: medí en tu caso antes de casarte con un modelo.
+Lucía: Y lo de Voice Code Bench para quien trabaja con audio. Si tu pipeline transcribe y después extrae datos, medí el acierto de los datos, no el WER.
+Martín: Y MolmoWeb dos para quien tiene que automatizar sitios que no tienen API. Al ser abierto, lo podés correr y evaluar vos.
+Lucía: Con cuidado, porque navegar sitios ajenos siempre tiene sus vueltas.
+
+## Oportunidades de consultoría
+Martín: Hoy no vamos a la pyme. Vamos a un equipo de operaciones de una empresa mediana.
+Lucía: Contame el problema.
+Martín: Pensá en un equipo que recibe pedidos o reclamos por audios de WhatsApp. Con montos, números de pedido, códigos de producto.
+Martín: Alguien escucha cada audio y carga los datos a mano en una planilla o en el sistema.
+Lucía: Y la tentación es meter un transcriptor y listo.
+Martín: Justo. Y lo que muestra Voice Code Bench es que dos modelos con el mismo error por palabra pueden fallar muy distinto en los datos que importan.
+Lucía: Entonces la idea sería...
+Martín: Primero, una evaluación. Tomar una muestra de sus propios audios, anotar a mano los montos y los códigos, y medir qué modelo los acierta mejor.
+Martín: Recién después, automatizar: transcribir, extraer los campos y dejar una cola de revisión para lo dudoso.
+Lucía: ¿Qué haría falta?
+Martín: Permiso para usar esos audios, alguien del equipo que conozca los códigos para anotar la muestra, y definir qué pasa cuando el modelo no está seguro.
+Lucía: Y no prometer que se elimina la carga manual. Lo que se ofrece es saber con números qué tan bien anda antes de invertir.
+Martín: Exacto. Es una idea para explorar, no una garantía.
+
+## Una cosa para probar hoy
+Lucía: La cosa para probar hoy sale de la nota de Anthropic. Media hora alcanza.
+Martín: Dale, contame el paso a paso.
+Lucía: Uno. Elegí una función de tu código que haga una cuenta o una transformación que te importe. Algo chico.
+Lucía: Dos. Escribí en una sola frase la regla que siempre tiene que cumplirse. Por ejemplo, "la suma de las partes es igual al total".
+Martín: El invariante.
+Lucía: Eso. Tres. Abrí tu agente de código de siempre y pedile que revise la función, sin darle la regla. Guardá lo que encuentra.
+Lucía: Cuatro. En una conversación nueva, pedile lo mismo pero pasándole la regla, y que busque entradas que la rompan.
+Martín: Y comparás las dos respuestas.
+Lucía: Cinco. Si te propone una entrada que rompe la regla, convertila en un test y corrélo.
+Martín: Así no le creés al agente de palabra, lo comprobás.
+Lucía: Exacto. Y si no encuentra nada, igual te quedás con la regla escrita, que ya es ganancia.
+
+## Quedaron afuera
+Martín: Antes de irnos, algunas notas que quedaron afuera, por si quieren que las sumemos.
+Lucía: Ocho empresas firmaron una declaración conjunta sobre la migración a criptografía post-cuántica. Sale en el blog de OpenAI.
+Martín: No entró porque no tiene plazos ni cifras. Es una declaración de intenciones.
+Lucía: OpenAI y Salesforce ampliaron su alianza, con un plugin de Salesforce, dots y algo llamado Slack Voice.
+Martín: Quedó afuera porque es un anuncio de alianza con poco dato duro.
+Lucía: Y Latent Space publicó una nota sobre Canva: modelo propio, evaluaciones y MCP para todos.
+Martín: Esa no entró porque es una nota de segunda mano y no pudimos verificarla con Canva.
+Lucía: Si alguna les interesa, nos avisan.
+
+Martín: Eso es todo por hoy, nos escuchamos mañana en Radar IA.
