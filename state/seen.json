@@ -1739,6 +1739,36 @@
       "url": "https://openai.com/index/openai-aws-reinvent-2026",
       "title": "OpenAI y AWS amplían su alianza: modelos GPT-6 de ciberseguridad en Bedrock y agentes administrados en preview",
       "date": "2026-12-02"
+    },
+    {
+      "url": "https://anthropic.com/research/finding-logic-bugs",
+      "title": "Anthropic: la revisión de código agéntica encuentra bugs lógicos que el fuzzing no ve",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "title": "Ai2 publica MolmoWeb 2, agentes web visuales abiertos de 4B a 27B",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
+      "title": "AWS lleva Claude a los centros de datos propios y lanza Claude Managed Agents en Bedrock",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "title": "Voice Code Bench: medir si la transcripción acierta los datos críticos, no solo el WER",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "title": "Harness engineering: cómo IBM subió su agente CUGA en el benchmark VAKRA",
+      "date": "2026-12-03"
     }
   ]
 }
