@@ -1,0 +1,48 @@
+{
+  "title": "Radar IA, 4 de diciembre: cuánto crece el uso de modelos de razonamiento en empresas, Cursor ahora es Grok Build y llega Qwen 4",
+  "summary": "OpenAI mide que los pedidos a modelos de razonamiento por usuario de empresa crecieron 3,5 veces en siete meses. Cursor pasa a llamarse Grok Build, Astral lanza ty 1.0 y Datasette suma importación de CSV grandes. Además, Qwen 4 con licencia abierta y el análisis de Raschka sobre cuánto se atrasan los modelos abiertos.",
+  "stories": [
+    {
+      "title": "OpenAI mide la demanda de modelos de frontera en empresas: 3,5x en pedidos de razonamiento por usuario",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence/"
+    },
+    {
+      "title": "Cursor pasa a llamarse Grok Build tras la fusión con los productos de código de Grok",
+      "url": "https://grok.com/news/cursor-is-now-grok-build"
+    },
+    {
+      "title": "ty 1.0: el verificador de tipos de Astral llega a producción",
+      "url": "https://astral.sh/blog/ty-1.0"
+    },
+    {
+      "title": "Datasette 1.0a46: importación de CSV de cualquier tamaño desde el navegador",
+      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/"
+    },
+    {
+      "title": "Qwen 4: modelo MoE multimodal de 35B (3.8B activos) con 1M de contexto y licencia Apache-2.0",
+      "url": "https://huggingface.co/blog/qwen4"
+    },
+    {
+      "title": "Cuánto se atrasan los modelos open-weight: entre 2 y 6 meses del frontier según Raschka",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
+    }
+  ],
+  "discarded": [
+    {
+      "title": "ChatGPT lleva 'dots', su asistente proactivo, a Plus en todo el mundo",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+    },
+    {
+      "title": "Datasette Charts: gráficos directamente sobre tus datos (Advent Day 2)",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/"
+    },
+    {
+      "title": "Molmo 3 de Ai2: modelo visión-lenguaje abierto de 4B y 8B con comprensión 3D",
+      "url": "https://huggingface.co/blog/allenai/molmo3"
+    },
+    {
+      "title": "Prelude 9B: primer modelo base abierto de OpenEuroLLM, entrenado con 10T de tokens en 35 idiomas",
+      "url": "https://openeurollm.eu/blog/prelude-announcement"
+    }
+  ]
+}

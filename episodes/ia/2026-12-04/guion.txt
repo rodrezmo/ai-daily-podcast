@@ -1,0 +1,100 @@
+## Titulares
+Lucía: Buen día, es viernes cuatro de diciembre y esto es Radar IA.
+Martín: Hola, hola. Hoy hay seis notas, y varias son para meter las manos en el código.
+Lucía: Arranco con datos. OpenAI publicó un estudio sobre cuánto usan las empresas sus modelos de razonamiento de frontera.
+Martín: ¿Y qué midieron?
+Lucía: Entre el veinte de abril y el veintidós de noviembre, los pedidos semanales a esos modelos, por usuario de empresa, crecieron tres veces y media.
+Lucía: El total de pedidos, en cambio, creció bastante menos: uno coma cuatro veces.
+Martín: O sea que no es que la gente usa más la herramienta en general, sino que se mueve hacia los modelos que piensan más.
+Lucía: Eso dicen. Y los campos técnicos, como ingeniería y sistemas, usan más estos modelos que áreas como administración o ventas.
+Martín: Hay otro dato, ¿no? Lo de los departamentos.
+Lucía: Sí. Miraron diecinueve departamentos y la mejora en GDPval, su prueba de tareas laborales, correlaciona cero coma treinta y cuatro con el crecimiento de uso.
+Martín: Cero coma treinta y cuatro es una correlación moderada, tirando a floja. Y es un estudio de OpenAI sobre productos de OpenAI.
+Lucía: Totalmente. Sirve como señal de adopción, no como prueba independiente.
+Martín: Segunda. Cursor ya no se llama Cursor. Ahora es Grok Build.
+Lucía: Esto ya lo contamos el martes, cuando SpaceXSI absorbió la herramienta y la marca. Hoy hay detalles en el anuncio oficial de Grok.
+Martín: La app de escritorio pasa a ser Grok Build, con una ventana de agentes reescrita que, según ellos, es tres veces más ágil.
+Lucía: Ese tres veces es de ellos, ojo. No hay medición externa.
+Martín: La app de terminal suma el arnés de agentes de Cursor y también modelos de Anthropic y de Google.
+Lucía: Y lo práctico: desde el siete de diciembre, en Slack y en GitHub hay que mencionar arroba Build en vez de arroba Cursor.
+Martín: Eso es el lunes. Si tenés algo automatizado que dependa de esa mención, revisalo hoy.
+Lucía: Tercera, también la tocamos el miércoles: ty uno punto cero, el verificador de tipos de Python de Astral, ya se recomienda para producción.
+Martín: Los números que da la nota: OpenAI lo usa como verificador por defecto en millones de líneas de Python.
+Martín: Con una aceleración mediana de veinticuatro veces y setenta y tres por ciento menos de memoria pico.
+Lucía: Y ahora soporta Django, con el paquete django-types.
+Martín: Un detalle: la fecha la tomamos de la nota de Simon Willison, no de la página de Astral directamente.
+Lucía: Me parece de lo más sólido del día. Es una herramienta concreta, con números de un usuario grande.
+Martín: Cuarta, más chiquita pero muy útil. Datasette, la herramienta de Simon Willison, sacó la alfa cuarenta y seis de su versión uno punto cero.
+Lucía: Lo nuevo es que podés importar archivos ce ese ve de cualquier tamaño desde el navegador.
+Martín: Procesa el archivo en streaming y lo manda en lotes a la api de inserción de Datasette.
+Lucía: En el video importa veintiséis mil filas de iNaturalist en segundos, y después tenés facetas, elegís y ordenás columnas.
+Martín: Es una alfa, así que no es para montar algo crítico encima. Pero para explorar una planilla grande, viene bárbaro.
+Lucía: Quinta. Alibaba publicó Qwen cuatro, un modelo de pesos abiertos, y la nota está en el blog de Hugging Face.
+Martín: Contame el número de parámetros, que con estos siempre me pierdo.
+Lucía: Unos treinta y cinco mil millones de parámetros principales, pero es una mezcla de expertos. Por cada token se activan casi cuatro mil millones.
+Lucía: Acepta texto, imagen y video de entrada, tiene un millón de tokens de contexto y licencia Apache dos.
+Martín: Y viene con archivos ge ge u efe listos, en tres niveles de cuantización. Eso es para correrlo en tu máquina.
+Lucía: Ahora, lo flojo: la nota no trae ningún puntaje de benchmark.
+Lucía: Solo dice que es comparable a Qwen tres punto ocho Flash Next.
+Martín: Entonces, prometedor en el papel, pero hasta que alguien lo mida, no sabemos qué tan bueno es.
+Lucía: Y la sexta va justo con esto. Sebastian Raschka escribió en su blog cuánto se atrasan los modelos abiertos respecto de los cerrados.
+Martín: ¿Y cuánto se atrasan?
+Lucía: Usó el índice de progreso de Artificial Analysis. El mejor abierto, Kimi K tres punto uno Pro, con trescientos treinta y siete puntos, iguala a un modelo cerrado de unos tres meses antes.
+Lucía: El mejor abierto de Estados Unidos es Amazon Ergo, con trescientos veintitrés puntos. Ese queda casi seis meses atrás.
+Martín: Ergo es el que contamos el miércoles, el de pesos abiertos de Amazon.
+Lucía: Ese. Y entre el líder chino y el estadounidense de pesos abiertos hay unos tres meses.
+Martín: Lo honesto: es el análisis de un autor con un índice de terceros. Y él mismo aclara que los atrasos pueden estar subestimados.
+Lucía: Igual, la idea de fondo sirve. Hablamos de meses, no de años.
+
+## Para desarrolladores
+Martín: Bueno, ¿qué cambia el lunes para alguien que programa o arma datos?
+Lucía: Lo primero, lo más urgente: si usás Cursor con integraciones en Slack o GitHub, cambiá la mención a arroba Build antes del siete.
+Martín: Y fijate si tenés documentación interna o plantillas que digan arroba Cursor. Ese tipo de cosa se rompe callada.
+Lucía: Segundo, ty. Si mantenés pipelines de datos en Python, el chequeo de tipos suele ser de los pasos lentos de la integración continua.
+Martín: Veinticuatro veces más rápido en la mediana, si se repite en tu código, te cambia el día.
+Lucía: Pero esos son números de OpenAI en su base de código. En la tuya pueden ser otros.
+Martín: Claro. Y si trabajás con Django, ahora tenés soporte con django-types, que antes era una excusa para no probarlo.
+Lucía: Tercero, modelos locales. Con Qwen cuatro tenés pocos parámetros activos, contexto largo y archivos listos para cuantizado.
+Martín: Y el análisis de Raschka te da un argumento para decidir. Si lo abierto está unos meses atrás, para muchas tareas de datos alcanza.
+Lucía: Para extraer campos, clasificar, resumir. No necesariamente para lo más difícil.
+Martín: Y lo de OpenAI va en el mismo sentido, pero desde el otro lado. Las empresas están pasando a los modelos de razonamiento.
+Lucía: O sea, la decisión ya no es si usar IA, sino qué modelo para qué tarea, y cuánto cuesta.
+Martín: Y Datasette, para cuando te llega una planilla enorme y querés mirarla antes de escribir una línea de código.
+
+## Oportunidades de consultoría
+Lucía: Hoy quiero pensar en otro perfil. No la pyme, sino un estudio de profesionales independientes, por ejemplo un estudio contable chico.
+Martín: Dale. ¿Cuál es el problema?
+Lucía: Les llegan fotos de comprobantes, facturas escaneadas, planillas de clientes. Y una parte la cargan a mano.
+Martín: Y muchas veces no quieren, o no pueden, mandar esos datos a un servicio externo.
+Lucía: Ahí entra Qwen cuatro. Acepta imágenes de entrada, tiene licencia permisiva y se puede correr dentro de la oficina.
+Martín: La idea sería: el modelo local lee el comprobante y saca unos pocos campos a una tabla.
+Lucía: Fecha, proveedor, monto. Nada más al principio.
+Martín: Y esa tabla, en vez de quedar en otro Excel, la subís a Datasette para que el estudio la filtre y la explore desde el navegador.
+Lucía: ¿Qué haría falta? Una máquina con memoria suficiente, una muestra real de comprobantes del estudio y alguien que revise.
+Martín: Y acá hay que ser muy claros. Como la nota no trae benchmarks, lo primero es una prueba chica con documentos reales.
+Lucía: Medir cuántos campos saca bien y cuántos hay que corregir. Recién ahí se ve si vale la pena.
+Martín: Es una idea para explorar, no algo que se pueda prometer de entrada.
+
+## Una cosa para probar hoy
+Martín: Propongo algo de media hora: medir ty en tu propio repo.
+Lucía: Contame el paso a paso.
+Martín: Uno. Elegí un proyecto de Python que ya tenga chequeo de tipos, idealmente uno de datos que sea mediano.
+Martín: Dos. Corré tu verificador actual y anotá cuánto tarda y cuántos errores marca.
+Lucía: Con el reloj, nada sofisticado.
+Martín: Tres. Instalá ty con el gestor de paquetes que uses y corrélo sobre el mismo proyecto.
+Martín: Cuatro. Compará el tiempo. Y mirá si la memoria cambia, si tu máquina te lo deja ver fácil.
+Lucía: Cinco, y esto es lo importante: compará los errores. Puede que uno marque cosas que el otro no.
+Martín: Y si es un proyecto con Django, sumá django-types antes de correrlo.
+Lucía: Al final tenés tu propio número, en vez del veinticuatro veces de la nota. Ese es el que vale.
+
+## Quedaron afuera
+Lucía: Antes de irnos, algunas notas que quedaron afuera, por si quieren que las sumemos.
+Martín: ChatGPT lleva dots, su asistente proactivo, a los usuarios Plus en todo el mundo.
+Lucía: Es una ampliación de un producto de consumo. Para quien programa o tiene una consultoría, poco impacto práctico.
+Martín: Ai2 sacó Molmo tres, un modelo abierto de visión y lenguaje de cuatro y ocho mil millones de parámetros, con comprensión tres de.
+Lucía: Lo dejamos porque es muy parecido a MolmoWeb dos, que contamos ayer.
+Martín: OpenEuroLLM presentó Prelude nueve be, su primer modelo base abierto, entrenado en treinta y cinco idiomas.
+Lucía: No entró porque no pudimos verificar la fecha y no trae benchmarks.
+Martín: Y Simon Willison publicó Datasette Charts, gráficos directamente sobre tus datos.
+Lucía: De esa solo pudimos confirmar el título y la fecha, sin datos. Si sale algo más concreto, la retomamos.
+Martín: Buen fin de semana, y el lunes volvemos con más Radar IA.
