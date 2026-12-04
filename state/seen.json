@@ -1769,6 +1769,36 @@
       "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
       "title": "Harness engineering: cómo IBM subió su agente CUGA en el benchmark VAKRA",
       "date": "2026-12-03"
+    },
+    {
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "title": "OpenAI mide la demanda de modelos de frontera en empresas: 3,5x en pedidos de razonamiento por usuario",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://grok.com/news/cursor-is-now-grok-build",
+      "title": "Cursor pasa a llamarse Grok Build tras la fusión con los productos de código de Grok",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://astral.sh/blog/ty-1.0",
+      "title": "ty 1.0: el verificador de tipos de Astral llega a producción",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1",
+      "title": "Datasette 1.0a46: importación de CSV de cualquier tamaño desde el navegador",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://huggingface.co/blog/qwen4",
+      "title": "Qwen 4: modelo MoE multimodal de 35B (3.8B activos) con 1M de contexto y licencia Apache-2.0",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "title": "Cuánto se atrasan los modelos open-weight: entre 2 y 6 meses del frontier según Raschka",
+      "date": "2026-12-04"
     }
   ]
 }

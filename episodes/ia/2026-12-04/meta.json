@@ -44,5 +44,10 @@
       "title": "Prelude 9B: primer modelo base abierto de OpenEuroLLM, entrenado con 10T de tokens en 35 idiomas",
       "url": "https://openeurollm.eu/blog/prelude-announcement"
     }
-  ]
+  ],
+  "guid": "ia-2026-12-04",
+  "bytes": 4356994,
+  "seconds": 507.864,
+  "pub_date": "2026-12-04T06:15:13.827545-03:00",
+  "mp3_url": "https://github.com/rodrezmo/ai-daily-podcast/releases/download/ia-2026-12-04/episode.mp3"
 }
