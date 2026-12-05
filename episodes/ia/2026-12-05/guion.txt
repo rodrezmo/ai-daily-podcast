@@ -1,0 +1,117 @@
+## Titulares
+Lucía: Buen día, hoy es sábado cinco de diciembre y esto es Radar IA.
+Martín: Buen día. Hoy tenemos seis notas, y un par vienen con números que conviene mirar con lupa.
+Lucía: Arranquemos por Amazon. Publicó Ergo, su primer modelo propio de pesos abiertos, pensado para código y agentes.
+Martín: El miércoles ya lo contamos, cuando se presentó como un modelo de un billón cien mil millones de parámetros.
+Lucía: Exacto. Ahora salió la página oficial con cifras.
+Lucía: Reportan setenta y cuatro coma dos por ciento en DeepSWE.
+Martín: ¿Y el costo?
+Lucía: Un dólar con cuarenta y uno por tarea en AI SWE. Kimi K tres punto uno Pro, en la misma prueba, sale un dólar con cincuenta y ocho.
+Martín: O sea, un poco más barato. Pero ojo, son números de la propia Amazon.
+Lucía: Y hay algo raro. La página no dice qué licencia tiene ni dónde se descarga.
+Martín: Un modelo abierto que no te dice dónde bajarlo. Mi opinión: interesante, pero hasta que no haya evaluaciones independientes, es un folleto.
+Lucía: Segunda. OpenAI lleva los dots a más gente en ChatGPT.
+Martín: Recordemos qué son.
+Lucía: Son asistentes proactivos que toman tareas continuas. No esperan que les escribas, siguen laburando en algo.
+Lucía: Quedan disponibles a nivel global en Plus, Pro, Business Standard y Premium. Y llegan al Espacio Económico Europeo, al Reino Unido y a Suiza.
+Martín: Y en Enterprise hay un detalle que importa.
+Lucía: Sí. Ahí se activan por defecto. Son gratis hasta el trece de enero de dos mil veintisiete, y desde el catorce de enero se cobran.
+Martín: Eso es lo que yo miraría. Algo que viene prendido por defecto y que después se cobra es una factura sorpresa esperando a pasar.
+Lucía: También traen integraciones, con Slack y con más de diez mil plugins.
+Martín: Opinión honesta: el salto de chat a agente es real. Pero si administrás una cuenta Enterprise, anotá esa fecha en el calendario.
+Lucía: Tercera, y sigue con OpenAI. Amplía su alianza con Salesforce.
+Martín: ¿Qué trae concretamente?
+Lucía: Un plugin de Salesforce para ChatGPT, en beta, para Marketing, Revenue y Sales Cloud.
+Lucía: Y un plugin de Tableau que ya está disponible. Te deja explorar datos y publicar visualizaciones de vuelta en Tableau.
+Martín: Eso es lo más jugoso para nosotros. Preguntás en ChatGPT y el gráfico termina en tu tablero.
+Lucía: Además, Slack Voice va a usar GPT-Live, y los dots pueden trabajar con datos de Salesforce.
+Martín: Y hay control de administrador sobre las acciones de escritura, que es lo mínimo que pediría.
+Lucía: Mi opinión: es de las pocas notas de alianzas que traen algo usable hoy, no solo una foto de dos logos.
+Martín: Cuarta. Ai2 publicó Molmo tres.
+Lucía: El jueves hablamos de MolmoWeb dos, también de Ai2. Esta es otra familia.
+Martín: Molmo tres es un modelo abierto de visión y lenguaje con comprensión en tres dimensiones.
+Martín: Viene en dos tamaños, de cuatro mil millones y de ocho mil millones de parámetros.
+Lucía: Y abierto de verdad: pesos, datos y código.
+Martín: En su benchmark tres D, que se llama MVP-Eval, saca sesenta y seis coma seis. El mejor modelo cerrado saca doce coma tres.
+Lucía: Pará. ¿El benchmark es de ellos?
+Martín: Sí, y son sus propias pruebas. Así que esa diferencia tan grande hay que tomarla con cuidado.
+Lucía: Se entrenó con unos veintidós millones de ejemplos y trae once datasets nuevos.
+Martín: Opinión: muy bueno para quien trabaja con visión o robótica y quiere algo auditable. Para una pyme, todavía queda lejos.
+Lucía: Quinta. Simon Willison mostró Datasette Charts.
+Martín: Es un plugin que te sugiere gráficos según la forma de tus datos.
+Lucía: Mira las columnas y te propone líneas, barras, mapas de calor o diagramas de caja.
+Martín: El lunes contamos que habían salido más tipos de gráfico en Datasette. Esto va en la misma línea.
+Lucía: Es el día dos de su serie Datasette Advent. Y aclaremos: la nota es un enlace a un video, no un anuncio con datos técnicos.
+Martín: Opinión: poca sustancia en la nota, pero la idea es útil. Para un informe rápido desde un CSV, te ahorra montar una herramienta de BI.
+Lucía: Y la sexta. Nueve empresas firmaron una declaración sobre criptografía post-cuántica.
+Martín: ¿Quiénes?
+Lucía: Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI y Oracle.
+Lucía: Respaldan la guía del gobierno de Estados Unidos de adoptar lo antes posible los algoritmos post-cuánticos del NIST.
+Martín: ¿Con algún plazo?
+Lucía: Ninguno. El texto no fija fechas concretas.
+Martín: Mi opinión: es más un aviso de seguridad que una novedad de IA. Pero si administrás sistemas con datos sensibles, vale la pena tenerlo en el radar.
+
+## Para desarrolladores
+Martín: Vamos a lo que cambia en el día a día de quien programa o arma datos.
+Lucía: Para mí lo primero es el plugin de Tableau.
+Lucía: Si ya trabajás con Tableau, ahora podés explorar los datos desde ChatGPT y publicar la visualización de vuelta.
+Martín: Eso cambia quién hace la primera exploración. Capaz no sos vos, es alguien de negocio preguntando.
+Lucía: Y ahí aparece tu trabajo real. Que los datos estén bien modelados, porque si no, el modelo va a contestar cualquier cosa con mucha seguridad.
+Martín: Y revisar los permisos de escritura. La nota dice que el admin los controla. Bueno, alguien tiene que configurarlo.
+Lucía: Segundo, los dots. Si tu organización tiene Enterprise, vienen prendidos.
+Martín: Entonces hay que saber qué están tocando. A qué plugins tienen acceso, qué integraciones tienen habilitadas.
+Lucía: Y antes del catorce de enero, decidir si se quedan o se apagan.
+Martín: Tercero, Ergo. Si armás agentes de código, es una opción más para mirar.
+Lucía: Pero yo no cambiaría nada todavía. Sin licencia clara y sin lugar de descarga, no hay mucho para probar.
+Martín: Coincido. Esperamos evaluaciones de afuera.
+Lucía: Y lo último, más de nicho. Si hacés algo con imágenes, Molmo tres trae once datasets nuevos abiertos. Eso solo ya puede servir para entrenar o comparar.
+Martín: Y una más, que no es de IA pero te toca si manejás infraestructura. Lo de la criptografía post-cuántica.
+Lucía: ¿Qué harías con eso hoy, si no hay plazos?
+Martín: Nada urgente. Pero sí empezar a anotar dónde guardás datos sensibles y qué cifrado usan. Cuando lleguen los plazos, vas a querer esa lista hecha.
+Lucía: Tiene sentido. Que nueve empresas grandes firmen lo mismo suele ser señal de que algo viene.
+Martín: O de que les conviene que viniera. Pero en este caso no cuesta nada prepararse.
+
+## Oportunidades de consultoría
+Martín: Hoy no vamos con la pyme. Vamos con el equipo de operaciones de una empresa mediana.
+Lucía: ¿Por qué ese perfil?
+Martín: Porque la nota de Tableau le calza justo. Pensá en un equipo que ya tiene Tableau, pero los tableros los arma una sola persona.
+Lucía: Y el resto le pide todo a esa persona por WhatsApp.
+Martín: Exacto. "¿Me sacás las ventas por sucursal del mes pasado?" Y así veinte veces por semana.
+Lucía: Ese es el problema. Un cuello de botella en una persona.
+Martín: La idea sería ofrecer un piloto. Conectar el plugin de Tableau en ChatGPT para que operaciones haga esas preguntas directo y publique el gráfico en Tableau.
+Lucía: ¿Y qué se automatiza, concretamente?
+Martín: Las consultas repetidas y los gráficos de rutina. La persona de datos deja de ser una ventanilla.
+Lucía: ¿Qué haría falta?
+Martín: Primero, que tengan ChatGPT en un plan que permita el plugin, y Tableau, obviamente.
+Martín: Segundo, ordenar las fuentes de datos para que las preguntas tengan respuestas consistentes.
+Lucía: Y tercero, definir con el admin quién puede escribir y quién solo mirar.
+Martín: Eso. Y lo vendés como prueba acotada, con un par de preguntas frecuentes. No como solución mágica.
+Lucía: Sin prometer horas ahorradas ni nada por el estilo. Primero se mide.
+Martín: Y si el piloto anda, el paso siguiente es natural. Ver si los dots pueden tomar alguna de esas tareas de forma continua.
+Lucía: Pero eso ya con la fecha de cobro en la mano, para que nadie se lleve una sorpresa en enero.
+
+## Una cosa para probar hoy
+Lucía: Para hoy, algo que se hace en menos de media hora.
+Martín: Ayer contamos que Datasette uno punto cero alfa cuarenta y seis permite importar CSV de cualquier tamaño desde el navegador.
+Lucía: Y hoy tenemos el plugin de gráficos. Juntemos las dos cosas.
+Martín: Paso uno. Elegí un CSV real que uses seguido, por ejemplo un export de ventas o de gastos.
+Lucía: Paso dos. Instalá Datasette siguiendo las instrucciones de su documentación. El link está en las notas.
+Martín: Paso tres. Cargá el CSV desde el navegador.
+Lucía: Paso cuatro. Sumá el plugin Datasette Charts.
+Martín: Paso cinco. Abrí la tabla y fijate qué gráficos te propone según las columnas.
+Lucía: ¿Y qué tengo que mirar?
+Martín: Si las sugerencias tienen sentido para tus datos. Si te propone un mapa de calor donde no corresponde, ahí aprendés cómo decide.
+Lucía: Y si querés ver cómo lo usa Simon, el video está enlazado en las notas.
+
+## Quedaron afuera
+Martín: Y ahora lo que quedó afuera, por si quieren que lo sumemos otro día.
+Lucía: Primero, Prelude, el primer modelo de OpenEuroLLM. Es un modelo base de nueve mil millones de parámetros, en treinta y cinco idiomas, con licencia Apache dos.
+Martín: No entró porque la página no tiene fecha de publicación verificada, y el modelo instruct todavía no salió. Impacto práctico directo, poco.
+Lucía: Segundo, Datasette uno punto cero alfa cuarenta y siete, que suma relaciones uno a muchos y reordenar columnas arrastrando.
+Martín: Quedó afuera por ser una alfa menor. Ya tuvimos bastante Datasette hoy.
+Lucía: Tercero, Anthropic habría publicado su curva de preentrenamiento y propuesto regular modelos desde diez a la veinticinco FLOPs.
+Martín: Eso lo vimos solo en la cobertura de Latent Space. No abrimos la fuente primaria, así que por ahora queda como no confirmado.
+Lucía: Y cuarto, Ash, de Multiverse. Comprime un modelo de robótica a menos de la mitad para que corra en dispositivos chicos.
+Martín: Afuera porque es un nicho de robótica, lejos de lo que hacemos acá, y los resultados son propios.
+Lucía: Si alguno de esos les interesa, avisen.
+Martín: Gracias por escuchar, buen sábado y nos oímos en el próximo Radar IA.
