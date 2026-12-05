@@ -1799,6 +1799,36 @@
       "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
       "title": "Cuánto se atrasan los modelos open-weight: entre 2 y 6 meses del frontier según Raschka",
       "date": "2026-12-04"
+    },
+    {
+      "url": "https://aboutamazon.com/amazon-ergo",
+      "title": "Amazon lanza Ergo, modelo de pesos abiertos orientado a código y agentes",
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "title": "OpenAI lleva los 'dots' a más usuarios de ChatGPT, incluidos Europa y Business",
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "title": "OpenAI y Salesforce amplían su alianza: plugin para ChatGPT, dots y plugin de Tableau",
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "title": "Molmo 3 de Ai2: modelo abierto de visión y lenguaje con comprensión 3D (4B y 8B)",
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts",
+      "title": "Datasette Charts: gráficos sugeridos automáticamente según la forma de los datos",
+      "date": "2026-12-05"
+    },
+    {
+      "url": "https://anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "title": "Anthropic y otras ocho empresas piden migrar ya a criptografía post-cuántica",
+      "date": "2026-12-05"
     }
   ]
 }

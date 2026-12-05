@@ -1,48 +1,53 @@
 {
- "title": "Radar IA, 5 de diciembre: Amazon abre Ergo, los dots de ChatGPT llegan a Europa y Tableau se enchufa a ChatGPT",
- "summary": "Amazon publica Ergo, su primer modelo de pesos abiertos para código y agentes. OpenAI expande los dots de ChatGPT y suma un plugin de Tableau junto a Salesforce. Además, Molmo 3 de Ai2, Datasette Charts y el pedido conjunto de migrar a criptografía post-cuántica.",
- "stories": [
-  {
-   "title": "Amazon lanza Ergo, modelo de pesos abiertos orientado a código y agentes",
-   "url": "https://www.aboutamazon.com/amazon-ergo"
-  },
-  {
-   "title": "OpenAI lleva los 'dots' a más usuarios de ChatGPT, incluidos Europa y Business",
-   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
-  },
-  {
-   "title": "OpenAI y Salesforce amplían su alianza: plugin para ChatGPT, dots y plugin de Tableau",
-   "url": "https://openai.com/index/expanding-our-salesforce-partnership/"
-  },
-  {
-   "title": "Molmo 3 de Ai2: modelo abierto de visión y lenguaje con comprensión 3D (4B y 8B)",
-   "url": "https://huggingface.co/blog/allenai/molmo3"
-  },
-  {
-   "title": "Datasette Charts: gráficos sugeridos automáticamente según la forma de los datos",
-   "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/"
-  },
-  {
-   "title": "Anthropic y otras ocho empresas piden migrar ya a criptografía post-cuántica",
-   "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
-  }
- ],
- "discarded": [
-  {
-   "title": "Prelude 9B: primer modelo de OpenEuroLLM, base multilingüe Apache 2.0",
-   "url": "https://openeurollm.eu/blog/prelude-announcement"
-  },
-  {
-   "title": "Datasette 1.0a47: relaciones uno a muchos y reordenar columnas",
-   "url": "https://simonwillison.net/2026/Dec/2/datasette/"
-  },
-  {
-   "title": "Anthropic publica su curva de pretraining y propone umbral de regulación de 1e25 FLOPs",
-   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
-  },
-  {
-   "title": "Ash: modelo compacto de IA física para robots en el borde",
-   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
-  }
- ]
+  "title": "Radar IA, 5 de diciembre: Amazon abre Ergo, los dots de ChatGPT llegan a Europa y Tableau se enchufa a ChatGPT",
+  "summary": "Amazon publica Ergo, su primer modelo de pesos abiertos para código y agentes. OpenAI expande los dots de ChatGPT y suma un plugin de Tableau junto a Salesforce. Además, Molmo 3 de Ai2, Datasette Charts y el pedido conjunto de migrar a criptografía post-cuántica.",
+  "stories": [
+    {
+      "title": "Amazon lanza Ergo, modelo de pesos abiertos orientado a código y agentes",
+      "url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+      "title": "OpenAI lleva los 'dots' a más usuarios de ChatGPT, incluidos Europa y Business",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+    },
+    {
+      "title": "OpenAI y Salesforce amplían su alianza: plugin para ChatGPT, dots y plugin de Tableau",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership/"
+    },
+    {
+      "title": "Molmo 3 de Ai2: modelo abierto de visión y lenguaje con comprensión 3D (4B y 8B)",
+      "url": "https://huggingface.co/blog/allenai/molmo3"
+    },
+    {
+      "title": "Datasette Charts: gráficos sugeridos automáticamente según la forma de los datos",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/"
+    },
+    {
+      "title": "Anthropic y otras ocho empresas piden migrar ya a criptografía post-cuántica",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+    }
+  ],
+  "discarded": [
+    {
+      "title": "Prelude 9B: primer modelo de OpenEuroLLM, base multilingüe Apache 2.0",
+      "url": "https://openeurollm.eu/blog/prelude-announcement"
+    },
+    {
+      "title": "Datasette 1.0a47: relaciones uno a muchos y reordenar columnas",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette/"
+    },
+    {
+      "title": "Anthropic publica su curva de pretraining y propone umbral de regulación de 1e25 FLOPs",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+    },
+    {
+      "title": "Ash: modelo compacto de IA física para robots en el borde",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+    }
+  ],
+  "guid": "ia-2026-12-05",
+  "bytes": 4745396,
+  "seconds": 556.368,
+  "pub_date": "2026-12-05T06:13:19.568010-03:00",
+  "mp3_url": "https://github.com/rodrezmo/ai-daily-podcast/releases/download/ia-2026-12-05/episode.mp3"
 }
