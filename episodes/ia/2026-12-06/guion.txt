@@ -1,0 +1,112 @@
+## Titulares
+Lucía: Buen día, es domingo seis de diciembre y esto es Radar IA.
+Martín: Buen día. Hoy hay seis notas, y varias tocan voz y audio, así que vamos a hablar bastante de eso.
+Lucía: Arranquemos por lo de política. Anthropic publicó un texto de Jared Kaplan sobre cómo frenar, o al menos dosificar, el desarrollo de modelos de frontera.
+Martín: Esto es una respuesta a OpenAI, ¿no?
+Lucía: Sí. Jakub Pachocki, el científico jefe de OpenAI, había propuesto usar la pérdida de preentrenamiento como vara para poner límites comunes entre laboratorios.
+Martín: La pérdida de preentrenamiento es, a grandes rasgos, qué tan bien predice el modelo el texto antes de cualquier ajuste.
+Lucía: Exacto. Y Kaplan dice que esa métrica sola no alcanza. No ve lo que se gana con aprendizaje por refuerzo, se puede manipular, y empujaría a los laboratorios a hacer más refuerzo, que puede ser más riesgoso.
+Martín: ¿Y el cómputo? Mucha regulación habla de umbrales de cómputo.
+Lucía: Ahí está el dato más jugoso. Dice que la mayoría de los Claude que sacaron este año se entrenaron con menos de diez a la veintiséis operaciones de punto flotante.
+Martín: O sea, por debajo de ese número que se usa como referencia.
+Lucía: Eso. Entonces propone medir varias cosas juntas. La capacidad general del modelo, cuánto puede esquivar a los monitores, y cuánto acelera la IA a la propia investigación en IA.
+Martín: Mi opinión: es razonable, pero es un debate entre los que hacen los modelos. A quien consume una API hoy no le cambia nada.
+Lucía: Coincido. Es contexto. El martes contamos que Anthropic pausaba lanzamientos de frontera y proponía principios de ley, y esto va en la misma línea.
+Martín: Segunda. Simon Willison mostró Datasette Agent, un asistente de IA que explora una base SQLite.
+Lucía: Y se integra con Datasette Charts, del que hablamos ayer.
+Martín: Sí. Lo lindo es que puede anotar un gráfico para explicar, por ejemplo, un hueco en los datos.
+Lucía: ¿Qué modelo usa?
+Martín: El post no lo dice. Tampoco cómo instalarlo. Hay un video y una instancia de prueba donde entrás con tu cuenta de GitHub.
+Lucía: Opinión honesta: poco dato técnico, pero el patrón está buenísimo. Un agente sobre una base chica es justo lo que necesita mucha gente para sus informes.
+Martín: Tercera. Google lanzó Gemini cuatro Live y Gemini cuatro Live Translate.
+Lucía: El dato duro es la latencia. El tiempo hasta el primer audio baja más de tres veces, a unas cuatro décimas de segundo.
+Martín: Y en el benchmark Tau Voice versión dos pasa de sesenta y cinco a casi ochenta puntos.
+Lucía: Live Translate cubre más de setenta idiomas. Está en preview en la API Live y en AI Studio.
+Martín: ¿Precio?
+Lucía: No lo informan.
+Martín: Bueno, ahí está mi reparo. Sin precio y sin probarlo con acento rioplatense, es una promesa. Pero la latencia es lo que más importa en una conversación por voz.
+Lucía: Cuarta, también de Google, más para quien programa. La API de Gemini ahora deja cambiar instrucciones y herramientas a mitad de una conversación sin romper la caché.
+Martín: Eso es más importante de lo que suena.
+Lucía: Está en preview en la Interactions API, para todos los Gemini cuatro. No tiene costo extra; los tokens de esas instrucciones nuevas se cobran como entrada normal.
+Martín: Un detalle: MCP todavía no está soportado.
+Lucía: Mi opinión: es de esas mejoras aburridas que te ahorran plata de verdad.
+Martín: Quinta. Anthropic y OpenAI firmaron una declaración conjunta sobre debilidades criptográficas que encontró la IA.
+Lucía: ¿Qué encontraron?
+Martín: Probando modelos que todavía no lanzaron, sus investigadores hallaron debilidades en la matemática de parte de la criptografía que usa internet.
+Lucía: Eso suena alarmante.
+Martín: Ellos mismos dicen que no es una amenaza inmediata y que no afecta los estándares post-cuánticos del NIST.
+Lucía: Y ayer contamos que Anthropic y otras ocho empresas pedían migrar ya a criptografía post-cuántica. Esto viene a completar esa historia.
+Martín: Sí, y además el texto menciona un anuncio del gobierno de Estados Unidos del dos de diciembre. Las dos empresas van a acelerar la migración de sus sistemas, hasta el primer semestre de dos mil veintisiete.
+Lucía: Opinión: no hay que salir corriendo, pero si manejás datos de clientes, conviene tener un plan de migración escrito.
+Martín: Y la sexta. Microsoft lanzó MAI Transcribe dos punto cinco.
+Lucía: El precio es el titular: diez centavos de dólar por hora de audio.
+Martín: Baja un veintitrés por ciento el error de palabras respecto de la versión anterior, en los sesenta idiomas que ya tenía.
+Lucía: Y en el benchmark FLEURS da un error promedio de cuatro coma cinco por ciento.
+Martín: Está en Foundry, en OpenRouter y en Vercel.
+Lucía: ¿Y español?
+Martín: Ahí está el problema. Dicen sesenta y cinco idiomas, pero la página no los lista. Así que el español no está confirmado.
+Lucía: Opinión: el precio es bajísimo, pero hasta que no lo probemos con alguien hablando rápido desde Rosario, no hay nada que festejar.
+
+## Para desarrolladores
+Martín: Vamos a lo práctico. ¿Qué te llevás vos de todo esto si programás?
+Lucía: Para mí lo más útil es lo de la caché de Gemini.
+Martín: Contame por qué.
+Lucía: Pensá en un agente largo. Hasta ahora, si querías cambiarle las instrucciones o sumarle una herramienta en el medio, en general rompías la caché del prompt.
+Martín: Y volvías a pagar todo el contexto como si fuera nuevo.
+Lucía: Exacto. Ahora agregás un paso de instrucciones de sistema que apunta a la interacción anterior, y con dos campos sumás o sacás herramientas.
+Martín: Y la caché se mantiene.
+Lucía: Eso. Menos costo y menos latencia. Eso sí, es preview y es versión beta, así que no lo metería en producción mañana.
+Martín: Lo segundo es voz. Entre Gemini Live y MAI Transcribe, la parte de audio se está volviendo barata y rápida.
+Lucía: Pero hay que medir bien. Hace unos días contamos Voice Code Bench, que propone ver si la transcripción acierta los datos críticos y no solo el error de palabras.
+Martín: Justamente. Un cuatro por ciento de error puede ser nada, o puede ser el número de documento equivocado.
+Lucía: Y lo tercero es Datasette Agent. Si armás informes, el patrón de agente que mira una base SQLite y te explica el gráfico es copiable.
+Martín: Con la importación de CSV que contamos el viernes, ya tenés el circuito completo dentro de Datasette, aunque todo sigue en alpha.
+Lucía: Y hay un cuarto punto, menos vistoso: lo de criptografía.
+Martín: ¿Qué hacés con eso un lunes a la mañana?
+Lucía: Nada urgente. Pero sí podés empezar por saber qué usás. Qué servicios tuyos cifran datos de clientes, con qué librerías y quién los mantiene.
+Martín: Un inventario, básicamente.
+Lucía: Eso. Las mismas empresas que encontraron el problema dicen que van a migrar en el primer semestre del año que viene. Si ellas se dan ese plazo, vos podés arrancar por la lista.
+Martín: Y de paso, cuando aparezca una actualización de tus librerías que hable de post-cuántico, no la dejes para último momento.
+Lucía: Tal cual. Y una última sobre voz: no te cases con un proveedor. Hoy salieron dos opciones en la misma semana, con datos muy distintos.
+Martín: Google te da latencia y no te da precio. Microsoft te da precio y no te confirma el español.
+Lucía: Así que armá tu código para poder cambiar de motor sin reescribir todo.
+
+## Oportunidades de consultoría
+Lucía: Hoy no vamos con la pyme. Vamos con estudios y profesionales independientes.
+Martín: ¿Un estudio contable, por ejemplo?
+Lucía: Contable, jurídico, de arquitectura, da igual. El problema es el mismo: reuniones con clientes, llamadas, audios de WhatsApp. Todo eso queda en la cabeza de alguien o en notas sueltas.
+Martín: Y después nadie sabe qué se acordó.
+Lucía: Exacto. La idea es un circuito que tome la grabación, la transcriba, y arme un resumen con los acuerdos y las tareas pendientes.
+Martín: Con algo como MAI Transcribe, a diez centavos de dólar la hora de audio, la transcripción en sí deja de ser el costo principal.
+Lucía: Pero ojo, primero hay que probar que entienda bien el español de acá. Eso no está confirmado.
+Martín: ¿Qué haría falta para arrancar?
+Lucía: Tres cosas. Unas grabaciones reales para probar la calidad, con permiso de los clientes. Una regla clara sobre dónde se guardan esos audios, porque son datos sensibles.
+Martín: ¿Y la tercera?
+Lucía: Que una persona del estudio revise el resumen antes de que valga para algo. Sobre todo números y fechas.
+Martín: ¿Y qué se automatiza exactamente? Porque no quiero que suene a reemplazar al contador.
+Lucía: No, para nada. Se automatiza la parte tediosa: pasar el audio a texto, ordenar quién dijo qué y sacar una lista de pendientes.
+Martín: Y eso puede caer en una planilla que el estudio ya usa.
+Lucía: Exacto. No hace falta cambiarles el sistema. Es sumar un paso antes del Excel que ya tienen.
+Martín: Y lo planteamos como una prueba chica, no como solución mágica.
+Lucía: Claro. Es una idea para conversar, no una promesa.
+
+## Una cosa para probar hoy
+Martín: La cosa para probar hoy es simple: hablarle a Gemini cuatro Live en tu propio acento.
+Lucía: Me gusta, porque es justo lo que nadie midió todavía.
+Martín: Paso uno. Entrá a AI Studio de Google con tu cuenta.
+Lucía: Paso dos. Buscá el modo Live, que está en preview, y elegí el modelo nuevo.
+Martín: Paso tres. Hablale en español como hablás vos, rápido, con voseo. Pedile algo concreto, por ejemplo que te tome un pedido o que te explique un trámite.
+Lucía: Paso cuatro. Fijate cuánto tarda en contestar y si te entendió los números y los nombres.
+Martín: Paso cinco. Si querés ir más lejos, probá Live Translate: hablá en español y pedí la respuesta en inglés.
+Lucía: Y anotá lo que falló. En media hora tenés una idea bastante clara de si sirve para atención por voz.
+Martín: Y si lo probás, contanos cómo te fue con el acento.
+
+## Quedaron afuera
+Lucía: Antes de irnos, un par de cosas que quedaron afuera.
+Martín: OpenEuroLLM publicó Prelude, un modelo base totalmente abierto de nueve mil millones de parámetros, entrenado en treinta y cinco idiomas, con licencia Apache.
+Lucía: No entró porque la página no tiene fecha y todavía es solo el modelo base; la versión para chatear llega en unas semanas.
+Martín: Mistral lanzó Vibe, que junta su chat y su agente de código en un solo producto, con un plan Pro de unos quince dólares al mes.
+Lucía: Interesante, tuvo mucho ruido en Hacker News, pero la página tampoco tiene fecha y hoy no le vimos un impacto claro.
+Martín: Y Multiverse Computing presentó Ash, un modelo comprimido para robots, casi un sesenta por ciento más chico que el original.
+Lucía: Los números son de sus propios benchmarks y es de robótica, lejos de lo que hacemos. Si les interesa alguno, avisen.
+Martín: Eso es todo por hoy. Gracias por escuchar, y nos oímos mañana en Radar IA.

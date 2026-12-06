@@ -1,0 +1,44 @@
+{
+  "title": "Radar IA, 6 de diciembre: Gemini 4 Live baja la latencia, Anthropic sobre el umbral de cómputo y criptografía en la mira de la IA",
+  "summary": "Google lanza Gemini 4 Live y Live Translate, y suma cambios de instrucciones y herramientas a mitad de conversación sin romper la caché. Anthropic y OpenAI advierten sobre debilidades criptográficas halladas por IA, y Anthropic discute el umbral de cómputo para regular. Además, MAI Transcribe 2.5 de Microsoft y Datasette Agent.",
+  "stories": [
+    {
+      "title": "Anthropic: por qué el umbral de cómputo es una mala vara para frenar el desarrollo de IA (propone 1e26 FLOPs, no 1e25)",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+    },
+    {
+      "title": "Datasette Agent: asistente de IA para analizar datos en SQLite",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+    },
+    {
+      "title": "Google lanza Gemini 4 Live y Gemini 4 Live Translate",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    {
+      "title": "Gemini API: instrucciones y herramientas a mitad de conversación sin romper la caché",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    },
+    {
+      "title": "Anthropic y OpenAI: declaración conjunta sobre debilidades criptográficas halladas por IA",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+      "title": "Microsoft lanza MAI Transcribe 2.5: 65 idiomas y USD 0,10 por hora de audio",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/"
+    }
+  ],
+  "discarded": [
+    {
+      "title": "OpenEuroLLM publica Prelude 9B, su primer modelo base totalmente abierto",
+      "url": "https://openeurollm.eu/blog/prelude-announcement"
+    },
+    {
+      "title": "Ash: modelo compacto para robots de Multiverse Computing, 58% más chico que pi0.5",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+    },
+    {
+      "title": "Mistral Vibe: asistente y agente de código unificados, desde USD 14,99 al mes",
+      "url": "https://mistral.ai/products/vibe/"
+    }
+  ]
+}
