@@ -1829,6 +1829,36 @@
       "url": "https://anthropic.com/news/joint-statement-post-quantum-cryptography",
       "title": "Anthropic y otras ocho empresas piden migrar ya a criptografía post-cuántica",
       "date": "2026-12-05"
+    },
+    {
+      "url": "https://anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "title": "Anthropic: por qué el umbral de cómputo es una mala vara para frenar el desarrollo de IA (propone 1e26 FLOPs, no 1e25)",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+      "title": "Datasette Agent: asistente de IA para analizar datos en SQLite",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+      "title": "Google lanza Gemini 4 Live y Gemini 4 Live Translate",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "title": "Gemini API: instrucciones y herramientas a mitad de conversación sin romper la caché",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://anthropic.com/news/joint-statement-cryptography",
+      "title": "Anthropic y OpenAI: declaración conjunta sobre debilidades criptográficas halladas por IA",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5",
+      "title": "Microsoft lanza MAI Transcribe 2.5: 65 idiomas y USD 0,10 por hora de audio",
+      "date": "2026-12-06"
     }
   ]
 }
