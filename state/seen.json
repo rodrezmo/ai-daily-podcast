@@ -1859,6 +1859,36 @@
       "url": "https://microsoft.ai/news/mai-transcribe-2-5",
       "title": "Microsoft lanza MAI Transcribe 2.5: 65 idiomas y USD 0,10 por hora de audio",
       "date": "2026-12-06"
+    },
+    {
+      "url": "https://cohere.com/blog/transcribe-2",
+      "title": "Cohere lanza Transcribe 2: modelos de transcripción abiertos (Apache 2.0) de 2B y 450M parámetros",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "title": "Hugging Face migra su SSH a criptografía post-cuántica y rota las claves de host el 9 de diciembre",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "title": "Hugging Face: adaptadores de harness, pesos LoRA chicos que mejoran a un modelo con un agente concreto",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps",
+      "title": "Datasette Apps: apps HTML y JavaScript en sandbox que consultan bases Datasette (Advent Day 6)",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b",
+      "title": "vLLM: Qwen4-35B-A3B con soporte desde el día 0, 514 tokens/s en una sola GPU y 1M de contexto con 8 GiB de KV cache",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
+      "title": "La startup de vibe coding Anything cierra su constructor de apps: editor apagado el 11/12 y datos borrados desde el 4/3",
+      "date": "2026-12-08"
     }
   ]
 }
