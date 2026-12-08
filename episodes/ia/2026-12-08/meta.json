@@ -29,12 +29,12 @@
   ],
   "discarded": [
     {
-      "title": "LLM CLI con razonamiento, endpoints compatibles con OpenAI e integración con Datasette (Advent Day 7)",
-      "url": "https://www.youtube.com/watch?v=Sseapp4W3yk"
-    },
-    {
       "title": "LangChain: núcleo 1.9.x y langchain 1.5.3.dev1 con búsqueda de herramientas nativa y reemplazo de modelos Claude 4.5 retirados",
       "url": "https://github.com/langchain-ai/langchain/releases"
+    },
+    {
+      "title": "YouTube deja de pagar con ingresos de suscripción a música 'totalmente IA' y suma una herramienta contra clones de voz",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
     },
     {
       "title": "Instinct y DoorDash: un agente al que se le escribe por mensaje y hace el pedido",
