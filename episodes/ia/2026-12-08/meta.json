@@ -1,0 +1,52 @@
+{
+  "title": "Radar IA, 8 de diciembre: Cohere Transcribe 2 abierto, SSH post-cuántico en Hugging Face y adaptadores para agentes",
+  "summary": "Cohere publica Transcribe 2, modelos de transcripción abiertos con español. Hugging Face rota sus claves SSH a criptografía post-cuántica y presenta adaptadores de harness para agentes. Además, vLLM con Qwen4, Datasette Apps y el cierre de la startup de vibe coding Anything.",
+  "stories": [
+    {
+      "title": "Cohere lanza Transcribe 2: modelos de transcripción abiertos (Apache 2.0) de 2B y 450M parámetros",
+      "url": "https://cohere.com/blog/transcribe-2"
+    },
+    {
+      "title": "Hugging Face migra su SSH a criptografía post-cuántica y rota las claves de host el 9 de diciembre",
+      "url": "https://huggingface.co/blog/ssh-post-quantum"
+    },
+    {
+      "title": "Hugging Face: adaptadores de harness, pesos LoRA chicos que mejoran a un modelo con un agente concreto",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all"
+    },
+    {
+      "title": "Datasette Apps: apps HTML y JavaScript en sandbox que consultan bases Datasette (Advent Day 6)",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/"
+    },
+    {
+      "title": "vLLM: Qwen4-35B-A3B con soporte desde el día 0, 514 tokens/s en una sola GPU y 1M de contexto con 8 GiB de KV cache",
+      "url": "https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b"
+    },
+    {
+      "title": "La startup de vibe coding Anything cierra su constructor de apps: editor apagado el 11/12 y datos borrados desde el 4/3",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+    }
+  ],
+  "discarded": [
+    {
+      "title": "LLM CLI con razonamiento, endpoints compatibles con OpenAI e integración con Datasette (Advent Day 7)",
+      "url": "https://www.youtube.com/watch?v=Sseapp4W3yk"
+    },
+    {
+      "title": "LangChain: núcleo 1.9.x y langchain 1.5.3.dev1 con búsqueda de herramientas nativa y reemplazo de modelos Claude 4.5 retirados",
+      "url": "https://github.com/langchain-ai/langchain/releases"
+    },
+    {
+      "title": "YouTube deja de pagar con ingresos de suscripción a música 'totalmente IA' y suma una herramienta contra clones de voz",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+    },
+    {
+      "title": "Instinct y DoorDash: un agente al que se le escribe por mensaje y hace el pedido",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+    },
+    {
+      "title": "'LLM UI Smells': catálogo de rasgos que delatan una interfaz generada por IA, con prompt de auditoría",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
+    }
+  ]
+}

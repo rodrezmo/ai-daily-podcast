@@ -1,0 +1,101 @@
+## Titulares
+Lucía: Buen día, hoy es martes ocho de diciembre y esto es Radar IA.
+Martín: Buen día. Hoy hay seis notas, y varias son de esas que te cambian algo concreto esta misma semana.
+Lucía: Arrancamos con Cohere. Lanzó Transcribe dos, modelos de transcripción abiertos con licencia Apache dos punto cero.
+Martín: Son dos. Uno de dos mil millones de parámetros y uno Nano, de cuatrocientos cincuenta millones.
+Lucía: Los pesos están en Hugging Face. Soportan catorce idiomas, y el español está entre ellos.
+Martín: Tienen marcas de tiempo por palabra y detectan el idioma solos.
+Lucía: El dato duro: en el Open ASR Leaderboard, en inglés, el modelo grande tiene una tasa de error por palabra de cuatro coma cuatro por ciento, más o menos.
+Martín: Y en FLEURS, que promedia los catorce idiomas, anda en tres por ciento.
+Lucía: El domingo contamos MAI Transcribe dos punto cinco de Microsoft. O sea, la transcripción está movidísima.
+Martín: Sí. Y mi opinión: lo interesante acá no es el benchmark, es la licencia. El Nano pesa menos de un giga y lo podés correr vos.
+Lucía: Ojo que el jueves hablamos de Voice Code Bench, que justamente decía que el WER no lo es todo. Hay que probarlo con audio propio.
+Martín: Totalmente. Segunda nota: Hugging Face migra su SSH a criptografía post-cuántica.
+Lucía: Desde el tres de diciembre ya ofrece un intercambio de claves híbrido. Y mañana, nueve de diciembre, a las nueve de la mañana hora UTC, rota las claves de host.
+Martín: Eso son las seis de la mañana acá en Argentina.
+Lucía: Afecta a tres hosts: el de git, el de Spaces y el de Jobs. Y además dejan de aceptar claves DSA y firmas RSA con SHA uno.
+Martín: HTTPS y los tokens no se tocan. Esto es solo para quien usa SSH.
+Lucía: El fin de semana contamos la declaración conjunta de Anthropic y OpenAI sobre debilidades criptográficas. Esto es el primer caso práctico que vemos después de eso.
+Martín: Mi opinión: es aburrido, pero es la nota que más te puede romper algo mañana. Si tenés un CI que hace git por SSH contra Hugging Face, revisalo hoy.
+Lucía: Tercera, también de Hugging Face: adaptadores de harness.
+Martín: ¿Qué es un harness, para el que no lo tiene claro?
+Lucía: El programa que envuelve al modelo y lo hace trabajar como agente: le da herramientas, le maneja los pasos. En la nota usan dos, Pi y Hermes Agent.
+Martín: Y la idea es entrenar un LoRA chiquito, con el modelo base congelado, para que el modelo use mejor ese harness en particular.
+Lucía: En Terminal-Bench dos punto uno, un adaptador subió de cincuenta y seis a casi setenta y uno por ciento de tareas resueltas.
+Martín: Y con un límite de cuatro horas, resolvió lo mismo con un treinta y ocho por ciento menos tokens de salida.
+Lucía: Hay una receta con un modelo de uno coma siete mil millones de parámetros que sale unos diez dólares en HF Jobs.
+Martín: Mi opinión, con un pero: ese resultado es en un benchmark, con un límite de tiempo y un modelo puntual. Hay que probarlo con tu propio agente antes de creerlo.
+Lucía: Se conecta con lo que vimos el jueves, cuando IBM contó cómo subió su agente CUGA trabajando el harness. Ahora el ajuste va del lado del modelo.
+Martín: Cuarta: Simon Willison sigue con su calendario de adviento de Datasette. El día seis fue Datasette Apps.
+Lucía: Son apps de HTML y JavaScript, en sandbox, que consultan bases de Datasette.
+Martín: El ejemplo es un dashboard a medida sobre datos de iNaturalist.
+Lucía: Acá no hay dato duro, es un video con una demo. Pero es fuente primaria y la idea es útil.
+Martín: Venimos de Datasette Charts y Datasette Agent la semana pasada, así que va armando un ecosistema bastante completo.
+Lucía: Quinta: vLLM publicó cómo sirve Qwen cuatro, el de treinta y cinco mil millones de parámetros, con unos tres mil millones activos.
+Martín: Qwen cuatro lo contamos el viernes. Esta es la mirada de inferencia.
+Lucía: Los números: quinientos catorce tokens por segundo en una sola GPU B trescientos, en FP ocho.
+Martín: Un millón de tokens de contexto con una caché KV de ocho gigas, usando NVFP cuatro.
+Lucía: Y el checkpoint en FP ocho pesa unos cuarenta gigas.
+Martín: Mi opinión: es una B trescientos, no es la placa que tenés abajo del escritorio. Pero sirve para hacer cuentas reales de memoria antes de decidir.
+Lucía: Y la sexta: la startup de vibe coding Anything cierra su constructor de apps.
+Martín: Hace un año había levantado once millones de dólares con una valuación de cien millones.
+Lucía: El editor se apaga este viernes, once de diciembre. El hosting baja el cuatro de enero. Y tenés hasta el cuatro de marzo para exportar: después se borran el código y las bases.
+Martín: Su plataforma de agentes, Skydive, también cierra el cuatro de enero.
+Lucía: Dejan exportar todo en un ZIP y recomiendan migrar a Replit. Y según TechCrunch, días antes Rocket anunció que también cierra.
+Martín: Mi opinión: no es drama de startup, es un aviso. Si le armaste algo a alguien en una de estas plataformas, exportá ya.
+Lucía: Y la semana pasada vimos a Cursor pasar a llamarse Grok Build. Las herramientas cambian de dueño o desaparecen rápido.
+
+## Para desarrolladores
+Martín: Vamos a lo que te toca en el día a día.
+Lucía: Lo primero y urgente es lo de Hugging Face. Te cuento lo que dice el blog, paso por paso.
+Martín: Dale.
+Lucía: Primero, borrás las entradas viejas de los tres hosts con ssh-keygen guion R.
+Martín: Después agregás las líneas nuevas de known hosts, que están publicadas en el mismo post. El link está en las notas.
+Lucía: Y probás la conexión con StrictHostKeyChecking en yes.
+Martín: Un detalle importante para CI: recomiendan agregar las líneas nuevas al lado de las viejas antes de la rotación, y sacar las viejas después.
+Lucía: Y piden explícitamente no llenar known hosts con ssh-keyscan, porque esa salida no está autenticada.
+Martín: Tampoco te va a salvar UpdateHostKeys, porque sus servidores no lo soportan. Las claves no se actualizan solas.
+Lucía: Si todavía tenés una clave DSA, la cambiás por una Ed veinticinco cinco uno nueve y la cargás en tu cuenta.
+Martín: Y si querés ir más allá, ya podés cargar claves de usuario post-cuánticas, pero piden OpenSSH diez punto seis o más nuevo.
+Lucía: Segundo punto: Transcribe dos. Cohere implementó la arquitectura en vLLM, y también se puede usar con Transformers siguiendo el inicio rápido del repo en Hugging Face.
+Martín: Y un dato que me gustó: según Cohere, activar las marcas de tiempo cuesta un ocho por ciento de rendimiento en el modelo grande y un veinte en el Nano.
+Lucía: O sea, si no las necesitás, apagalas.
+Martín: Tercero, lo de los adaptadores. Si armás agentes de código, la nota sugiere que afinar el modelo a tu harness puede bajar el gasto de tokens.
+Lucía: Sugiere. Son resultados de un benchmark, así que yo lo tomaría como una línea para seguir, no para reescribir nada.
+Martín: Y lo de Anything es de desarrollo también: si algo tuyo depende de una plataforma de apps generadas, tené el export al día y el código en tu repo.
+
+## Oportunidades de consultoría
+Lucía: Hoy pensé en un perfil puntual: estudios y profesionales independientes. Un estudio jurídico chico, por ejemplo.
+Martín: ¿Cuál es el problema?
+Lucía: Les llegan audios de WhatsApp de clientes todo el día, y tienen reuniones que nadie pasa a texto. Después buscar qué dijo quién es un infierno.
+Martín: Y mandar esos audios a una API externa en un estudio no es algo que se haga a la ligera.
+Lucía: Exacto. Ahí entra Transcribe dos Nano: es abierto, pesa menos de un giga y entiende español.
+Martín: La idea sería una carpeta donde caen los audios, se transcriben en una máquina del estudio, con marca de tiempo por palabra, y quedan guardados junto al expediente.
+Lucía: Con las marcas de tiempo podés saltar al momento exacto del audio desde el texto.
+Martín: ¿Qué haría falta?
+Lucía: Una máquina donde corra, el consentimiento de los clientes para grabar y guardar, y una persona que revise. La transcripción no reemplaza escuchar lo importante.
+Martín: Y probar antes con audios reales del estudio, con ruido y acento de acá. El benchmark no te dice cómo le va a ir con un audio grabado en el colectivo.
+Lucía: Es una idea para charlar con ellos, no una promesa de que funcione igual en todos los casos.
+
+## Una cosa para probar hoy
+Martín: La cosa para probar hoy lleva menos de media hora.
+Lucía: Probar Transcribe dos con un audio tuyo en español.
+Martín: Paso uno: entrás a Hugging Face y buscás el Space de demo de Cohere Transcribe dos. El link está en las notas.
+Lucía: Paso dos: grabate un audio de un minuto, como si fuera un mensaje de WhatsApp. Con nombres, números, alguna fecha.
+Martín: Importante: un audio tuyo, no el de un cliente. Es una demo pública.
+Lucía: Paso tres: lo subís, dejás la detección de idioma en automático y mirás si lo reconoce como español.
+Martín: Paso cuatro: compará el texto con lo que dijiste. Fijate sobre todo en los nombres y los números, que es donde más duele un error.
+Lucía: Y si te sobra tiempo, paso cinco: revisá tu archivo known hosts y fijate si tenés entradas de Hugging Face. Mañana a las seis de la mañana cambian.
+
+## Quedaron afuera
+Martín: Antes de irnos, lo que quedó afuera.
+Lucía: YouTube dijo que va a dejar de pagar con ingresos de suscripción a la música hecha totalmente con IA, y suma una herramienta contra clones de voz.
+Martín: Quedó afuera porque es secundaria para nosotros y no dijeron desde cuándo rige.
+Lucía: Instinct y DoorDash: un agente al que le escribís por mensaje y te hace el pedido, hasta desde una foto de la lista del súper.
+Martín: Poco dato duro. El único número fuerte de la nota es de Uber: quinientos clientes pidieron con un agente, sobre trescientos veinte millones de viajes y pedidos en el trimestre.
+Lucía: Que dice bastante, la verdad.
+Martín: Las versiones nuevas de LangChain, con búsqueda de herramientas y un cambio en los id que puede romper tests de snapshot.
+Lucía: Son notas de versión sueltas, sin una novedad central. Pero si usás LangChain, mirá ese cambio de id.
+Martín: Y el catálogo de "LLM UI Smells", que lista rasgos típicos de interfaces generadas por IA y trae un prompt para auditarlas.
+Lucía: Divertido, pero es opinión, sin dato duro. Si quieren que lo sumemos, avisen.
+Martín: Eso fue todo. Nos escuchamos mañana en Radar IA.
