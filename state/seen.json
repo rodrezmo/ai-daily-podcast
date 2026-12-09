@@ -1889,6 +1889,36 @@
       "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
       "title": "La startup de vibe coding Anything cierra su constructor de apps: editor apagado el 11/12 y datos borrados desde el 4/3",
       "date": "2026-12-08"
+    },
+    {
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "title": "Anthropic prohíbe usar Claude para desarrollar métodos de criptoanálisis",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/langchain-ai/langchain/releases",
+      "title": "LangChain: langchain 1.5.3 y langchain-core 1.9.x",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/8/earshot",
+      "title": "Earshot: transcripción de voz que corre en el navegador sin enviar audio",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/simonw/datasette/releases/tag/1.0a48",
+      "title": "Datasette 1.0a48: autocompletado de filtros, importación por arrastrar y soltar, CORS por dominio",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "title": "SPECTER3: embeddings para búsqueda científica y de patentes",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+      "title": "YouTube dejará de pagar a la música totalmente generada por IA en el reparto de suscripciones",
+      "date": "2026-12-09"
     }
   ]
 }
