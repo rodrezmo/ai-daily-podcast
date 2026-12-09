@@ -1,0 +1,106 @@
+## Titulares
+Lucía: Buen día, es miércoles nueve de diciembre y esto es Radar IA.
+Martín: Hola, hola. Hoy tenemos seis notas, y varias son para gente que programa.
+Lucía: Arrancamos con Anthropic, que cambió su política de uso.
+Martín: Sí. Desde el ocho de diciembre, Claude no se puede usar para desarrollar métodos nuevos o mejorados para romper criptografía de uso masivo.
+Lucía: Tampoco para resolver los problemas matemáticos de los que depende esa criptografía.
+Martín: Y ojo con el alcance. Cubre ataques a los algoritmos estándar de hoy, a sus reemplazos post cuánticos y al diseño de protocolos de comunicación segura.
+Lucía: Lo que sigue permitido: agregarle cifrado a una aplicación, buscar bugs en código criptográfico y arreglar cosas como suites de cifrado viejas o semillas aleatorias débiles.
+Martín: Ellos mismos dicen que el filtro puede bloquear trabajo legítimo, como diseño de criptografía nueva o investigación en teoría de números.
+Lucía: Y calculan que afecta a menos de seis de cada cien mil sesiones en Opus.
+Martín: Se aplica a todos los clientes, incluso a los del programa de verificación de ciberseguridad.
+Lucía: El domingo contamos la declaración conjunta de Anthropic y OpenAI sobre debilidades criptográficas halladas por IA. Esto parece la continuación lógica.
+Martín: Mi opinión: tiene sentido, pero el costo lo pagan los falsos positivos. Si investigás en matemática, vas a chocar con esto.
+Lucía: Segunda. LangChain sacó varias versiones en una semana.
+Martín: La uno punto cinco punto tres, de hoy, tira un error si un stream termina sin la señal de fin.
+Lucía: También le pone un tiempo límite a las llamadas eme ce pe que se quedan trabadas, y le devuelve la falla al modelo.
+Martín: Y ya admite LangGraph uno punto tres.
+Lucía: Pero lo que más te puede romper algo está en langchain core uno punto nueve, del tres de diciembre.
+Martín: Ahí cada mensaje nace con un identificador autogenerado. Antes venía vacío.
+Lucía: Y eso aparece cuando imprimís o serializás el mensaje. Si tenés tests de snapshot, es muy probable que fallen.
+Martín: Después, la uno punto nueve punto dos, del siete, corrige la cancelación de ainvoke.
+Lucía: Opinión: son cambios sanos, pero el del identificador es de esos que te arruinan la mañana si actualizás sin leer.
+Martín: Tercera, desde el blog de Simon Willison. Se llama Earshot.
+Lucía: Es transcripción de voz que corre entera en el navegador. El audio no sale de tu equipo.
+Martín: Lo armó Robert Wittams a partir de Cohere Transcribe dos Nano.
+Lucía: Ayer contamos que Cohere había lanzado Transcribe dos, modelos de transcripción abiertos.
+Martín: Exacto. El modelo original pesa unos novecientos treinta megas. Lo cuantizaron a cuatro bits y quedó en unos doscientos noventa.
+Lucía: Willison cuenta que la demo le cargó y transcribió en tiempo real en Safari, en un iPhone.
+Martín: Dato curioso: Wittams usó Claude para ayudarse con la conversión del modelo.
+Lucía: Lo que no dice la nota es qué idiomas soporta. Así que el castellano, hay que probarlo.
+Martín: Opinión: es una demo de una persona, no un producto. Pero muestra que transcribir sin servidor ya es viable.
+Lucía: Cuarta. Datasette, la herramienta de Willison para publicar y explorar bases SQLite, sacó la alpha uno punto cero a cuarenta y ocho.
+Martín: Trae autocompletado en los filtros de las tablas. Te sugiere valores de la columna con la cantidad de filas.
+Lucía: También podés arrastrar o pegar un archivo ce ese ve o yeison y te crea la tabla.
+Martín: Hay consultas guardadas marcadas como de confianza, y cors configurable por dominio.
+Lucía: Y algo importante que no estaba en el titular: arregla un problema de seguridad.
+Martín: Sí. Una consulta guardada que no era de escritura, si le mandabas un POST, corría sobre la conexión de escritura. O sea, podía escribir en la base.
+Lucía: Ahora devuelve un error de acceso prohibido. El bug venía desde la alpha tres.
+Martín: El viernes pasado ya habíamos hablado de Datasette, con la importación de ce ese ve de cualquier tamaño. Y ayer, de Datasette Apps.
+Lucía: Opinión: sigue siendo alpha, pero si lo usás, actualizá por el arreglo de seguridad.
+Martín: Quinta. Ai dos, el instituto Allen, publicó SPECTER tres, embeddings para buscar papers científicos y patentes.
+Lucía: Vienen en varios tamaños. El base tiene unos seiscientos millones de parámetros. El grande, unos cuatro mil millones.
+Martín: Y aguantan textos de hasta treinta y dos mil tokens. El anterior, SPECTER dos, llegaba a quinientos doce.
+Lucía: En su propio benchmark, el base saca cero coma ochenta y tres en ranking. SPECTER dos sacaba cero coma setenta y dos.
+Martín: Ojo que el benchmark es de ellos mismos. Hay que tomarlo con pinzas.
+Lucía: Y una cosa: el blog no aclara la licencia. Hay que mirar las fichas de los modelos.
+Martín: Hace una semana hablamos del Multimodal Embed de Mistral. Los embeddings especializados vienen moviéndose.
+Lucía: Opinión: es de lo más útil del día si trabajás con documentación técnica. Pero no sabemos cómo anda en castellano.
+Martín: Sexta y última. YouTube va a dejar afuera del reparto de suscripciones de música a los temas generados totalmente con IA.
+Lucía: No los saca de la plataforma. Solo no les paga de esa bolsa.
+Martín: Y prepara una herramienta para que los artistas detecten imitaciones de su voz y pidan la baja.
+Lucía: Tidal ya había prohibido esos temas en noviembre.
+Martín: Mi opinión: es una señal, pero todavía falta detalle. No hay números sobre cuánta plata está en juego.
+Lucía: Y YouTube no dijo que vaya a cortar los ingresos por publicidad de esos temas.
+
+## Para desarrolladores
+Martín: Vamos a lo práctico. Si tenés agentes con LangChain en producción, antes de actualizar revisá los tests.
+Lucía: Cualquier test que asuma que el identificador del mensaje viene vacío se va a romper.
+Martín: Y fijate una sutileza. Si copiás un mensaje, la copia mantiene el identificador. Entonces, si la agregás al historial, reemplaza al original.
+Lucía: Eso es de los bugs que no ves hasta que un agente empieza a perder mensajes.
+Martín: Lo bueno es el error cuando el stream termina sin señal de fin. Antes podías quedarte con una respuesta cortada sin enterarte.
+Lucía: Y el tiempo límite para eme ce pe. Una herramienta colgada ya no te traba todo el agente.
+Martín: Con Datasette, si lo tenés expuesto con consultas guardadas, actualizá hoy. Es un agujero de escritura.
+Lucía: Y de paso, esta versión rediseñó la página para crear tokens de acceso.
+Martín: Sí. Podés ponerle vencimiento y limitarlo a ciertas bases, tablas o consultas.
+Lucía: Y si elegís restringirlo pero no marcás nada, ahora te tira error. Antes te creaba un token sin restricciones.
+Martín: Ese detalle también es de seguridad, aunque no lo vendan así.
+Lucía: Con Claude, si hacés algo de seguridad, leé bien la nueva regla. Y si te bloquea algo legítimo, en Claude Code podés reportarlo con el comando barra feedback.
+Martín: Y con SPECTER tres hay un detalle que me gustó. Si recortás los vectores a doscientas cincuenta y seis dimensiones, siguen rindiendo mejor en ranking que los modelos de los que partieron.
+Lucía: Eso es índice más chico y más barato. Para un buscador sobre documentación, vale la pena medirlo.
+Martín: Otro detalle de uso. Para buscar, la consulta se pasa con una instrucción según la tarea, y los papers van sin instrucción.
+Lucía: Y para recomendar papers parecidos, el mismo vector sirve como consulta y como candidato. Te ahorrás calcular dos veces.
+Martín: Y Earshot deja una enseñanza para quien arma productos. El modelo convertido y cuantizado está publicado en Hugging Face.
+Lucía: O sea, si tenés un caso con audios sensibles, podés mirar cómo lo hicieron antes de mandar todo a una a pe i.
+
+## Oportunidades de consultoría
+Lucía: Hoy pensé en un perfil distinto. Un estudio chico de propiedad intelectual, de esos que tramitan patentes.
+Martín: A ver, contame el problema.
+Lucía: Buscar antecedentes. Tienen años de expedientes, informes y patentes en pdf, y buscan por palabra clave o de memoria.
+Martín: Y la palabra clave falla cuando el mismo invento está descrito con otras palabras.
+Lucía: Justo. La idea es un buscador semántico interno. Se indexa su archivo con un modelo como SPECTER tres, que está entrenado justamente con patentes y papers.
+Martín: Y el profesional escribe la idea en sus palabras y le aparecen los documentos parecidos.
+Lucía: Qué haría falta. Primero, que los documentos estén digitalizados y con texto, no escaneos sin reconocer.
+Martín: Segundo, revisar la licencia del modelo, que el blog no aclara.
+Lucía: Tercero, probarlo con sus textos en castellano antes de prometer nada. No sabemos cómo rinde.
+Martín: Y que siempre haya una persona que valide. Esto acelera la búsqueda, no la reemplaza.
+Lucía: Exacto. Es una idea para ofrecer como prueba chica, con sus propios documentos.
+
+## Una cosa para probar hoy
+Martín: Hoy proponemos probar Earshot. Te lleva menos de media hora.
+Lucía: Paso uno: entrá al blog de Simon Willison, a la nota de Earshot. Ahí está el link a la demo en Hugging Face. También lo dejamos en las notas.
+Martín: Paso dos: abrila en una compu o en el celular, y esperá que baje el modelo. Son unos doscientos noventa megas, así que mejor con wifi.
+Lucía: Paso tres: dale permiso al micrófono y hablá un par de minutos en castellano.
+Martín: Paso cuatro: leé la transcripción y anotá dónde se equivoca. Nombres propios, números, palabras técnicas.
+Lucía: Paso cinco, el más interesante: probá con un audio parecido a los que te mandan clientes. Por ejemplo, uno con ruido de fondo.
+Martín: Con eso ya sabés si sirve para tu caso, sin haber mandado un solo audio a ningún servidor.
+
+## Quedaron afuera
+Lucía: Antes de irnos, lo que quedó afuera hoy.
+Martín: Instinct y DoorDash se juntaron para un agente que te pide delivery por mensaje de texto.
+Lucía: Quedó afuera porque no hay dato duro más allá de la integración, y es un caso de consumo.
+Martín: Simon Willison publicó un catálogo de señales de que una interfaz la hizo un modelo de lenguaje.
+Lucía: Es entretenido, pero son opiniones estéticas, con poco dato verificable.
+Martín: Y dbshare punto town, un servicio para publicar bases SQLite usando el protocolo de Bluesky.
+Lucía: Es de nicho y hoy no le vemos impacto práctico. Si quieren que sumemos algo de esto, nos avisan.
+Martín: Eso es todo por hoy. Nos escuchamos mañana en Radar IA.

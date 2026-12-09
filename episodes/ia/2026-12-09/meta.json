@@ -1,0 +1,44 @@
+{
+  "title": "Radar IA, 9 de diciembre: Anthropic prohíbe el criptoanálisis con Claude, SPECTER3 y transcripción en el navegador",
+  "summary": "Anthropic actualiza sus salvaguardas y Claude ya no puede usarse para desarrollar métodos de criptoanálisis. Ai2 publica SPECTER3 para buscar papers y patentes, Earshot transcribe voz dentro del navegador y salen nuevas versiones de LangChain y Datasette. Además, YouTube deja de pagar a la música totalmente IA.",
+  "stories": [
+    {
+      "title": "Anthropic prohíbe usar Claude para desarrollar métodos de criptoanálisis",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+    },
+    {
+      "title": "LangChain: langchain 1.5.3 y langchain-core 1.9.x",
+      "url": "https://github.com/langchain-ai/langchain/releases"
+    },
+    {
+      "title": "Earshot: transcripción de voz que corre en el navegador sin enviar audio",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/"
+    },
+    {
+      "title": "Datasette 1.0a48: autocompletado de filtros, importación por arrastrar y soltar, CORS por dominio",
+      "url": "https://github.com/simonw/datasette/releases/tag/1.0a48"
+    },
+    {
+      "title": "SPECTER3: embeddings para búsqueda científica y de patentes",
+      "url": "https://huggingface.co/blog/allenai/specter3"
+    },
+    {
+      "title": "YouTube dejará de pagar a la música totalmente generada por IA en el reparto de suscripciones",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+    }
+  ],
+  "discarded": [
+    {
+      "title": "Instinct y DoorDash: un agente que pide delivery por mensaje de texto",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+    },
+    {
+      "title": "LLM UI Smells: catálogo de señales de que una interfaz la hizo un LLM",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
+    },
+    {
+      "title": "dbshare.town: publicar bases SQLite usando AT Protocol y Bluesky",
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/"
+    }
+  ]
+}
