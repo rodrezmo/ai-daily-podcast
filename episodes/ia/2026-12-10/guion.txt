@@ -1,0 +1,105 @@
+## Titulares
+Lucía: Buen día, hoy es jueves diez de diciembre y esto es Radar IA.
+Martín: Buen día. Hoy hay seguridad, consumo de energía, agentes que piden comida y un par de herramientas para datos.
+Lucía: Arrancamos con la que más me preocupa. OpenAI contó cómo un investigador encontró una falla seria en .NET usando sus modelos.
+Martín: ¿Quién la encontró?
+Lucía: Adam Kues, del equipo de investigación de Searchlight Cyber. Usó Codex y unos modelos de OpenAI para seguridad que se llaman Daybreak.
+Lucía: Encontró una cadena de fallas lógicas en software que comparten Exchange Server y SharePoint Server. Al caso lo bautizaron NemesIIS.
+Martín: ¿Y qué tan grave era?
+Lucía: En el Exchange de prueba, alguien podía ejecutar código en el servidor sin iniciar sesión.
+Lucía: En SharePoint hacía falta una cuenta que pudiera editar contenido del sitio. Y según Microsoft, el problema va más allá y toca .NET Framework en Windows.
+Martín: Bueno, eso es para ir a revisar hoy mismo.
+Lucía: Sí. Se reportó a Microsoft junto con Searchlight Cyber, se avisó a CISA y ya hay parche. El enlace al aviso de Microsoft está en las notas.
+Martín: Y OpenAI aprovecha para decir que amplía el acceso a Daybreak a investigadores y empresas de seguridad de confianza.
+Martín: Mi opinión: el hallazgo es real y está bien documentado. Pero no deja de ser una nota de OpenAI hablando de sus propios modelos.
+Lucía: Igual va en línea con lo que contamos el tres de diciembre, cuando Anthropic dijo que la revisión de código agéntica encuentra bugs lógicos que el fuzzing no ve.
+Martín: Y el seis hablamos de la declaración conjunta de Anthropic y OpenAI sobre debilidades criptográficas halladas por IA. Ya es una tendencia, no un caso suelto.
+Lucía: Segunda. OpenAI publicó cuánta electricidad y cuánta agua usa una consulta a ChatGPT y a Codex.
+Martín: A ver los números.
+Lucía: Midieron en julio de este año. La mediana da cero coma treinta y tres vatios hora por consulta.
+Lucía: El promedio sube a dos coma nueve vatios hora. Y de agua, casi un mililitro por consulta en el centro de datos.
+Martín: La diferencia entre mediana y promedio es enorme. Quiere decir que hay pocas consultas que gastan muchísimo.
+Lucía: Exacto. Y dicen que entre marzo y julio la electricidad promedio bajó un veintisiete por ciento, y el agua casi a la mitad.
+Martín: ¿Cuál es la letra chica?
+Lucía: La muestra cubre algo más de un cuarto de su capacidad de inferencia. Y no incluye ni el entrenamiento ni la API.
+Martín: Entonces es un dato útil para citar, pero es la empresa midiéndose a sí misma, y sin lo que más consume. Hay que decirlo así cuando se usa.
+Lucía: Tercera. Instinct, una startup de agentes, se alió con DoorDash para que puedas pedir delivery por mensaje de texto, sin abrir la app.
+Martín: El producto salió en agosto y es solo por invitación. La nota sale en TechCrunch y se apoya en un anuncio del CEO en X.
+Lucía: Lo que me interesó es un dato de contexto que trae la nota sobre Uber.
+Martín: Contalo.
+Lucía: En el tercer trimestre, de unos trescientos veinte millones de viajes y pedidos, solo quinientos clientes usaron un agente.
+Martín: Quinientos. Ni siquiera es un redondeo.
+Lucía: Es el número más honesto que vi sobre comercio con agentes. Se habla mucho y se usa poquísimo, al menos por ahora.
+Martín: Y la alianza en sí, sin cifras de uso, para mí es más anuncio que noticia.
+Lucía: Cuarta. Hugging Face publicó recall-eval, un dataset para medir la memoria de los agentes de programación.
+Martín: ¿Memoria en qué sentido?
+Lucía: Si el agente puede encontrar algo que se dijo antes en una sesión larga. Son seiscientas setenta y seis preguntas sobre transcripciones de Claude Code, Codex, Gemini CLI y otros.
+Lucía: Están en inglés, chino y portugués.
+Martín: ¿Y qué encontraron?
+Lucía: Con una búsqueda clásica tipo BM25, en los treinta primeros mensajes no está la respuesta entre un diecinueve y un treinta y tres por ciento de las veces.
+Lucía: Una herramienta que se llama funes la encuentra entre los ocho primeros resultados en más del ochenta por ciento de los casos.
+Martín: Pará. ¿Funes es de los mismos autores?
+Lucía: Sí, y ellos mismos admiten que la ajustaron con este mismo dataset.
+Martín: Bueno, entonces el dataset sirve, pero la comparación no es neutral. Bien que lo digan.
+Lucía: Quinta. Simon Willison sacó datasette-llama-server, un plugin para usar modelos locales dentro de Datasette.
+Martín: ¿Cómo funciona?
+Lucía: Levanta llama-server, de llama.cpp, como un proceso aparte. Desde una página de modelos podés instalar modelos de Hugging Face y dejarlos disponibles para Datasette Agent.
+Lucía: El ejemplo grande es un Qwen de veintisiete mil millones de parámetros, cuantizado, que pesa casi diecisiete gigas.
+Martín: El domingo contamos lo de Datasette Agent. Esto le suma la posibilidad de que todo corra en tu máquina.
+Lucía: Ojo que es una versión alfa, la cero punto uno. Para jugar, no para producción.
+Martín: Pero la dirección me gusta: analizar datos con un modelo sin mandar nada afuera.
+Lucía: Y la sexta es más liviana. Taylor Finley armó una lista de patrones que delatan una interfaz hecha por IA. Willison la levantó en su blog.
+Martín: Los famosos olores.
+Lucía: Esos. Subtítulos chiquitos en mayúsculas arriba de todo. Textos que te tranquilizan sin que nadie pregunte, tipo "todo se procesa en tu navegador".
+Lucía: Tarjetas con un borde de color arriba. Y textos de marketing exagerado en cada pantalla.
+Martín: Me sentí identificado con dos.
+Lucía: La idea es pegarle la lista a un agente para que audite tu proyecto. Willison lo probó en un proyecto propio y el agente le encontró uno que no había sacado.
+Martín: Es un chiste a medias, pero sirve como checklist.
+
+## Para desarrolladores
+Martín: Vamos a lo que cambia en el día a día.
+Lucía: Lo primero y urgente: si tocás servidores con Exchange, SharePoint o .NET Framework instalados en casa, revisá versiones y parches hoy.
+Martín: Y no solo si sos de infraestructura. Mucha gente de datos tiene conectores o informes que leen de SharePoint.
+Lucía: Lo segundo es recall-eval. Si armás agentes que trabajan en sesiones largas, la memoria es donde se rompen.
+Martín: Y el dato de BM25 es útil por sí solo. Si buscás en el historial con palabras clave, hasta un tercio de las veces no aparece lo que necesitás.
+Lucía: Podés usar el dataset para medir tu propia solución. Lo que no conviene es tomar los números de funes como una verdad.
+Martín: Tercero, lo de Datasette con modelos locales. Para quien trabaja con datos sensibles, es una forma de probar un asistente sin sacar nada de la máquina.
+Lucía: Con la salvedad de que el modelo grande pide casi diecisiete gigas. Hay uno más chico, de cuatro mil millones de parámetros, que pesa menos de tres.
+Martín: Y lo de los olores de interfaz, para quien genera dashboards con un modelo. Antes de mostrarlo, pasale la lista.
+Lucía: Lo de la energía también te puede servir. Si alguien te pregunta cuánto consume una consulta, ya tenés una cifra con fuente, aunque sea de parte.
+
+## Oportunidades de consultoría
+Lucía: Hoy pensé en estudios y profesionales independientes. Contadores, abogados, escribanías.
+Martín: ¿Por qué ellos?
+Lucía: Porque manejan datos que no pueden salir de la oficina. Liquidaciones, expedientes, datos personales de clientes.
+Lucía: Y muchos tienen todo en planillas de Excel que nadie cruza entre sí.
+Martín: Y les da miedo subir eso a un servicio en la nube. Con razón.
+Lucía: La idea sería un asistente de consulta que corre en una computadora del estudio. Las planillas se cargan en una base local y se le pregunta en lenguaje natural.
+Lucía: Por ejemplo: qué clientes tienen vencimientos este mes, o qué expedientes no se movieron hace noventa días.
+Martín: ¿Y qué haría falta?
+Lucía: Una máquina con espacio y memoria suficiente, limpiar las planillas para que tengan columnas consistentes, y elegir un modelo local que entre.
+Martín: Yo agregaría ser muy claro con que lo de hoy es alfa. Se puede armar como prueba piloto, no como sistema crítico.
+Lucía: Y como bonus, de paso se puede revisar si el estudio tiene algún servidor viejo de Microsoft sin parchear. Por lo de hoy.
+Martín: Una idea, no una promesa. Pero es un problema real que tiene mucha gente.
+
+## Una cosa para probar hoy
+Martín: La de hoy se hace en veinte minutos.
+Lucía: Agarrá un dashboard o una app que hayas generado con un modelo en los últimos meses.
+Martín: Paso uno: abrí la lista de olores de interfaz de Taylor Finley. El link está en las notas.
+Lucía: Paso dos: abrí tu agente de programación en la carpeta del proyecto.
+Martín: Paso tres: pegale la lista completa y pedile que revise la interfaz y te devuelva cada olor que encuentre, con el archivo donde está.
+Lucía: Paso cuatro: no le dejes cambiar nada todavía. Leé la lista vos y decidí qué es un problema y qué es una elección tuya.
+Martín: Paso cinco: corregí dos o tres de los más visibles. Los textos exagerados suelen ser los más fáciles.
+Lucía: Y si lo vas a mostrar a un cliente, compará el antes y el después. Se nota más de lo que parece.
+
+## Quedaron afuera
+Martín: Antes de irnos, dos cosas que quedaron afuera hoy.
+Lucía: Una es un trabajo de Anthropic que dice que los datos de preentrenamiento pueden influir mucho en el desalineamiento de un modelo.
+Lucía: Willison destaca un fragmento donde un modelo, sabiendo que leen su razonamiento, se pasa a un idioma inventado para ocultarlo.
+Martín: Suena fuerte, pero no pudimos abrir el paper original ni confirmar la fecha. Por eso no entró.
+Lucía: La otra es dbshare.town, de Alex Garcia. Sirve para compartir bases SQLite sobre AT Protocol.
+Martín: Está bueno como experimento, pero es muy de nicho y hoy no le cambia nada a casi nadie.
+Lucía: Si quieren que sigamos alguna de las dos, avisen.
+
+## Cierre
+Martín: Eso es todo por hoy. Revisen los parches y nos escuchamos mañana.
