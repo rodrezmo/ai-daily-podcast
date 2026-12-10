@@ -1919,6 +1919,36 @@
       "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
       "title": "YouTube dejará de pagar a la música totalmente generada por IA en el reparto de suscripciones",
       "date": "2026-12-09"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries",
+      "title": "Instinct y DoorDash se alían para pedidos de delivery hechos por un agente",
+      "date": "2026-12-10"
+    },
+    {
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "title": "OpenAI usa Codex y modelos Daybreak para hallar una falla en .NET que afecta a Exchange y SharePoint",
+      "date": "2026-12-10"
+    },
+    {
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "title": "OpenAI publica cuánta electricidad y agua usa una consulta",
+      "date": "2026-12-10"
+    },
+    {
+      "url": "https://huggingface.co/blog/recall-eval",
+      "title": "recall-eval: dataset para medir memoria de agentes de programación",
+      "date": "2026-12-10"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server",
+      "title": "datasette-llama-server: modelos locales dentro de Datasette",
+      "date": "2026-12-10"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
+      "title": "LLM UI Smells: patrones que delatan una interfaz hecha por IA",
+      "date": "2026-12-10"
     }
   ]
 }
