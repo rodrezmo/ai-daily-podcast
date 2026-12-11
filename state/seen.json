@@ -1949,6 +1949,36 @@
       "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
       "title": "LLM UI Smells: patrones que delatan una interfaz hecha por IA",
       "date": "2026-12-10"
+    },
+    {
+      "url": "https://anthropic.com/news/risk-report-updates",
+      "title": "Anthropic actualiza sus evaluaciones de riesgo de desalineamiento y de I+D automatizada de IA",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
+      "title": "Gemini Transcribe 1 y Transcribe Live 1: transcripción de voz de Google en 93 idiomas",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "title": "ZAYA1.5-8B-Diffusion: modelo abierto con decodificación hasta 2,1 veces más rápida",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson",
+      "title": "Vulnerabilidades críticas sin parchear en orjson (Trail of Bits)",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models",
+      "title": "Grafana presenta modelos abiertos para observabilidad y modelos 'Gavel' que juzgan a agentes",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/9/datasette",
+      "title": "Datasette 1.0a48: filtros, importación por arrastre, tokens restringidos y CORS configurable",
+      "date": "2026-12-11"
     }
   ]
 }
