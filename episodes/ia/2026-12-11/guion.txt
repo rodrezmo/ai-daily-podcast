@@ -1,0 +1,119 @@
+## Titulares
+Lucía: Buen día, hoy es viernes once de diciembre y esto es Radar IA.
+Martín: Buen día. Hoy hay seis notas, y una tiene que ver con algo que seguro tenés instalado sin saberlo.
+Lucía: Ya llegamos a esa. Arranquemos por Anthropic, que actualizó sus evaluaciones de riesgo.
+Martín: Contame qué cambió.
+Lucía: Son dos indicadores. El riesgo de desalineamiento pasó de muy bajo a bajo.
+Lucía: Y el riesgo de investigación y desarrollo automatizado de IA pasó de bajo a incierto.
+Martín: Incierto es una palabra rara para un informe de riesgo.
+Lucía: Sí, y hay un tercer dato que me parece el más concreto.
+Lucía: Retrasaron hasta enero el preentrenamiento de su próximo modelo de frontera.
+Martín: O sea que lo práctico de la nota es eso, el calendario.
+Lucía: Sí. Y no dicen nada más sobre ese modelo, así que no especulemos.
+Martín: Me hace acordar a otra de Anthropic, de hace unos días, donde decían que el umbral de cómputo es una mala vara para frenar el desarrollo de IA.
+Lucía: Ahí proponían diez a la veintiséis FLOPs en lugar de diez a la veinticinco.
+Martín: Bueno, se ve que el tema de cómo medir el riesgo les viene ocupando bastante.
+Martín: Mi opinión: está bueno que publiquen cuándo suben su propia alarma, pero para el que usa la API, lo que cambia hoy es nada. Lo que cambia es cuándo llega el próximo modelo.
+Lucía: Segunda. Google sacó dos modelos de transcripción de voz: Gemini Transcribe uno y Transcribe Live uno.
+Martín: ¿Cuál es la diferencia?
+Lucía: El primero es para archivos, con noventa y tres idiomas y una tasa de error por palabra de dos coma dos por ciento.
+Lucía: El Live es para streaming, con ochenta y ocho idiomas y dos coma seis por ciento de error.
+Martín: Están en la API de Gemini y en AI Studio.
+Lucía: Pero ojo, la página no dice precios.
+Martín: Y ese es el problema. Hace unos días contamos que Microsoft lanzó MAI Transcribe dos coma cinco, con sesenta y cinco idiomas y diez centavos de dólar por hora de audio.
+Lucía: Y el martes, Cohere Transcribe dos, abierto con licencia Apache.
+Martín: Entonces Google llega a una pelea donde los demás ya pusieron número. Sin precio, no se puede comparar en serio.
+Lucía: Tercera. Zyphra publicó un modelo abierto que se llama Zaya uno punto cinco Diffusion.
+Martín: Diffusion, como los de imágenes, pero para texto.
+Lucía: Tiene licencia Apache dos punto cero, ocho coma ocho mil millones de parámetros en total y uno coma tres mil millones activos.
+Lucía: Dicen que decodifica hasta dos coma una veces más rápido.
+Martín: ¿Y en código cómo anda?
+Lucía: Sesenta y uno coma uno por ciento en SWE-bench Verified.
+Martín: Eso para un modelo de ese tamaño es mucho. Demasiado, casi.
+Lucía: Por eso aclaro: todas las cifras son del propio laboratorio. Nadie las replicó todavía, al menos no en lo que tenemos.
+Martín: El viernes pasado hablamos de un análisis de Raschka que decía que los modelos abiertos están entre dos y seis meses detrás de los de frontera. Esto iría en esa línea, si los números se sostienen.
+Lucía: Cuarta, y es la que anunciaste. Trail of Bits encontró vulnerabilidades críticas en orjson.
+Martín: La librería de Python para JSON rápido.
+Lucía: Esa. Las fallas no tienen parche del mantenedor.
+Lucía: La recomendación es pasar al módulo json estándar o a pydantic_core, y si no podés ya, usar un fork temporal que se llama meteorjson.
+Martín: ¿Cuánto se usa?
+Lucía: Unas ocho millones de descargas por día.
+Martín: Bueno, esa es la noticia del día para mí. No es IA en sentido estricto, pero está metida en un montón de pipelines de datos, muchas veces como dependencia indirecta.
+Lucía: Quinta. Grafana presentó modelos propios.
+Lucía: Uno es Oh once y uno Flash, un modelo abierto para observabilidad, con licencia Apache dos punto cero, basado en un modelo de veintisiete mil millones de parámetros.
+Martín: ¿Y el otro?
+Lucía: Gavel uno. Es una familia de modelos que evalúa si un agente hizo lo que se le pidió.
+Martín: Un juez para agentes. La idea me gusta mucho.
+Lucía: El Gavel uno grande está en preview privada, pero las versiones chicas, Flash y Nano, son abiertas y se pueden bajar.
+Martín: Entonces la idea ya se puede probar, aunque sea en chico.
+Lucía: Y la sexta, más chiquita. Datasette uno punto cero alfa cuarenta y ocho.
+Martín: Esta ya la mencionamos el miércoles.
+Lucía: Sí, hoy volvió por la nota de Simon Willison. Trae un formulario de filtros, tokens restringidos, importación de CSV, TSV y JSON arrastrando el archivo, y CORS configurable por dominio.
+Martín: Sigue siendo alfa. Pero para informes livianos, Datasette viene sumando cosas casi todos los días.
+
+## Para desarrolladores
+Martín: Vamos a lo que le cambia el día a quien programa.
+Lucía: Lo primero es orjson, sin dudas.
+Martín: Coincido. El tema es que muchos no lo instalaron nunca a mano. Viene arrastrado por otra librería.
+Lucía: Entonces no alcanza con mirar tu archivo de requerimientos. Hay que mirar el árbol completo de dependencias.
+Martín: Y como no hay parche, no es esperar a que salga la versión nueva. Es decidir: lo saco, lo reemplazo por el fork, o veo si la librería que lo trae me deja usar otra cosa.
+Lucía: Lo de meteorjson yo lo tomaría con calma. Es un fork temporal, y antes de cambiar conviene probar que tus tests pasen.
+Martín: Segundo, los modelos chicos para código. Zaya promete un modelo con mil trescientos millones de parámetros activos que saca buen puntaje en SWE-bench.
+Lucía: Si eso se confirma, un agente de código local se vuelve bastante más barato.
+Martín: Pero hasta que alguien de afuera lo mida, yo no armaría nada encima.
+Lucía: Tercero, lo de Grafana. La idea de un modelo juez sirve ya, y hay versiones abiertas para probar.
+Martín: Sí. Si tenés un agente haciendo tareas, tener otro paso que revise si hizo lo pedido es buena práctica, con el modelo que tengas.
+Lucía: Y cuarto, transcripción. Si laburás con audios, ahora tenés otra API más para comparar. Con la salvedad del precio.
+Martín: Y fijate que el menú ya es bastante amplio. Está la de Google, la de Microsoft, la abierta de Cohere.
+Lucía: Y el miércoles hablamos de Earshot, que transcribe en el navegador sin enviar el audio a ningún lado.
+Martín: Entonces la pregunta ya no es si se puede transcribir. Es dónde querés que viaje el audio y cuánto querés pagar.
+Lucía: Para audios de WhatsApp, por ejemplo, que suelen tener ruido y gente hablando encima, yo haría la prueba con material propio antes de creerle a cualquier porcentaje.
+Martín: Coincido. Los números de error se miden en condiciones que casi nunca son las tuyas.
+Martín: Y para los que usan Datasette, los tokens restringidos y el CORS por dominio son justo lo que hace falta para exponer una base a un tablero sin abrirla entera.
+
+## Oportunidades de consultoría
+Lucía: Pasemos a qué se puede ofrecer hoy. Esta vez no quiero ir a la pyme.
+Martín: Dale. ¿A quién?
+Lucía: A una institución o un organismo del sector público. Pensá en un concejo, un consejo directivo, una comisión que se reúne todas las semanas.
+Martín: Y alguien tiene que escribir el acta.
+Lucía: Exacto. Ese es el problema. Hay una persona que graba, después escucha todo y tipea. Se atrasa, y las actas salen semanas después.
+Martín: ¿Y qué se automatiza?
+Lucía: La primera versión. Se sube la grabación, un modelo de transcripción saca el texto, y otro paso arma un borrador con temas tratados y decisiones.
+Martín: Y una persona lo revisa antes de que sea oficial. Eso no se negocia.
+Lucía: Obvio. Con dos coma dos por ciento de error por palabra, igual hay errores, y en un acta un nombre mal escrito importa.
+Martín: ¿Qué haría falta?
+Lucía: Primero, que te pasen algunas grabaciones reales para probar. Ahí comparás Gemini Transcribe con las otras que mencionamos, la de Microsoft o la de Cohere, que es abierta.
+Martín: Eso de que sea abierta en un organismo público puede pesar. Hay lugares donde el audio no puede salir de su infraestructura.
+Lucía: Justamente, eso es lo segundo: ver qué dice la institución sobre dónde pueden ir sus datos.
+Lucía: También hay que acordar el formato del acta. Cada lugar tiene el suyo, y el borrador tiene que salir parecido para que la revisión sea rápida.
+Martín: Eso es más trabajo de entender el proceso que de tecnología.
+Lucía: Como casi siempre.
+Martín: Y tercero, el costo. De Google todavía no sabemos el precio, así que no se puede presupuestar con ese modelo hasta que lo publiquen.
+Lucía: Es una idea para charlar, no una promesa. Pero el problema del acta atrasada existe en casi cualquier lugar que tenga reuniones formales.
+
+## Una cosa para probar hoy
+Martín: Lo de hoy es corto: fijate si tenés orjson en tus proyectos de Python.
+Lucía: Contalo paso a paso.
+Martín: Uno. Abrí la terminal en el proyecto, con el entorno virtual activado.
+Martín: Dos. Escribí pip show orjson.
+Lucía: Si dice que no lo encuentra, listo, ese proyecto zafó.
+Martín: Tres. Si aparece, mirá el campo que dice Required-by. Ahí te dice qué paquete lo está trayendo.
+Lucía: Eso es lo importante, porque te dice a quién tenés que mirar.
+Martín: Cuatro. Buscá también orjson en tu archivo de lock o de requerimientos, para ver si está fijado a mano.
+Martín: Cinco. Anotá en una lista cada proyecto donde aparece y quién lo trae.
+Lucía: Y seis, si querés ir más allá, en una rama aparte probá sacarlo o cambiarlo por el fork, y corré los tests.
+Martín: Con los primeros cinco pasos, en media hora tenés el mapa de dónde estás expuesto.
+Lucía: Y no te olvides de los contenedores y los servidores donde corren los procesos programados. Muchas veces el entorno de producción no es igual al de tu máquina.
+Martín: Buen punto. Si tenés un pipeline que corre de noche, ese es el primero que miraría.
+Lucía: Y el link a la nota de Trail of Bits está en las notas del episodio.
+
+## Quedaron afuera
+Lucía: Antes de irnos, lo que quedó afuera hoy.
+Martín: Una nota dice que GitLab, desde la versión diecinueve punto dos, incluye un bloque oculto que inyecta instrucciones a agentes de IA.
+Lucía: Suena grave, pero es la versión de un tercero. GitLab no lo confirmó oficialmente, así que por ahora no la contamos como hecho.
+Martín: Otra es dbshare punto town, para publicar bases SQLite sobre el protocolo de Bluesky.
+Lucía: Muy de nicho, y es una nota de blog sin fuente primaria.
+Martín: Y la tercera es una investigación de Anthropic que dice que los datos de preentrenamiento influyen mucho en el desalineamiento.
+Lucía: Esa ya la habíamos dejado afuera ayer. Es investigación de seguridad, interesante, pero sin impacto práctico inmediato.
+Martín: Si querés que alguna de estas entre, avisanos.
+Lucía: Buen fin de semana, y revisá ese orjson. Nos escuchamos en el próximo.
