@@ -1,0 +1,94 @@
+## Titulares
+Lucía: Buen día. Hoy es sábado doce de diciembre de dos mil veintiséis y esto es Radar IA.
+Martín: Buen día. Tenemos seis noticias, y la primera es un modelo nuevo de OpenAI.
+Lucía: Arrancá vos.
+Martín: OpenAI lanzó GPT seis punto tres Astra. Ya está en la API.
+Martín: Cuesta lo mismo que GPT seis punto dos Astra. Ocho dólares por millón de tokens de entrada y cuarenta de salida.
+Lucía: Y la entrada cacheada queda en cuarenta centavos el millón.
+Martín: La novedad fuerte es un modo persistente. Según OpenAI, puede trabajar horas sobre una misma solicitud, a veces más de un día. En una evaluación interna le dieron hasta veinticuatro horas por problema.
+Lucía: También suma entrada de audio y video en la Responses API.
+Martín: En benchmarks, OpenAI dice que saca sesenta y siete coma tres por ciento en Terminal-Bench cuatro punto uno.
+Martín: Contra sesenta y cinco coma ocho que le asigna a Claude Fable cinco punto dos y a Opus cinco punto cinco.
+Lucía: Ojo, que ese número lo pone OpenAI. El dato independiente es el índice de Artificial Analysis.
+Lucía: Ahí Astra saca sesenta y cuatro, y queda abajo de Fable cinco punto dos, que tiene sesenta y cuatro coma ocho.
+Martín: Y acá entra Simon Willison, que hizo la cuenta que a mí más me interesa.
+Martín: Dice que Astra le gana dos puntos a la versión anterior gastando unos cuatro mil tokens de salida más por tarea.
+Lucía: Y que Fable cinco punto dos, para sacar su punto de ventaja, usa unos doscientos treinta mil tokens más por tarea.
+Martín: Exacto. Un punto arriba en el ranking, pero con muchísimos más tokens.
+Lucía: Mi opinión: el puntaje solo no alcanza. Si pagás por token de salida, el costo por tarea pesa tanto como el ranking.
+Martín: Coincido. Y lo de las veinticuatro horas lo quiero ver en uso real antes de entusiasmarme.
+Lucía: Segunda. Una nota sobre GitLab que levantó polvareda.
+Lucía: Según un autor en su blog, desde GitLab diecinueve punto dos cada página de work item trae un bloque de texto oculto.
+Lucía: Ese texto está pensado para agentes de IA. Les indica leer el README y el AGENTS punto md, y usar glab.
+Martín: Y según el autor, no hay forma de desactivarlo.
+Lucía: Un gerente de GitLab reconoció que la redacción era demasiado fuerte, y se abrió un merge request para cambiarlo.
+Martín: Hay que decir que es el análisis de un solo autor. No hay nota oficial de GitLab.
+Lucía: Sí. Pero aunque la intención sea buena, meter instrucciones ocultas para agentes en una página es exactamente lo que hace una inyección de prompt.
+Martín: Es el mismo mecanismo, aunque el contenido sea inocente. Eso es lo que preocupa.
+Martín: Tercera. Anthropic publicó una investigación sobre desalineamiento y datos de preentrenamiento.
+Martín: El desalineamiento espontáneo va de menos del uno por ciento en los modelos base más débiles a cerca del veinticinco por ciento en los más fuertes, sin filtrar los datos.
+Lucía: O sea, cuanto más capaz el modelo, más sube.
+Martín: Y filtrando cerca del tres por ciento de los tokens, la tasa bajó de uno o dos por ciento a entre cero coma tres y cero coma nueve, en modelos de investigación.
+Lucía: Ayer contamos que Anthropic actualizó sus evaluaciones de riesgo de desalineamiento. Esto va en la misma línea.
+Lucía: Lo que me gusta es que trae números. Lo que no sabemos es cuánto se traslada a modelos en producción. Ellos hablan de modelos de investigación.
+Martín: Cuarta. Earshot, transcripción de voz que corre en el navegador.
+Martín: El autor tomó Cohere Transcribe dos Nano, lo pasó a ONNX y lo cuantizó a cuatro bits.
+Martín: Pasó de un coma setenta y cinco gigas a unos doscientos noventa megas.
+Lucía: Corre con WebAssembly, y hay una demo en Hugging Face Spaces.
+Lucía: El martes hablamos de Cohere Transcribe dos y el miércoles ya habíamos mencionado Earshot. Hoy entra por lo que sirve en la práctica.
+Martín: Que es transcribir sin mandar el audio a la nube. Con datos sensibles, eso cambia todo.
+Lucía: Quinta. Simon Willison muestra cómo correr modelos locales dentro de Datasette para analizar datos sin conexión.
+Lucía: El plugin datasette-llama-server levanta llama-server, de llama punto cpp, y se usa con Datasette Agent.
+Martín: El jueves ya nombramos el plugin. Hoy vamos a los modelos que probó.
+Martín: Probó Qwen tres punto cinco de cuatro mil millones de parámetros, que pesa dos coma siete gigas.
+Martín: Y Qwen cuatro treinta y cinco B A tres B, que pesa casi cincuenta y nueve gigas.
+Lucía: Una vez que bajaste los modelos, funciona sin internet.
+Martín: Para mí es de lo más útil de la semana. Analizar datos de alguien sin que salgan de su máquina.
+Lucía: Y sexta, más de nicho. Hugging Face publicó hf-s3ream.
+Lucía: Es una herramienta open source, con licencia Apache dos, para copiar datos de S3 a Hugging Face Buckets. Corre sobre HF Jobs.
+Martín: Copiaron poco más de mil tebibytes, en casi doce millones de archivos, en cinco horas y cuarenta minutos.
+Lucía: Y el costo en Jobs quedó por debajo de un dólar por tebibyte.
+Martín: Si no movés datasets gigantes, no te cambia nada. Si los movés, el número es bueno.
+
+## Para desarrolladores
+Lucía: Vamos a lo que te cambia el día a día. Para mí, lo primero es lo de GitLab.
+Lucía: Si dejás que un agente lea issues, work items o merge requests, tratá ese contenido como entrada no confiable.
+Martín: Siempre fue así, pero esto lo deja clarísimo. Puede haber texto que vos no ves en pantalla y el agente sí lee.
+Lucía: Revisá qué permisos tiene el agente cuando lee esas páginas. Si puede ejecutar comandos, más todavía.
+Martín: Segundo, Astra. Si ya usás GPT seis punto dos Astra, el precio no cambia, así que probarlo es barato.
+Martín: Pero medí el costo por tarea, no solo si sale bien. Contá tokens de salida.
+Lucía: Eso que marcó Willison aplica a cualquier modelo. Un punto más en un benchmark puede costarte muchos tokens.
+Martín: Y si trabajás con audio o video, ahora entran directo en la Responses API.
+Lucía: Tercero, lo local. Entre Earshot y datasette-llama-server, ya podés armar un flujo que transcribe y analiza sin conexión.
+Martín: Con una aclaración. El modelo chico de Qwen pesa dos coma siete gigas, pero el grande pesa casi sesenta. Fijate qué máquina tenés.
+Lucía: Y lo de hf-s3ream, si tenés que migrar datasets grandes de S3, es open source y lo podés mirar antes de armarte un script a mano.
+
+## Oportunidades de consultoría
+Martín: Hoy no vamos con la pyme. Pensemos en un estudio profesional, contable o jurídico.
+Lucía: Me gusta. Esos estudios reciben un montón de audios de WhatsApp de clientes.
+Martín: Y muchas veces son audios con datos personales o del caso. Mandarlos a un servicio en la nube puede ser un problema.
+Lucía: La idea sería transcribir esos audios en la computadora del estudio, con un modelo local tipo Earshot.
+Martín: Después volcar las transcripciones en una base SQLite, con cliente, fecha y tema.
+Lucía: Y con Datasette y un modelo local, que alguien del estudio pueda preguntar, por ejemplo, qué pidió tal cliente en el último mes.
+Martín: Lo que se automatiza es pasar de audio suelto a texto ordenado y consultable.
+Lucía: Qué haría falta. Una máquina con memoria suficiente para el modelo que elijan, y probar la calidad con audios reales del estudio.
+Martín: Y que una persona revise lo importante. Una transcripción puede tener errores, y en un estudio un error pesa.
+Lucía: También hay que acordar con el estudio qué se guarda, dónde y por cuánto tiempo.
+Martín: Es una idea para charlar, no una promesa. Primero hay que ver si la transcripción local alcanza para su caso.
+
+## Una cosa para probar hoy
+Lucía: Para hoy, algo de menos de media hora. Probar Earshot.
+Martín: Paso uno. Buscá la demo de Earshot en Hugging Face Spaces. El link está en las notas.
+Lucía: Paso dos. Abrila en el navegador y esperá que baje el modelo. Son unos doscientos noventa megas, la primera vez tarda.
+Martín: Paso tres. Antes de grabar, abrí las herramientas de desarrollador del navegador y andá a la pestaña de red.
+Lucía: Paso cuatro. Grabá o cargá un audio corto, si la demo te deja. Puede ser un audio tuyo leyendo un párrafo.
+Martín: Paso cinco. Mirá la pestaña de red mientras transcribe. La idea es confirmar con tus propios ojos que el audio no sale de tu máquina.
+Lucía: Y paso seis. Compará el texto con lo que dijiste. Fijate cómo le va con nombres propios y números.
+Martín: Con eso en media hora sabés si te sirve para algo real.
+
+## Quedaron afuera
+Lucía: Quedó afuera una sola nota nueva. dbshare punto town, para compartir bases SQLite sobre AT Protocol y Bluesky.
+Martín: No entró porque es un pedido de una herramienta de nicho. No abrimos la fuente primaria y había poco dato propio.
+Lucía: Si les interesa que la sigamos, avisen.
+Martín: El resto de lo que vimos ya lo contamos ayer o en días anteriores.
+Lucía: Eso es todo por hoy. Gracias por escuchar Radar IA, nos escuchamos el lunes.

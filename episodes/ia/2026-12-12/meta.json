@@ -1,0 +1,36 @@
+{
+  "title": "Radar IA, 12 de diciembre: GPT-6.3 Astra y el costo por tarea, texto oculto para agentes en GitLab y transcripción local en el navegador",
+  "summary": "OpenAI lanzó GPT-6.3 Astra al mismo precio que la versión anterior, y Simon Willison recuerda que el costo por tarea importa tanto como el puntaje. Un autor denuncia texto oculto dirigido a agentes en GitLab 19.2, Anthropic mide cómo los datos de preentrenamiento influyen en el desalineamiento, y Earshot y Datasette muestran cómo transcribir y analizar datos sin salir de tu máquina. Además, hf-s3ream de Hugging Face.",
+  "stories": [
+    {
+      "title": "OpenAI lanza GPT-6.3 Astra con modo persistente de hasta 24 horas",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "title": "GitLab 19.2 inyecta texto oculto dirigido a agentes de IA en cada instancia",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+    },
+    {
+      "title": "Anthropic: los datos de preentrenamiento pesan mucho en el desalineamiento",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+    },
+    {
+      "title": "Earshot: transcripción de voz en el navegador con un modelo de 290 MB",
+      "url": "https://robert.wittams.com/posts/earshot/"
+    },
+    {
+      "title": "Datasette: correr LLMs locales (Qwen) para analizar datos sin conexión",
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/"
+    },
+    {
+      "title": "hf-s3ream: copia de petabytes de S3 a Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream"
+    }
+  ],
+  "discarded": [
+    {
+      "title": "dbshare.town: compartir bases SQLite sobre AT Protocol y Bluesky",
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/"
+    }
+  ]
+}
