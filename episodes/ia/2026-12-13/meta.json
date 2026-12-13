@@ -1,0 +1,48 @@
+{
+  "title": "Radar IA, 13 de diciembre: Nano Banana 3 y la edición de imágenes, el proyecto TRACE Act y Nemotron con datos abiertos",
+  "summary": "Google lanzó Nano Banana 3, un modelo de imagen pensado para editar, y en Estados Unidos un proyecto de ley, el TRACE Act, exigiría identificarse para descargar ciertos modelos abiertos. También: los datos abiertos detrás de Nemotron de NVIDIA, sqlite-utils 4.3, Datasette con GraphQL y Datasette Agent, y los precios de Meta Muse Ember 1.1.",
+  "stories": [
+    {
+      "title": "Nano Banana 3: Google lanza su modelo de imagen centrado en edición",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+      "title": "El proyecto de ley TRACE Act exigiría identificarse para descargar modelos de pesos abiertos",
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/"
+    },
+    {
+      "title": "sqlite-utils 4.3: registrar cambios de esquema como migraciones",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/"
+    },
+    {
+      "title": "Datasette con modelos locales (Qwen) y Datasette Agent para analizar datos offline",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
+    },
+    {
+      "title": "NVIDIA: los datos abiertos detrás de los modelos Nemotron",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+    },
+    {
+      "title": "Meta Muse Ember 1.1: modelo chico gratis hasta el 15 de diciembre",
+      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/"
+    }
+  ],
+  "discarded": [
+    {
+      "title": "Iniciar sesión con Bluesky en Datasette y permisos de Datasette",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"
+    },
+    {
+      "title": "Cuándo conviene que un enjambre de agentes se comunique entre sí",
+      "url": "https://huggingface.co/blog/training-swarms-part-2"
+    },
+    {
+      "title": "Qwen4 35B-A3B: más de 18 millones de descargas GGUF en cuatro días",
+      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/"
+    },
+    {
+      "title": "Google AI Ultra en agentes de código de terceros: prueba de 30 días hasta el 9 de enero",
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/"
+    }
+  ]
+}

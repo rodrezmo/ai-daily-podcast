@@ -1,0 +1,106 @@
+## Titulares
+Lucía: Buen día, hoy es domingo trece de diciembre y esto es Radar IA.
+Martín: Hola. Hoy tenemos seis notas, y por suerte varias traen números de verdad.
+Lucía: Arranquemos por Google. Lanzó Nano Banana tres, su nuevo modelo de imagen.
+Martín: Y esta vez el foco no está en generar más lindo, sino en editar.
+Lucía: Exacto. Podés aislar un objeto y tocar solo eso, sin que cambie el resto de la escena.
+Martín: También separa una imagen plana en capas: fondo, objetos y texto.
+Lucía: Soporta fondos transparentes y, por la API, exporta SVG con el texto editable.
+Martín: Acepta hasta catorce imágenes de referencia por pedido.
+Lucía: ¿Y el precio?
+Martín: En la API arranca en unos tres centavos de dólar por imagen en resolución uno K. Lo mismo que la versión anterior.
+Lucía: Y en la app Gemini es gratis.
+Martín: Mi opinión: lo del SVG y las capas es lo interesante. Una imagen que después podés editar vale más que una imagen linda.
+Lucía: Sí, aunque el único test de segmentación que vi citado, uno de Roboflow, usó una muestra chica. Yo esperaría a probarlo con casos propios.
+Martín: Segunda. En Estados Unidos se presentó un proyecto de ley que se llama TRACE Act.
+Lucía: Lo firman dos diputados, uno de cada partido: Gottheimer y Moolenaar.
+Martín: La idea es que plataformas como Hugging Face y GitHub verifiquen la identidad de quien descarga ciertos modelos de origen extranjero.
+Lucía: El blanco principal son los modelos chinos.
+Martín: A quien descarga le pedirían nombre, país, afiliación, mail y teléfono verificados.
+Lucía: Y bajar los pesos desde la línea de comandos también cuenta.
+Martín: Las multas llegarían a cincuenta mil dólares para las plataformas y diez mil para los usuarios.
+Lucía: Ahora, ojo con dos cosas. Todavía no es ley.
+Martín: Y lo que leímos es una nota que resume reportes de prensa, no vimos el texto del proyecto.
+Lucía: El martes hablamos de Qwen cuatro treinta y cinco B corriendo en vLLM. Ese es justo el tipo de modelo que podría quedar alcanzado.
+Martín: Hay que seguirlo. Pero hoy es un proyecto, no una regla.
+Lucía: Tercera, más chica pero muy útil. Simon Willison sacó sqlite utils cuatro punto tres.
+Martín: Trae una opción nueva: guion R, o doble guion record.
+Lucía: En vez de aplicar el cambio directo a la base, lo escribe en un archivo de migraciones.
+Martín: Y después, con el comando migrate, aplicás esas migraciones a una base.
+Lucía: Para mí es de lo mejor del día. Poco ruido, problema real resuelto.
+Martín: Cuarta, también de Willison. Es un video de su serie de Adviento sobre Datasette.
+Lucía: Muestra el plugin datasette graphql, que le agrega un endpoint GraphQL a datos en SQLite.
+Martín: La versión tres punto dos alfa cero suma soporte para Datasette Agent, que te ayuda a armar las consultas.
+Lucía: El domingo pasado contamos qué era Datasette Agent. Ahora se mete también en GraphQL.
+Martín: En el video aparece GPT seis punto tres Astra, que ayer contamos que lanzó OpenAI.
+Lucía: Mi opinión: está bueno, pero es una versión alfa. Para jugar sí, para producción todavía no.
+Martín: Quinta. NVIDIA publicó en el blog de Hugging Face los datos con los que entrenó los modelos Nemotron tres y tres punto cinco.
+Lucía: Son setenta y dos datasets públicos en Hugging Face, repartidos entre siete modelos.
+Martín: El preentrenamiento usó unos veinticinco billones de tokens para Nano y Super, y unos veinte billones para Ultra.
+Lucía: Varios de esos modelos sacan ochenta y tres sobre cien en el índice de apertura de Artificial Analysis.
+Martín: Y citan una revisión de Mozilla de septiembre: de dieciséis lanzamientos abiertos, Nemotron fue la única familia que liberó algo de sus datos de entrenamiento.
+Lucía: Eso sí, lo que liberaron es una parte, no todo.
+Martín: Y en los comentarios hay gente que discute el origen de los datos sintéticos, porque los generaron otros modelos que no publican sus datos.
+Lucía: Igual, comparado con el resto, es un paso concreto. Para quien necesita explicar de dónde salió un modelo, suma.
+Martín: Sexta y última. Meta actualizó su modelo chico, Muse Ember uno punto uno.
+Lucía: Es gratis hasta el quince de diciembre, o sea, hasta el martes.
+Martín: Después cuesta siete centavos de dólar por millón de tokens de entrada y treinta y cinco centavos por millón de salida.
+Lucía: Es un treinta por ciento más barato que la versión uno punto cero.
+Martín: Pero hay un dato que no aparece en el anuncio. Según Artificial Analysis, la tasa de alucinación subió de diecisiete a veinticuatro por ciento.
+Lucía: Esperá, ¿subió?
+Martín: Subió. Más barato y algo mejor en varios índices, pero inventa más.
+Lucía: Entonces sirve para tareas masivas donde puedas chequear la salida. No para algo donde un error te cueste caro.
+
+## Para desarrolladores
+Martín: Bueno, ¿qué le cambia esto a quien programa o arma datos?
+Lucía: Lo primero, sqlite utils. Si tenés bases SQLite chicas en varios lugares, ahora podés versionar el esquema sin escribir las migraciones a mano.
+Martín: Registrás el cambio una vez, queda en un archivo, y lo aplicás con migrate.
+Lucía: Ese archivo lo podés meter en el repo como cualquier otro código.
+Martín: Lo segundo, el TRACE Act. Si tu pipeline baja pesos de Hugging Face en un script, prestale atención.
+Lucía: No hay que tocar nada hoy, porque no es ley. Pero sí conviene saber qué modelos usás y de dónde vienen.
+Martín: Un inventario simple: qué modelo, qué versión, de qué repositorio. Eso te sirve igual, pase o no pase la ley.
+Lucía: Tercero, Nano Banana tres por API. Si generás piezas gráficas en lote, lo del SVG con texto editable cambia el flujo.
+Martín: Porque podés corregir un texto sin regenerar toda la imagen.
+Lucía: Y el precio por imagen es el mismo que antes, así que si ya tenías cuentas hechas, no se te rompen.
+Martín: Cuarto, Muse Ember. Si tenés tareas de clasificación o extracción en volumen, hasta el martes lo podés probar gratis.
+Lucía: Pero con la alucinación en alza, armá un set de prueba propio y medí antes de cambiar nada.
+Martín: Y quinto, los datos de Nemotron. Cada dataset tiene su ficha, que según NVIDIA incluye la licencia, así que si los querés reusar, leé la de cada uno.
+
+## Oportunidades de consultoría
+Lucía: Hoy pensemos en un equipo interno de operaciones de una empresa mediana.
+Martín: De esos que viven en planillas de Excel que se pasan por mail.
+Lucía: El problema típico: cada uno tiene su copia, alguien agrega una columna y las planillas dejan de coincidir.
+Martín: Y cuando el gerente pide un número, alguien pasa una tarde cruzando archivos.
+Lucía: La idea sería pasar esas planillas a una base SQLite chica.
+Martín: Con sqlite utils registrás cada cambio de estructura como migración, así los cambios quedan en un archivo que se aplica igual en cada base.
+Lucía: Y arriba ponés Datasette, para que la gente consulte y filtre sin tocar la base.
+Martín: Lo del agente para armar consultas se puede mostrar como demo, pero aclarando que el plugin de GraphQL está en alfa.
+Lucía: ¿Qué haría falta?
+Martín: Primero, entender qué planillas importan de verdad y quién las toca.
+Lucía: Después, acordar una estructura común. Esa es la parte difícil, y no es técnica.
+Martín: Y alguien del equipo que se haga cargo de aplicar las migraciones.
+Lucía: No es una promesa de ahorrar tantas horas. Es ordenar un desorden que hoy depende de la memoria de una persona.
+
+## Una cosa para probar hoy
+Martín: Para probar hoy: migraciones con sqlite utils cuatro punto tres. Son quince minutos.
+Lucía: Paso uno: actualizá sqlite utils a la versión cuatro punto tres.
+Martín: Paso dos: creá una tabla con el comando create table, y al final agregá guion R.
+Lucía: El ejemplo de Willison es una base llamada creatures, con una tabla creatures que tiene id, name y la clave primaria en id.
+Martín: Con el guion R, la tabla no se crea en la base. Se anota en un archivo que se llama migrations punto py.
+Lucía: Paso tres: agregá una columna con add column, por ejemplo weight de tipo float, y esta vez usá doble guion record.
+Martín: Paso cuatro: abrí migrations punto py y fijate cómo quedó escrito.
+Lucía: Paso cinco: corré sqlite utils migrate sobre la base, y ahí sí se aplican los cambios.
+Martín: Y si querés ver la gracia, copiá el archivo a otra carpeta, corré migrate sobre una base nueva y comparalas.
+Lucía: El link a la documentación está en las notas.
+
+## Quedaron afuera
+Martín: Antes de irnos, lo que quedó afuera hoy.
+Lucía: Unsloth dice que Qwen cuatro treinta y cinco B tuvo más de dieciocho millones de descargas en formato GGUF en cuatro días.
+Martín: No entró porque la cifra es reportada y no la encontramos en una fuente primaria.
+Lucía: Google ofrece un piloto de treinta días, hasta el nueve de enero, para usar la suscripción AI Ultra dentro de agentes de código de terceros.
+Martín: Quedó afuera porque es una promoción y la conocimos por una fuente secundaria.
+Lucía: Hugging Face publicó la segunda parte de una serie sobre cuándo conviene que un enjambre de agentes se comunique entre sí.
+Martín: No entró porque solo vimos el título y la portada, sin datos duros.
+Lucía: Y Willison presentó un plugin para entrar a Datasette con tu identidad de Bluesky.
+Martín: Interesante, pero muy de nicho. Si quieren que sumemos alguna de estas, avisen.
+Lucía: Eso es todo por hoy. Nos escuchamos mañana en Radar IA.
