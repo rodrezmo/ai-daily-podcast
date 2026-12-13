@@ -2009,6 +2009,36 @@
       "url": "https://huggingface.co/blog/hf-s3ream",
       "title": "hf-s3ream: copia de petabytes de S3 a Hugging Face Buckets",
       "date": "2026-12-12"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
+      "title": "Nano Banana 3: Google lanza su modelo de imagen centrado en edición",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b",
+      "title": "El proyecto de ley TRACE Act exigiría identificarse para descargar modelos de pesos abiertos",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils",
+      "title": "sqlite-utils 4.3: registrar cambios de esquema como migraciones",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
+      "title": "Datasette con modelos locales (Qwen) y Datasette Agent para analizar datos offline",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "title": "NVIDIA: los datos abiertos detrás de los modelos Nemotron",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need",
+      "title": "Meta Muse Ember 1.1: modelo chico gratis hasta el 15 de diciembre",
+      "date": "2026-12-13"
     }
   ]
 }
