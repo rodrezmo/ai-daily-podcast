@@ -2039,6 +2039,36 @@
       "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need",
       "title": "Meta Muse Ember 1.1: modelo chico gratis hasta el 15 de diciembre",
       "date": "2026-12-13"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+      "title": "Google abre un piloto para usar Gemini 4 con el plan AI Ultra en agentes de código de terceros",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "title": "Hugging Face: cuándo vale la pena que los agentes se comuniquen (enjambres, parte 2)",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "title": "Anthropic saca Claude Duet de la vista previa y elimina la lista de espera",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
+      "title": "GitHub Copilot suma llamado programático de herramientas en vista previa pública",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+      "title": "Google despliega el agente Gemini y los minis dentro de Workspace",
+      "date": "2026-12-14"
+    },
+    {
+      "url": "https://cryptobriefing.com/microsoft-mai-code-2-1-coding-agent-index",
+      "title": "Microsoft MAI Code 2.1 empata con GPT-6.2 Astra en el Coding Agent Index",
+      "date": "2026-12-14"
     }
   ]
 }
