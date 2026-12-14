@@ -1,0 +1,44 @@
+{
+  "title": "Radar IA, 14 de diciembre: Claude Duet sin lista de espera, Gemini en Workspace y llamado programático de herramientas en Copilot",
+  "summary": "Anthropic abrió Claude Duet sin lista de espera y Google despliega el agente Gemini en Workspace. También: el llamado programático de herramientas en GitHub Copilot, el piloto de Google AI Ultra con agentes de código de terceros, cuándo conviene que los agentes se comuniquen entre sí y el costo por tarea de MAI Code 2.1.",
+  "stories": [
+    {
+      "title": "Google abre un piloto para usar Gemini 4 con el plan AI Ultra en agentes de código de terceros",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    },
+    {
+      "title": "Hugging Face: cuándo vale la pena que los agentes se comuniquen (enjambres, parte 2)",
+      "url": "https://huggingface.co/blog/training-swarms-part-2"
+    },
+    {
+      "title": "Anthropic saca Claude Duet de la vista previa y elimina la lista de espera",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+    },
+    {
+      "title": "GitHub Copilot suma llamado programático de herramientas en vista previa pública",
+      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/"
+    },
+    {
+      "title": "Google despliega el agente Gemini y los minis dentro de Workspace",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+    },
+    {
+      "title": "Microsoft MAI Code 2.1 empata con GPT-6.2 Astra en el Coding Agent Index",
+      "url": "https://cryptobriefing.com/microsoft-mai-code-2-1-coding-agent-index/"
+    }
+  ],
+  "discarded": [
+    {
+      "title": "Datasette suma inicio de sesión con Bluesky (datasette-auth-atproto)",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"
+    },
+    {
+      "title": "La Casa Blanca evalúa un instituto de seguridad de IA financiado por la industria",
+      "url": "https://www.yahoo.com/news/politics/articles/white-house-weighs-industry-backed-204714348.html"
+    },
+    {
+      "title": "Simon Willison: costos por tarea de GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+    }
+  ]
+}

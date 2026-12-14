@@ -1,0 +1,126 @@
+## Titulares
+Lucía: Buen día, hoy es lunes catorce de diciembre y esto es Radar IA.
+Martín: Buen día. Hoy hay seis notas, y varias vienen con letra chica.
+Lucía: Arranquemos por Google. Abrió un piloto para usar Gemini cuatro con el plan AI Ultra dentro de agentes de código de terceros.
+Martín: ¿Terceros cuáles?
+Lucía: Amp, fx de Vercel, Hermes Agent, omp, OpenClaw, OpenCode y Pi.
+Lucía: Los modelos son Gemini cuatro Neon, Carbon y Hydrogen, más tres punto cinco Flash-Lite.
+Martín: ¿Y quién entra?
+Lucía: Solo quien tenga Google AI Ultra personal.
+Lucía: Pro, Plus, Workspace y el grupo familiar quedan afuera.
+Martín: Les dan una cuota mensual aparte. Cuando se agota, hay que pasar a una API key de Gemini.
+Lucía: Y acá está lo flojo: Google no publicó el tamaño de esa cuota.
+Martín: O sea, no sabés cuánto te rinde lo que pagás.
+Lucía: Exacto. Es un piloto de treinta días, hasta el nueve de enero.
+Martín: Un detalle más: es solo inferencia. Y reusar el login de Antigravity en apps no oficiales viola sus términos.
+Lucía: Mi opinión: está bueno que se abra, pero sin el número de la cuota es difícil planificar nada.
+Martín: Segunda. Hugging Face publicó la segunda parte de su serie sobre enjambres de agentes. La pregunta es cuándo vale la pena que se hablen entre ellos.
+Lucía: ¿Cómo lo comparan?
+Martín: Un agente solo, cuatro agentes que votan por separado, y cuatro que comparten pistas en un pizarrón antes de votar. Todos con el mismo presupuesto.
+Martín: Según el paper que citan, el pizarrón común rindió treinta y seis coma nueve por ciento.
+Lucía: O sea, le ganó al voto independiente.
+Martín: Sí, pero quedó lejos. En cambio, reenviar hechos concretos llegó a noventa y cinco coma nueve.
+Martín: Y un solo agente que ya tenía todos los hechos sacó noventa y cuatro coma dos.
+Lucía: Entonces lo que importa no es que charlen, sino qué se pasan.
+Martín: Eso entendí. También hicieron una prueba en una laptop con Qwen tres de cuatro mil millones de parámetros, cuantizado a cuatro bits, sobre sesenta preguntas.
+Martín: Cuando la evidencia estaba repartida, el equipo ganó dieciséis coma siete puntos.
+Lucía: ¿Y cuando no?
+Martín: Con evidencia compartida, la ganancia fue de dieciocho coma tres puntos.
+Lucía: Me gusta porque baja a tierra la moda de los multiagentes: importa qué se pasan.
+Lucía: Tercera. Anthropic sacó a Claude Duet de la vista previa y eliminó la lista de espera.
+Martín: Duet es el agente de trabajo proactivo, ¿no?
+Lucía: Ese. Ahora está en más de ciento cincuenta países para los planes Pro, Max, Ultra y Team, sin lista de espera.
+Lucía: Enterprise lo tiene solo en beta privada.
+Martín: ¿Argentina entra?
+Lucía: Por ahora se excluye el Espacio Económico Europeo, Reino Unido y Suiza.
+Lucía: Usa Opus cinco punto cinco por defecto. Tiene los mismos límites de uso que Claude y Claude Code.
+Martín: Ojo con eso, entonces: si ya usás mucho Claude Code, comparte la misma bolsa.
+Lucía: Corre en iOS, Android, Mac y web.
+Martín: Opinión: es una disponibilidad más amplia, no un modelo nuevo. Hay que ver para qué sirve en el trabajo real.
+Martín: Cuarta. GitHub Copilot suma algo que se llama llamado programático de herramientas, en vista previa pública.
+Lucía: Explicalo simple.
+Martín: En vez de llamar herramientas de a una, el modelo escribe un programa corto en JavaScript.
+Martín: Ese programa corre en un entorno restringido, con una herramienta que se llama run program.
+Lucía: ¿Viene prendido?
+Martín: No, es opcional y viene apagado. Está para Copilot CLI desde la versión uno punto cero punto ciento veintitrés, la app desde la uno punto siete y el SDK desde la dos punto cero punto once.
+Lucía: ¿Y cuánto mejora?
+Martín: GitHub dice que reduce idas y vueltas y tokens. Pero no publicó mediciones.
+Lucía: Entonces, por ahora, es una promesa razonable sin números.
+Martín: Quinta, y otra vez Google. Empezó a desplegar el agente Gemini dentro de Workspace.
+Lucía: ¿Dónde aparece?
+Martín: En Gmail, Chat, Docs, Slides y más apps. El despliegue es por fases desde el nueve de diciembre.
+Martín: Además están los minis, agentes especializados que están en vista previa.
+Lucía: Lo que me interesa a mí es la parte de datos.
+Martín: Hay conexión con Databricks y Snowflake, en vista previa, y más de trescientos conectores MCP.
+Lucía: Y los administradores pueden activar Claude Opus cinco punto cinco y Sonnet cinco punto cinco en Google Cloud.
+Martín: Sí, eso llama la atención. Y a los clientes nuevos de Workspace Business les llega integrado, sin implementación ni complemento aparte.
+Lucía: Además, el plan Team Standard tiene una prueba de treinta días, hasta cinco puestos.
+Martín: Opinión: es de lo más práctico del día, porque llega donde la gente ya trabaja.
+Lucía: Sexta, y acá va con salvedad. Microsoft MAI Code dos punto uno empata con GPT seis punto dos Astra en el Coding Agent Index.
+Martín: ¿De dónde sale?
+Lucía: La nota es de CryptoBriefing, que cita datos de Artificial Analysis. No son números de Microsoft.
+Lucía: MAI Code dos punto uno saca cincuenta y tres en ese índice. Lo mismo que Astra corriendo en Codex.
+Martín: Y catorce puntos más que MAI Code dos.
+Lucía: En SWE-Atlas saca sesenta y ocho por ciento. En Terminal-Bench cuatro punto uno, cincuenta y cuatro.
+Martín: Ahí Astra saca sesenta y cuatro, así que no empatan en todo.
+Lucía: Exacto. El costo ronda los cincuenta y dos centavos de dólar por tarea.
+Martín: Pero ese costo sale de un precio promocional: cincuenta centavos por millón de tokens de entrada y dos dólares y medio de salida.
+Lucía: Así que cuando termine la promo, la cuenta cambia.
+Martín: Y fijate que el sábado contamos que OpenAI lanzó GPT seis punto tres Astra. La comparación ya es contra la versión anterior.
+Lucía: Bien visto. Lo tomaría como señal, no como veredicto.
+
+## Para desarrolladores
+Martín: Vamos a lo que cambia el día a día de quien programa.
+Lucía: Para mí lo más útil es lo de Copilot. Cada llamada a herramienta es una ida y vuelta con el modelo.
+Lucía: Si el modelo puede escribir un programita que encadena varias, en teoría ahorrás pasos.
+Martín: En teoría, porque GitHub no mostró números. Lo bueno es que lo podés medir vos.
+Lucía: Y como corre en un entorno restringido, no es un script suelto en tu máquina.
+Martín: Lo segundo es lo de Hugging Face. Si estás armando un flujo con varios agentes, la lección es concreta.
+Martín: Un pizarrón donde todos tiran todo rindió muy por debajo de reenviar hechos.
+Lucía: Lo que funcionó fue reenviar hechos. Pasar datos precisos, no ruido.
+Martín: Y un solo agente con todos los hechos casi iguala al mejor equipo.
+Lucía: Lo tercero es para quien trabaja con datos: el agente de Workspace con Databricks y Snowflake.
+Lucía: Si tus usuarios viven en Sheets, eso puede acercarles el almacén de datos sin pasar por vos para cada consulta.
+Martín: Está en vista previa, así que yo lo probaría con cuidado y con permisos bien acotados.
+Lucía: Y lo de Gemini en agentes de terceros: si usás OpenCode o Amp y ya pagás Ultra, tenés un mes para probar. Pero sin saber la cuota, no armaría nada que dependa de eso.
+Martín: Sobre MAI Code, si estás eligiendo modelo para un agente de código, el costo por tarea es un dato que sirve.
+Martín: Pero acordate de las dos salvedades: los números son de Artificial Analysis vía un medio, y el precio es promocional.
+Lucía: Y en Terminal-Bench quedó diez puntos abajo de Astra. Depende mucho de qué tipo de tarea le des.
+Martín: Por último, si probás Duet, tené en cuenta que gasta de los mismos límites que Claude Code.
+Lucía: Si programás todo el día con Claude Code, capaz te conviene probarlo en un momento tranquilo.
+
+## Oportunidades de consultoría
+Lucía: Hoy pensemos en un equipo interno de operaciones de una empresa mediana que ya usa Google Workspace.
+Martín: Ese perfil que arma el mismo informe todas las semanas copiando de un lado a otro.
+Lucía: Ese. El problema típico: datos en varias planillas, pedidos que llegan por mail, y alguien que consolida a mano.
+Martín: ¿Qué se automatiza?
+Lucía: Con el agente Gemini en Sheets y Gmail, se puede probar que arme el resumen semanal y el borrador del mail a los responsables.
+Lucía: Si la empresa tiene los datos en Snowflake o Databricks, la conexión en vista previa permitiría consultar desde ahí.
+Martín: ¿Y qué haría falta?
+Lucía: Primero, ordenar las planillas: nombres de columnas claros y una sola fuente por dato.
+Lucía: Segundo, definir qué permisos tiene el agente. Tercero, que una persona revise antes de mandar cualquier cosa.
+Martín: Y la prueba de treinta días con hasta cinco puestos del plan Team Standard sirve para un piloto chico.
+Lucía: Es una idea para explorar con ellos. Sin prometer ahorros, porque todavía está en despliegue.
+
+## Una cosa para probar hoy
+Martín: Para hoy, probá el llamado programático de herramientas en Copilot CLI. Son menos de media hora.
+Lucía: Contame el paso a paso.
+Martín: Uno: fijate que tu Copilot CLI esté en la versión uno punto cero punto ciento veintitrés o más nueva. Si no, actualizalo.
+Martín: Dos: elegí una tarea chica que use varias herramientas. Por ejemplo, buscar en el repo y resumir lo que encuentra.
+Martín: Tres: corré esa tarea con la función apagada, que es como viene. Anotá cuántos pasos hizo.
+Lucía: ¿Y cómo la prendo?
+Martín: Cuatro: escribí barra settings, después programmatic tool calling, y on. También está en settings, en la parte de comportamiento.
+Martín: Cinco: reiniciá Copilot CLI. Seis: corré la misma tarea otra vez y compará los pasos.
+Lucía: Así tenés tu propia medición, ya que GitHub no publicó la suya.
+Martín: El link al anuncio está en las notas.
+
+## Quedaron afuera
+Lucía: Antes de cerrar, tres notas que quedaron afuera.
+Martín: La primera: Datasette suma inicio de sesión con Bluesky, con un plugin que se llama datasette auth atproto.
+Martín: No entró porque es de nicho. Sirve si tu público usa Bluesky, y no tiene changelog ni versión.
+Lucía: La segunda: la Casa Blanca evaluaría un instituto de seguridad de IA financiado por la industria, con al menos doscientos millones de dólares en dos mil veintisiete.
+Lucía: Quedó afuera porque viene de fuente anónima, no está anunciado y no tiene efecto directo en Argentina.
+Martín: Y la tercera: Simon Willison comparó costos por tarea de GPT seis punto tres Astra.
+Martín: Dice que Fable cinco punto dos lleva un punto de ventaja en Artificial Analysis, pero gasta unos doscientos treinta mil tokens de salida más por tarea.
+Lucía: No entró porque repite el lanzamiento de Astra que ya contamos el sábado. Si quieren que lo retomemos, nos dicen.
+Martín: Eso es todo por hoy. Nos escuchamos mañana en Radar IA.
