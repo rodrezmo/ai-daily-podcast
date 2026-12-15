@@ -1,0 +1,101 @@
+## Titulares
+Lucía: Buen día, es martes quince de diciembre y esto es Radar IA.
+Martín: Hoy tenemos seis noticias. Hay una que controla la Mac por voz, un enrutador de modelos y un modelo chico que juega de grande.
+Lucía: Arranquemos por OpenAI. Presentó Skydive, que viene dentro de la app de ChatGPT para Mac.
+Martín: ¿Qué hace exactamente?
+Lucía: Le decís o le escribís una instrucción y la convierte en acciones sobre la computadora. Es computer use, pero más rápido.
+Martín: ¿Cuánto más rápido?
+Lucía: En la introducción dicen más de diez veces. Pero ojo, el dato de tareas completas es otro.
+Lucía: En OSWorld dos punto uno, una tarea promedio pasó de unos once minutos a unos dos, con una precisión parecida.
+Martín: O sea que de punta a punta es algo más de cinco veces. Lo de diez veces sale de medir cuánto tarda en reaccionar y hacer clic.
+Lucía: Exacto. Y la propia nota lo dice así, así que no es trampa, pero el titular vende más que la tabla.
+Martín: ¿Quién lo puede usar?
+Lucía: Solo en Mac. Usuarios Pro fuera del Espacio Económico Europeo, Reino Unido y Suiza, y los de Business Premium.
+Martín: Y consume el mismo cupo de ChatGPT y Codex. Según el plan, son entre dos punto siete y veinticinco horas por semana si gastás todo ahí.
+Lucía: Mi opinión: es un salto real en velocidad, pero con esos topes por ahora es para probar, no para dejar un proceso corriendo todo el día.
+Martín: Segunda. Anthropic suma Auto a Claude Enterprise, en beta. Es un enrutador de modelos.
+Lucía: ¿Cómo decide?
+Martín: Lee el primer mensaje de cada chat y elige entre Haiku cinco punto cinco, Sonnet cinco punto cinco u Opus cinco punto cinco. Además elige un nivel de esfuerzo.
+Lucía: ¿Y cuesta más?
+Martín: No tiene costo extra. En las pruebas de Anthropic el gasto quedó casi neutro, aunque varía según la organización. Eso lo midieron ellos, todavía no lo confirmó nadie de afuera.
+Lucía: ¿Lo prende cualquiera?
+Martín: Lo activa el administrador. Y no está disponible con retención cero de datos, con HIPAA ni con claves propias.
+Lucía: Justo las empresas más cuidadosas se quedan afuera.
+Martín: Sí. Y un detalle técnico: si cambiás de modelo a mitad de chat, cada modelo tiene su propia caché y hay que reprocesar toda la conversación, a mayor costo. Por eso decide una sola vez, al principio.
+Lucía: Tercera, más de laboratorio. IBM Research publicó en el blog de Hugging Face algo que llaman Programmatic Inference.
+Martín: Contame.
+Lucía: Un generador de programas, que es un LoRA sobre Granite cuatro punto uno, escribe para cada pedido un programa en Python con chequeos y reintentos.
+Lucía: Con eso, el modelo de tres mil millones de parámetros pasa de treinta y siete a cuarenta y dos puntos en siete benchmarks de seguimiento de instrucciones.
+Martín: ¿Y el de ocho mil millones?
+Lucía: Respondiendo directo saca cuarenta y uno. O sea que el chico lo empata, y hasta lo pasa por poco.
+Martín: ¿Y el costo en tokens?
+Lucía: La reparación local gasta unos ciento noventa tokens extra por tarea. Best-of-N, que es generar varias respuestas y quedarse con una, gasta unos quinientos.
+Martín: Me gusta porque no es magia, es verificar en código. Igual son benchmarks de ellos, habría que verlo en tareas propias.
+Martín: Cuarta. GitHub Copilot suma modelos de decisión en la CLI y en el SDK. Ayer contamos que Copilot había sumado llamado programático de herramientas, y esto va en la misma línea.
+Lucía: ¿Qué es un modelo de decisión?
+Martín: Uno que responde preguntas estructuradas. Sí o no, opción múltiple o un puntaje. Y te da una probabilidad por cada respuesta en una sola pasada.
+Martín: Los modelos se llaman gpt seis luna decisions y microsoft decision uno uno. Están en vista previa pública en todos los planes de Copilot.
+Lucía: ¿Y cómo se usan?
+Martín: En el SDK hay una llamada, decisions punto ask, que acepta hasta treinta y dos preguntas sobre el mismo contexto. En la terminal, en modo headless, es copilot guion p con la opción decision.
+Lucía: ¿Precio?
+Martín: La nota no dice. Y no aparecen en el selector interactivo, son solo para uso programático.
+Lucía: Para clasificar cosas sin pagar un turno de chat entero, tiene mucho sentido. Falta saber cuánto sale.
+Lucía: Quinta. DeepSeek actualizó V cuatro punto uno Flash. Es la versión doce catorce.
+Martín: ¿Cambia algo para quien ya lo usa?
+Lucía: La forma de llamarlo y el precio quedan igual. Se sigue usando el nombre deepseek flash.
+Lucía: Reportan sesenta y uno en Terminal Bench cuatro punto uno y ochenta y tres en OSWorld versión dos punto uno, este último sobre un subconjunto sin conexión de ochenta y dos preguntas.
+Martín: Autoinformados, ¿no?
+Lucía: Autoinformados. Y la página no dice ni el contexto ni la tabla de precios.
+Martín: Lo concreto es que mejora en llamadas paralelas a herramientas y en computer use sin subir el precio. Si ya lo tenés andando, vale la pena volver a probarlo.
+Martín: Y la sexta, la que más me interesa a mí. QVAC publicó TranscribePsy dos, reconocimiento de voz abierto con licencia Apache dos punto cero.
+Lucía: ¿Tiene español?
+Martín: Sí, los dos modelos. Uno tiene doscientos cincuenta millones de parámetros y cubre ocho idiomas. El otro tiene unos seiscientos millones y cubre veinticinco idiomas europeos.
+Martín: El grande comete un diecinueve por ciento menos de errores en inglés que Parakeet, un modelo de tamaño parecido. Y un diecisiete por ciento menos en el track multilingüe del Open ASR Leaderboard.
+Lucía: ¿Y en español puntualmente?
+Martín: No dan cifras para español. Así que hay que probarlo, y con acento rioplatense más todavía.
+Lucía: El martes ocho contamos Transcribe dos de Cohere, y el viernes once, Gemini Transcribe. Va a hacer falta un episodio solo de transcripción.
+Martín: Un detalle: hay versiones GGUF de dieciséis a cuatro bits, para correr local. Y aunque la licencia es abierta, el post los orienta a investigación y educación.
+
+## Para desarrolladores
+Lucía: Bueno, ¿qué le cambia esto a alguien que programa o arma datos?
+Martín: Para mí, lo más útil son los modelos de decisión de Copilot. Hoy muchos clasifican con un prompt de chat y después parsean el texto.
+Lucía: Y a veces el modelo contesta "probablemente sí" y se te rompe el parser.
+Martín: Tal cual. Acá la respuesta ya viene estructurada y con probabilidad. Podés poner un umbral y mandar a revisión humana lo dudoso.
+Lucía: Y como admite hasta treinta y dos preguntas sobre el mismo contexto, un ticket se puede clasificar en varias dimensiones de una sola vez.
+Martín: Lo segundo es la idea de IBM. No hace falta su generador para aprovecharla: si un modelo chico te falla en formato, envolvelo en código que verifique y reintente.
+Lucía: Y es más barato que generar cinco respuestas y elegir. Por lo menos en sus números.
+Martín: Lo tercero es Auto de Anthropic, aunque no lo uses. El patrón sirve: elegir el modelo al principio según la tarea y no cambiarlo a mitad de camino, por la caché.
+Lucía: Y si usás DeepSeek Flash para agentes, la nueva versión entra sin tocar código. Probala con tus propias tareas antes de creerle a los benchmarks.
+
+## Oportunidades de consultoría
+Lucía: Hoy no vamos con la pyme. Pensemos en un estudio contable o jurídico chico.
+Martín: Dale. ¿Cuál es el problema?
+Lucía: Los clientes mandan todo por WhatsApp. Muchos audios, consultas mezcladas con comprobantes, y alguien del estudio escucha y ordena a mano.
+Martín: Y ahí se pierden cosas, o lo urgente queda abajo de lo que no lo es.
+Lucía: La idea es transcribir esos audios en una máquina del estudio, con un modelo abierto como TranscribePsy dos, sin mandar la voz del cliente a ningún servicio externo.
+Martín: Y después clasificar cada mensaje con preguntas cerradas. ¿Es urgente? ¿Trae un comprobante? ¿Es de impuestos, de sueldos o de otra cosa?
+Lucía: Eso se puede hacer con un modelo de decisión o con un modelo chico local envuelto en chequeos, como lo de IBM.
+Martín: El resultado sería una planilla o un tablero que se ordena solo. Y lo dudoso queda marcado para que lo mire una persona.
+Lucía: ¿Qué haría falta?
+Martín: Una forma ordenada de exportar los mensajes y audios, una computadora que aguante el modelo, y unas semanas de prueba con mensajes reales.
+Lucía: Y algo clave: medir qué tan bien transcribe ese acento y esa jerga antes de confiar en nada. Puede funcionar bien o puede no servir.
+Martín: Y hablar de entrada sobre privacidad y consentimiento de los clientes. Es una idea para explorar, no algo que se vende cerrado.
+
+## Una cosa para probar hoy
+Lucía: Lo de hoy es corto. Probar los modelos de decisión de Copilot sobre tus propios datos.
+Martín: Paso uno: juntá diez mensajes o issues reales. Mezclá algunos urgentes con otros que no.
+Lucía: Paso dos: antes de usar la herramienta, anotá vos al lado de cada uno si hay que escalarlo o no.
+Martín: Paso tres: con la CLI de Copilot, en modo headless, pasale cada mensaje por la entrada estándar. Usá copilot guion p con la opción decision y una pregunta de sí o no.
+Lucía: La sintaxis completa no está en el anuncio. Está en la documentación del SDK de Copilot, el link va en las notas.
+Martín: Paso cuatro: pedí la salida en JSONL, así te queda un renglón por mensaje.
+Lucía: Paso cinco: compará con lo que anotaste. Fijate en cuántos coincidió y qué probabilidad les dio a los que falló.
+Martín: Si los errores vienen con probabilidad baja, ya tenés tu umbral para mandar a revisión humana. Media hora y sabés si te sirve.
+
+## Quedaron afuera
+Lucía: Antes de irnos, lo que quedó afuera hoy.
+Martín: Claude ahora arma widgets para la pantalla de inicio del celular, en iPhone, iPad y Android. Es una beta de consumo, con límites en los conectores, y aporta poco para consultoría.
+Lucía: Nubank lanzó un servidor MCP para que los asistentes consulten cuentas e inicien pagos Pix en tiendas online. Quedó afuera porque todavía no está disponible. Hay solo lista de espera en Brasil y no tiene fecha.
+Martín: Latent Space publicó un análisis de modelos de decisión como guardia de seguridad para agentes, con costo por millón de decisiones. Es una fuente secundaria con pruebas de un solo autor.
+Lucía: Y el Copilot de GitHub ahora crea y edita archivos de Word, Excel y PowerPoint en la app. Es vista previa y exige licencia de Microsoft trescientos sesenta y cinco Copilot.
+Martín: Si querés que alguna de estas entre en otro episodio, avisanos.
+Lucía: Eso es todo por hoy. Nos escuchamos mañana en Radar IA.

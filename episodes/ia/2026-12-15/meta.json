@@ -1,0 +1,48 @@
+{
+  "title": "Radar IA, 15 de diciembre: Skydive de OpenAI, el enrutador Auto de Claude y modelos de decisión en Copilot",
+  "summary": "OpenAI presentó Skydive, el control de la Mac por voz con un computer use mucho más rápido, y Anthropic sumó el enrutador Auto a Claude Enterprise. También: modelos de decisión en el CLI y el SDK de Copilot, la actualización de DeepSeek Flash, un modelo abierto de transcripción con español y la inferencia programática de IBM Research.",
+  "stories": [
+    {
+      "title": "OpenAI presenta Skydive: control de la computadora por voz en la app de ChatGPT para Mac",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "title": "Anthropic suma un enrutador de modelos (Auto) a Claude Enterprise, en beta",
+      "url": "https://claude.com/resources/articles/auto-model-router"
+    },
+    {
+      "title": "IBM Research: Programmatic Inference hace que un modelo de 3B iguale al de 8B en seguimiento de instrucciones",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference"
+    },
+    {
+      "title": "GitHub Copilot suma modelos de decisión (gpt-6-luna-decisions y microsoft-decision-1-1) en CLI y SDK",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
+    },
+    {
+      "title": "DeepSeek-V4.1-Flash-1214: nueva iteración con llamadas paralelas a herramientas, mismo precio",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+    },
+    {
+      "title": "QVAC TranscribePsy2: reconocimiento de voz abierto (Apache 2.0) con español, de 250M y 627M de parámetros",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2"
+    }
+  ],
+  "discarded": [
+    {
+      "title": "Claude arma widgets para la pantalla de inicio de iPhone, iPad y Android (beta)",
+      "url": "https://claude.com/resources/articles/make-widgets"
+    },
+    {
+      "title": "Latent Space: modelos de decisión como guardia de seguridad para agentes, con costo por millón de decisiones",
+      "url": "https://www.latent.space/p/decision-models-security"
+    },
+    {
+      "title": "El Copilot de GitHub ahora crea y edita archivos de Word, Excel y PowerPoint en la app (vista previa)",
+      "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/"
+    },
+    {
+      "title": "Nubank lanza un servidor MCP para que asistentes de IA consulten cuentas e inicien pagos Pix en tiendas online",
+      "url": "https://nu-mcp.nubank.com.br/?lang=en"
+    }
+  ]
+}
