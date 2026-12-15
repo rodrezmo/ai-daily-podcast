@@ -2069,6 +2069,36 @@
       "url": "https://cryptobriefing.com/microsoft-mai-code-2-1-coding-agent-index",
       "title": "Microsoft MAI Code 2.1 empata con GPT-6.2 Astra en el Coding Agent Index",
       "date": "2026-12-14"
+    },
+    {
+      "url": "https://openai.com/index/meet-skydive",
+      "title": "OpenAI presenta Skydive: control de la computadora por voz en la app de ChatGPT para Mac",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://claude.com/resources/articles/auto-model-router",
+      "title": "Anthropic suma un enrutador de modelos (Auto) a Claude Enterprise, en beta",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "title": "IBM Research: Programmatic Inference hace que un modelo de 3B iguale al de 8B en seguimiento de instrucciones",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
+      "title": "GitHub Copilot suma modelos de decisión (gpt-6-luna-decisions y microsoft-decision-1-1) en CLI y SDK",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/zh-cn/updates",
+      "title": "DeepSeek-V4.1-Flash-1214: nueva iteración con llamadas paralelas a herramientas, mismo precio",
+      "date": "2026-12-15"
+    },
+    {
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "title": "QVAC TranscribePsy2: reconocimiento de voz abierto (Apache 2.0) con español, de 250M y 627M de parámetros",
+      "date": "2026-12-15"
     }
   ]
 }
