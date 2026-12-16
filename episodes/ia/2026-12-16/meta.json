@@ -1,0 +1,40 @@
+{
+  "title": "Radar IA, 16 de diciembre: la brecha de los agentes en las empresas, un LLM para tablas y un exploit en NGINX",
+  "summary": "OpenAI muestra que los agentes ya generan la mayor parte de los tokens empresariales y que la brecha con quienes no los usan se agranda. También: NVIDIA y Kumo con un modelo que predice sobre tablas, Diffusers.js para generar imágenes en el navegador, un sandbox para Datasette Agent, el exploit de NGINX con GPT-6 Cyber y la nueva alfa de Datasette.",
+  "stories": [
+    {
+      "title": "OpenAI: la brecha entre empresas que usan agentes y las que no se agranda (8,1x en tokens por usuario)",
+      "url": "https://openai.com/index/enterprise-ai-in-2027/"
+    },
+    {
+      "title": "NVIDIA y Kumo: un LLM que lee tablas directamente para predicción tabular",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+    },
+    {
+      "title": "Diffusers.js: generación de imagen, video y música local en el navegador con WebGPU",
+      "url": "https://huggingface.co/blog/diffusersjs"
+    },
+    {
+      "title": "Fly.io lanza Sprites 2.0 y Simon Willison lo usa como sandbox para Datasette Agent",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/"
+    },
+    {
+      "title": "OpenAI muestra programación dinámica de exploits: GPT-6 Cyber logró ejecución de código en NGINX",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming/"
+    },
+    {
+      "title": "Datasette 1.0a49: extracción de columnas, explorador de API y depuración de permisos",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/"
+    }
+  ],
+  "discarded": [
+    {
+      "title": "Anthropic corta una operación que usaba Claude para reclutar extranjeros para la guerra de Rusia",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    },
+    {
+      "title": "Informe de Hugging Face sobre reportes estandarizados para evaluaciones de manipulación de la Oficina de IA de la UE",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office"
+    }
+  ]
+}

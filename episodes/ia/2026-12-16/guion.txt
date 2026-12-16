@@ -1,0 +1,100 @@
+## Titulares
+Lucía: Buen día, es miércoles dieciséis de diciembre y esto es Radar IA.
+Martín: Hola. Hoy hay agentes, tablas, un exploit en NGINX y bastante Datasette.
+Lucía: Arranquemos por OpenAI, que publicó un informe sobre cómo usan IA las empresas.
+Martín: El dato más fuerte es que los productos con agentes generaron el setenta y seis por ciento de los tokens de salida empresariales en noviembre.
+Lucía: Seis meses antes eran el treinta y ocho por ciento. O sea, se duplicó.
+Martín: Y miden la brecha entre el diez por ciento de empresas que más usan y las típicas.
+Lucía: Esa relación pasó de casi cinco veces a ocho veces más uso por usuario.
+Martín: Traen casos. Asana dice que migró en dos semanas algo que estimaba en cinco años. Y BNY recortó un setenta y cinco por ciento el tiempo de revisión legal.
+Lucía: Mi opinión honesta: son números útiles, pero son de OpenAI hablando de sus propios clientes.
+Martín: Sí. Que la brecha crezca le conviene al que vende la herramienta. Hay que leerlo con ese filtro.
+Lucía: Segunda. NVIDIA y Kumo publicaron en el blog de Hugging Face un modelo que lee tablas directamente.
+Martín: Se llama Tabular Language Predictor. Junta un modelo tabular, KumoTabular, con Nemotron tres Nano, usando un proyector entrenado entre los dos.
+Lucía: El domingo habíamos contado lo de los datos abiertos detrás de los modelos Nemotron. Esto va por otro lado, pero es la misma familia.
+Martín: Los números: mejora el AUROC hasta un veintidós por ciento sobre el modelo tabular solo, y un doce por ciento sobre el LLM cuando hay poco contexto.
+Lucía: Y es unas quince veces más rápido que el LLM para inferir, en el contexto más grande en el que el LLM todavía corre.
+Martín: Ojo con los límites. Solo hace clasificación, hasta diez clases. Y los mismos autores dicen que es un modelo de investigación.
+Lucía: Lo bueno es que la biblioteca va con licencia OpenMDW uno punto uno, y los pesos están en Hugging Face.
+Martín: Para mí es prometedor, pero ese "hasta" en las mejoras dice mucho. Hay que probarlo con datos propios.
+Lucía: Tercera. Hugging Face sacó Diffusers punto js, una biblioteca de JavaScript para generar imagen, video y música en el navegador con WebGPU.
+Martín: Está en preview. Corre ocho familias de modelos, entre ellas Qwen Image, FLUX tres Klein, Wan y ACE Step.
+Lucía: Sin servidor y sin API key. Todo local.
+Martín: En una Mac con chip M cuatro Max, la relación con Diffusers en PyTorch va de uno a uno coma dieciocho veces.
+Lucía: La contra: la primera vez baja varios gigas de pesos. Y depende de la memoria de la placa de video.
+Martín: Me gusta la tendencia. Ya contamos Earshot, la transcripción que corre en el navegador sin mandar audio. Esto es lo mismo pero para imagen y sonido.
+Lucía: Cuarta. Fly punto io lanzó Sprites dos punto cero, su producto de sandbox.
+Martín: Y Simon Willison lo usó enseguida. Sacó un plugin nuevo para que Datasette Agent ejecute código dentro de ese entorno aislado.
+Lucía: La idea es que el agente pueda importar y limpiar datos que con SQL no se pueden expresar.
+Martín: Aclaración: esto lo cuenta Willison, no Fly punto io. Y el artículo no detalla qué trae de nuevo Sprites dos punto cero.
+Lucía: Igual el patrón vale más que el producto. Código generado por IA, pero corriendo aislado.
+Martín: Quinta, la de seguridad. OpenAI mostró que GPT seis Cyber logró ejecución de código en NGINX.
+Lucía: Fue contra una vulnerabilidad de HTTP dos. En todas las pruebas el modelo logró ejecutar código, mientras que un exploit convencional fallaba.
+Martín: El bug lo encontró Ikotas Labs usando Codex. Y F5 ya lo corrigió.
+Lucía: El diez contamos otro caso parecido, cuando OpenAI usó Codex para hallar una falla en punto NET que afectaba a Exchange y SharePoint.
+Martín: Ya es un patrón. Pero lo práctico hoy es otra cosa.
+Lucía: Exacto. Si tenés NGINX Open Source, actualizá a la uno punto treinta y uno punto nueve o a la uno punto treinta punto siete.
+Martín: Sexta y última. Salió Datasette uno punto cero alfa cuarenta y nueve.
+Lucía: Trae extracción de columnas a otra tabla, un explorador de la API y mejores herramientas para depurar permisos.
+Martín: Y junto con eso, sqlite utils cuatro punto cuatro, que agrega un callback llamado before swap en las funciones transform y extract.
+Lucía: Hace una semana contamos la alfa cuarenta y ocho, y el domingo sqlite utils cuatro punto tres. Va a un ritmo fuerte.
+Martín: Es una alfa, no es para producción crítica. Pero para limpiar y normalizar datos en SQLite está cada vez más completa.
+
+## Para desarrolladores
+Lucía: Entonces, ¿qué cambia para quien programa o arma datos?
+Martín: Primero, lo urgente. Revisá qué versión de NGINX tenés en cada servidor.
+Lucía: Y no solo en los tuyos. También en contenedores viejos, imágenes base, ese proxy que alguien armó hace dos años.
+Martín: Segundo, el patrón del sandbox. Si dejás que un agente escriba código para limpiar datos, ese código no debería correr en tu máquina ni en el servidor de producción.
+Lucía: Lo de Willison con Sprites es un ejemplo concreto de cómo separarlo. No hace falta usar esa herramienta en particular, pero sí pensar dónde corre lo que genera el agente.
+Martín: Tercero, para el que labura con tablas. El modelo de Kumo y NVIDIA es para clasificación sobre datos tabulares.
+Lucía: Si hoy tenés un modelo clásico que predice, por ejemplo, una categoría sobre una tabla, podés compararlo contra este.
+Martín: Con una salvedad. Es de investigación y solo llega a diez clases. Comparalo, no lo reemplaces a ciegas.
+Lucía: Cuarto, la extracción de columnas en Datasette. Es justo lo que hacés a mano cuando tenés una planilla con el nombre del cliente repetido en mil filas.
+Martín: Lo pasás a una tabla aparte y lo referenciás. Normalizar sin escribir el script.
+Lucía: Y si lo hacés desde código, el callback nuevo de sqlite utils te deja meter un paso propio antes de que se reemplace la tabla.
+Martín: Y quinto, Diffusers punto js. Si tenés que generar imágenes en una app web y no querés pagar por llamada, ahora hay una opción local.
+Lucía: Pero pensá en el usuario. Varios gigas de descarga la primera vez no es algo que todo el mundo banque.
+Martín: Y la memoria de la placa de video. En una notebook común puede no andar, o andar muy lento.
+Lucía: Yo lo veo más para herramientas internas, donde sabés qué máquina tiene cada uno.
+Martín: Y una más, sobre el informe de OpenAI. Si los agentes ya generan tres de cada cuatro tokens de salida en empresas, el código que escribís va a convivir con agentes.
+Lucía: Lo cual vuelve a lo del sandbox y a lo de NGINX. Más código automático, más superficie para cuidar.
+Martín: Tal cual. El mismo día que te venden agentes, te muestran un modelo armando exploits.
+
+## Oportunidades de consultoría
+Martín: Vamos a la idea del día. ¿Para quién?
+Lucía: Hoy pensaría en un estudio contable chico.
+Martín: Dale. ¿Cuál es el problema?
+Lucía: Los clientes les mandan planillas de Excel por WhatsApp, cada una con su formato. Columnas con nombres distintos, fechas escritas de cinco maneras, el mismo proveedor escrito de tres formas.
+Martín: Y alguien del estudio se pasa horas emprolijando eso antes de poder trabajar.
+Lucía: Exacto. La idea sería armar un circuito de limpieza.
+Martín: Contame cómo.
+Lucía: Las planillas se cargan en una base SQLite. Datasette sirve para mirarlas y la extracción de columnas sirve para separar proveedores o clientes en tablas propias.
+Martín: Y para lo que SQL no resuelve, un agente que escribe código de limpieza, pero corriendo en un sandbox aislado. Como el plugin de Willison.
+Lucía: Eso es importante para un estudio. Son datos de clientes. El código generado no tiene que tocar nada fuera de su caja.
+Martín: ¿Qué haría falta?
+Lucía: Muestras reales de planillas, con permiso. Una lista de las reglas que hoy aplican a mano. Y una persona del estudio que revise el resultado antes de usarlo.
+Martín: Y aclarar que Datasette está en alfa, y el plugin es nuevo. Esto es para un piloto, no para montar todo el estudio encima mañana.
+Lucía: Sí. Y si alguien saca el informe de OpenAI para convencer, que lo tome como lo que es: datos de un proveedor sobre sus clientes.
+Martín: Es una idea para conversar, no una promesa de cuántas horas se ahorran.
+
+## Una cosa para probar hoy
+Lucía: Lo de hoy entra en media hora. Probá la extracción de columnas de Datasette con una planilla tuya.
+Martín: Paso uno. Elegí un CSV que tenga una columna muy repetida. Clientes, provincias, proveedores, lo que sea.
+Lucía: Que no tenga datos sensibles, o anonimizalo antes.
+Martín: Paso dos. Instalá la alfa cuarenta y nueve de Datasette. Como es una versión previa, tenés que pedirle a pip que acepte versiones alfa.
+Lucía: Paso tres. Cargá el CSV en una base SQLite. Podés hacerlo con sqlite utils.
+Martín: Paso cuatro. Levantá Datasette sobre esa base y abrí la tabla en el navegador.
+Lucía: Paso cinco. Buscá la extracción de columnas y mandá la columna repetida a una tabla aparte.
+Martín: Paso seis. Mirá cómo quedó. Tendría que aparecer una tabla nueva con los valores únicos, y la original apuntando a esa.
+Lucía: Y de yapa, entrá al explorador de la API para ver cómo consultarías esos datos desde otro programa.
+Martín: Si en algún paso algo no funciona como esperabas, anotalo. Es una alfa, para eso está.
+Lucía: Las notas de la versión están en el blog de Simon Willison. El link está en las notas del episodio.
+
+## Quedaron afuera
+Martín: Dos cosas que vimos y no entraron.
+Lucía: Una: Anthropic publicó un informe sobre cómo detectó y cortó una operación que usaba Claude para reclutar extranjeros de forma engañosa para la guerra de Rusia.
+Martín: Quedó afuera porque tiene poco impacto práctico para quien escucha, y el informe, al menos en lo que leímos, no trae cifras.
+Lucía: La otra: Hugging Face propone un formato abierto y estandarizado para reportar las evaluaciones de manipulación dañina que pide la Oficina de IA de la Unión Europea.
+Martín: No entró porque es una señal regulatoria europea, indirecta para Argentina. Y solo leímos el título del listado, no la nota completa.
+Lucía: Si alguna de las dos te interesa, avisanos y la miramos con más detalle.
+Martín: Eso es todo por hoy. Gracias por escuchar Radar IA, nos oímos mañana.
