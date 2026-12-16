@@ -2099,6 +2099,36 @@
       "url": "https://huggingface.co/blog/qvac/transcribepsy2",
       "title": "QVAC TranscribePsy2: reconocimiento de voz abierto (Apache 2.0) con español, de 250M y 627M de parámetros",
       "date": "2026-12-15"
+    },
+    {
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "title": "OpenAI: la brecha entre empresas que usan agentes y las que no se agranda (8,1x en tokens por usuario)",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "title": "NVIDIA y Kumo: un LLM que lee tablas directamente para predicción tabular",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "title": "Diffusers.js: generación de imagen, video y música local en el navegador con WebGPU",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
+      "title": "Fly.io lanza Sprites 2.0 y Simon Willison lo usa como sandbox para Datasette Agent",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "title": "OpenAI muestra programación dinámica de exploits: GPT-6 Cyber logró ejecución de código en NGINX",
+      "date": "2026-12-16"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/16/datasette",
+      "title": "Datasette 1.0a49: extracción de columnas, explorador de API y depuración de permisos",
+      "date": "2026-12-16"
     }
   ]
 }
