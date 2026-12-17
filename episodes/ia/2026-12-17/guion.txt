@@ -1,0 +1,106 @@
+## Titulares
+Lucía: Buen día, es jueves diecisiete de diciembre de dos mil veintiséis y esto es Radar IA.
+Martín: Hola, hola. Hoy hay voz, un modelo barato, herramientas para programar y un par de avisos con fecha de vencimiento.
+Lucía: Arrancamos con Google. Presentó dos modelos de voz en tiempo real: Gemini Live uno y Gemini Live Duplex uno.
+Martín: ¿Cuál es la diferencia entre los dos?
+Lucía: Live uno es el que habla más de setenta idiomas. Duplex uno escucha, ve y habla al mismo tiempo, pero está optimizado sobre todo para inglés.
+Martín: O sea que para nosotros el que importa es Live uno.
+Lucía: Exacto. Y el dato duro es un benchmark de tareas por voz, Tau-Bench tres punto cero Voice.
+Lucía: Ahí la tarea completada sube de casi ochenta a ochenta y ocho por ciento.
+Martín: Es una mejora seria. Pero es la medición de Google, y no dice nada del español rioplatense.
+Lucía: Tampoco hay precio por token en la nota. Sí mencionan caché implícito con noventa y cinco por ciento de descuento en los tokens de entrada cacheados.
+Martín: Se prueban en AI Studio, con la Live Interactions API. El once de diciembre ya habíamos contado Gemini Transcribe uno, así que Google viene empujando fuerte con la voz.
+Lucía: Mi opinión: promete, pero antes de venderle un bot de voz a alguien, hay que medirlo con acento de acá.
+Martín: Segunda. Meta lanzó Muse Ember uno punto uno, su modelo más chico y barato, pensado para agentes con mucho volumen.
+Lucía: El trece de diciembre lo mencionamos, cuando estaba gratis hasta el quince.
+Martín: Bueno, ahora tiene precio. Siete centavos de dólar por millón de tokens de entrada y treinta y cinco centavos por millón de salida.
+Lucía: Eso es muy barato.
+Martín: Muy. Y tiene un millón de tokens de contexto. La página lo lista en la API de Meta.
+Lucía: ¿Y los benchmarks?
+Martín: Son de Meta, ojo con eso. En Terminal-Bench saca cincuenta y cuatro contra treinta y tres de Claude Haiku cinco punto cinco.
+Martín: Pero en FrontierCode pierde: casi treinta contra casi treinta y cinco.
+Lucía: Y la página no tiene fecha ni licencia.
+Martín: Exacto. Mi lectura: sirve para subtareas baratas de un agente, no para confiarle el código importante sin probarlo antes.
+Lucía: Tercera, más de fierros. Hugging Face sacó la versión uno punto cero de tokenizers.
+Martín: La librería que parte el texto en tokens.
+Lucía: Esa. Codifica entre cuatro y cincuenta y una veces más rápido que la versión cero punto veintitrés, según el idioma.
+Lucía: La biblioteca nativa es unas dos veces más chica en Linux y macOS, hay bindings para WebAssembly de menos de dos megas y ruedas de Python para dieciséis plataformas.
+Martín: ¿Y da los mismos tokens que antes?
+Lucía: Coinciden en el noventa y nueve coma noventa y nueve por ciento de los casos. Casi todo, pero no todo.
+Martín: Hay letra chica, ¿no?
+Lucía: Sí. Todavía no tiene API de entrenamiento, faltan ventanas y offsets, y transformers sigue usando la versión vieja.
+Martín: Es de las noticias más útiles del día, aunque no sea la más vistosa.
+Lucía: Cuarta. GitHub Copilot suma dos modos de revisión de código: Adaptive y Max.
+Martín: Adaptive elige el nivel según el riesgo del pull request: Lite, Balanced o Max.
+Lucía: ¿Y cuánto sale cada uno?
+Martín: Costo promedio estimado por revisión: unos veinticinco centavos de dólar en Lite, uno cincuenta en Balanced y diez dólares en Max.
+Lucía: Diez dólares por revisión. Eso en un repo con mucho movimiento se nota.
+Martín: Y acá viene lo importante. Desde el catorce de enero de dos mil veintisiete, Adaptive pasa a ser el nivel por defecto.
+Lucía: Hasta el treinta y uno de diciembre hay treinta por ciento de descuento en revisiones automáticas en Adaptive.
+Martín: El descuento es lo de menos. Lo que importa es el cambio de default. Conviene fijar un nivel máximo por repo antes de enero.
+Lucía: Quinta, también de GitHub. npm va a dejar de permitir publicar directo con tokens que saltean el doble factor.
+Martín: ¿Cuándo?
+Lucía: El veintiocho de febrero de dos mil veintisiete vencen todos los tokens granulares con bypass de doble factor que publican de forma directa.
+Martín: Las alternativas son dos: trusted publishing desde la integración continua, o publicación por etapas con aprobación con doble factor.
+Lucía: Opinión: es una buena medida de seguridad. Pero si tenés un pipeline viejo publicando con token, se va a romper.
+Martín: Quedan unos dos meses y medio. Parece mucho, pero en el medio están las fiestas y enero.
+Lucía: Y la sexta. GitHub Enterprise Cloud ya ofrece residencia de datos en Brasil, en disponibilidad general.
+Martín: La nota también menciona India.
+Lucía: Sí. Se puede elegir que el código y los datos de los repositorios queden en Brasil. Se suma a la Unión Europea, Estados Unidos, Australia y Japón.
+Martín: Es la primera región de Sudamérica. Pero tiene límites.
+Lucía: No hay Codespaces en Brasil ni procesamiento regional de Copilot. Y parte de los datos puede tratarse fuera de la región.
+Martín: Es un paso, pero no es soberanía total. Para quien tiene requisitos de dónde viven los datos, hay que leer bien qué queda afuera.
+
+## Para desarrolladores
+Lucía: Bueno, ¿qué cambia en el día a día de quien programa o trabaja con datos?
+Martín: Para mí lo más urgente es npm. Revisá hoy si algún pipeline publica con un token granular con bypass de doble factor.
+Lucía: Si es así, planificá pasar a trusted publishing desde la integración continua. No lo dejes para febrero.
+Martín: Lo segundo es Copilot. Si tu organización usa revisión de código automática, mirá qué nivel tiene configurado cada repo.
+Lucía: Porque desde el catorce de enero el default cambia, y una revisión en Max cuesta unos diez dólares en promedio.
+Martín: Exacto. Poné un tope por repo y listo.
+Lucía: Lo tercero es tokenizers. Si tokenizás mucho texto, ya sea para búsqueda con documentos, limpiar corpus o contar tokens para estimar costos, la ganancia de velocidad puede ser grande.
+Martín: Pero ojo: transformers sigue con la cero punto veintitrés. Probala aparte, no la mezcles en producción todavía.
+Lucía: Y con los bindings de WebAssembly se abre la puerta a contar tokens directo en el navegador.
+Martín: Lo último es Muse Ember. Si tenés un agente con muchas subtareas chicas, como clasificar, extraer campos o resumir, vale la pena compararlo con lo que usás hoy.
+Lucía: Con tus propios casos, no con los benchmarks de Meta.
+
+## Oportunidades de consultoría
+Martín: Vamos con la idea del día para ofrecer con datos e IA.
+Lucía: Hoy pienso en estudios y profesionales independientes. Un consultorio, un estudio contable, un estudio jurídico chico.
+Martín: ¿Cuál es el problema?
+Lucía: Que el teléfono suena todo el día con las mismas preguntas. Horarios, turnos, qué papeles traer, si llegó tal trámite.
+Martín: Y alguien deja lo que está haciendo para atender.
+Lucía: Exacto. La idea es un prototipo de atención por voz con Gemini Live uno, que responda preguntas frecuentes y tome datos para un turno.
+Martín: Ojo, Live uno, no Duplex, que está pensado para inglés.
+Lucía: Claro. ¿Qué se automatiza? La respuesta a lo repetitivo y la carga de los datos del turno en una planilla o en el sistema que ya usen.
+Martín: ¿Y qué haría falta?
+Lucía: Una lista real de preguntas frecuentes, acceso a la agenda, una regla clara para derivar a una persona, y sobre todo, pruebas con gente que hable como habla la clientela.
+Martín: Lo que decíamos antes: medir en rioplatense antes de prometer nada.
+Lucía: Y como la nota no tiene precio por token, el costo hay que medirlo en el piloto. No se puede estimar de antemano.
+Martín: Es una idea para explorar, no un producto cerrado.
+
+## Una cosa para probar hoy
+Lucía: Para probar hoy, en menos de media hora: medir la nueva versión de tokenizers con tu propio texto.
+Martín: Dale, contame el paso a paso.
+Lucía: Uno. Creá un entorno virtual de Python nuevo, separado de tus proyectos.
+Lucía: Dos. Instalá ahí la versión uno punto cero de tokenizers. En otro entorno, dejá la cero punto veintitrés.
+Lucía: Tres. Agarrá un archivo de texto tuyo, en español, que sea representativo. Unos cuantos megas alcanzan.
+Martín: Algo que de verdad proceses, no un texto de ejemplo.
+Lucía: Exacto. Cuatro. Cargá el mismo tokenizador en los dos entornos y medí cuánto tarda en codificar todo el archivo.
+Lucía: Cinco. Guardá los ids de tokens de las dos versiones y comparalos.
+Martín: Para ver si en tu caso también coinciden casi al cien por ciento.
+Lucía: Eso. Y anotá cuántas veces más rápido fue. La nota dice entre cuatro y cincuenta y una según el idioma, así que vale la pena saber dónde cae el español en tu caso.
+Martín: Si te da bien, ya tenés un argumento para cuando transformers adopte la nueva versión.
+
+## Quedaron afuera
+Martín: Cerramos con lo que quedó afuera, por si quieren que lo sigamos.
+Lucía: En Brasil, la Cámara habría aprobado la urgencia para el proyecto de ley de IA, con multas de hasta el dos por ciento de la facturación global.
+Martín: No entró porque es una fuente secundaria y no lo pudimos confirmar con la Cámara.
+Lucía: También Milei dijo en la cumbre del G veinte en Miami que Argentina no va a regular la IA de forma preventiva.
+Martín: Quedó afuera porque es una declaración política, sin una medida concreta.
+Lucía: Google presentó Gemini Titanium, un modelo de ciberseguridad con acceso restringido.
+Martín: Afuera porque el acceso es solo por invitación y las cifras son todas de Google.
+Lucía: Y Allstate informó que sufrió ataques casi continuos con herramientas de IA durante varias semanas.
+Martín: Faltan detalles verificables y no hay cifras, así que por ahora lo dejamos pasar.
+Lucía: Si alguno de estos les interesa, avisen y lo seguimos.
+Martín: Eso es todo por hoy, los links están en las notas. Nos escuchamos mañana.
