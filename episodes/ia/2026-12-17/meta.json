@@ -1,48 +1,53 @@
 {
- "title": "Radar IA, 17 de diciembre: Gemini Live para voz en tiempo real, Muse Ember a precio de oferta y un vencimiento en npm",
- "summary": "Google presenta Gemini Live uno y Duplex uno, modelos de voz en tiempo real. Meta pone precio a Muse Ember uno punto uno, y Copilot cambia el nivel por defecto de revisión de código en enero. También: tokenizers uno punto cero, el fin de los tokens con bypass de doble factor en npm y la residencia de datos de GitHub en Brasil.",
- "stories": [
-  {
-   "title": "Gemini Live 1 y Gemini Live Duplex 1: modelos de voz en tiempo real, con 70+ idiomas en Live 1",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
-  },
-  {
-   "title": "Meta lanza Muse Ember 1.1: modelo multimodal chico con 1M de contexto y USD 0,07/0,35 por millón de tokens",
-   "url": "https://dev.meta.ai/models/muse-ember"
-  },
-  {
-   "title": "tokenizers v1.0.0 de Hugging Face: codificación hasta 50 veces más rápida y bindings WebAssembly",
-   "url": "https://huggingface.co/blog/tokenizers-v1-release"
-  },
-  {
-   "title": "GitHub Copilot code review: modos Adaptive y Max, con 30% de descuento hasta el 31 de diciembre",
-   "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/"
-  },
-  {
-   "title": "npm dejará de permitir publicación directa con tokens que saltean 2FA el 28 de febrero de 2027",
-   "url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/"
-  },
-  {
-   "title": "GitHub Enterprise Cloud con residencia de datos en Brasil e India ya está disponible en general",
-   "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/"
-  }
- ],
- "discarded": [
-  {
-   "title": "Google presenta Gemini Titanium, un modelo de ciberseguridad con acceso restringido y USD 6/30 por millón de tokens",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
-  },
-  {
-   "title": "Brasil: la Cámara aprueba urgencia para el proyecto de ley de IA (PL 2338/2023), con multas de hasta 2% de la facturación global",
-   "url": "https://www.riotimesonline.com/brazil-chamber-fast-tracks-ai-law-pl-2338"
-  },
-  {
-   "title": "Milei dice en la cumbre del G20 en Miami que Argentina no regulará la IA de forma preventiva",
-   "url": "https://prensamercosur.org/2026/12/16/argentina-milei-afirma-que-no-regulara-la-ia-de-forma-preventiva-y-llama-a-emprendedores-a-instalarse-en-el-pais/"
-  },
-  {
-   "title": "Allstate informa que sufrió ataques casi continuos con herramientas de IA durante varias semanas",
-   "url": "https://www.allstate.com/serviceupdate"
-  }
- ]
+  "title": "Radar IA, 17 de diciembre: Gemini Live para voz en tiempo real, Muse Ember a precio de oferta y un vencimiento en npm",
+  "summary": "Google presenta Gemini Live uno y Duplex uno, modelos de voz en tiempo real. Meta pone precio a Muse Ember uno punto uno, y Copilot cambia el nivel por defecto de revisión de código en enero. También: tokenizers uno punto cero, el fin de los tokens con bypass de doble factor en npm y la residencia de datos de GitHub en Brasil.",
+  "stories": [
+    {
+      "title": "Gemini Live 1 y Gemini Live Duplex 1: modelos de voz en tiempo real, con 70+ idiomas en Live 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
+    {
+      "title": "Meta lanza Muse Ember 1.1: modelo multimodal chico con 1M de contexto y USD 0,07/0,35 por millón de tokens",
+      "url": "https://dev.meta.ai/models/muse-ember"
+    },
+    {
+      "title": "tokenizers v1.0.0 de Hugging Face: codificación hasta 50 veces más rápida y bindings WebAssembly",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release"
+    },
+    {
+      "title": "GitHub Copilot code review: modos Adaptive y Max, con 30% de descuento hasta el 31 de diciembre",
+      "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/"
+    },
+    {
+      "title": "npm dejará de permitir publicación directa con tokens que saltean 2FA el 28 de febrero de 2027",
+      "url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/"
+    },
+    {
+      "title": "GitHub Enterprise Cloud con residencia de datos en Brasil e India ya está disponible en general",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/"
+    }
+  ],
+  "discarded": [
+    {
+      "title": "Google presenta Gemini Titanium, un modelo de ciberseguridad con acceso restringido y USD 6/30 por millón de tokens",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+      "title": "Brasil: la Cámara aprueba urgencia para el proyecto de ley de IA (PL 2338/2023), con multas de hasta 2% de la facturación global",
+      "url": "https://www.riotimesonline.com/brazil-chamber-fast-tracks-ai-law-pl-2338"
+    },
+    {
+      "title": "Milei dice en la cumbre del G20 en Miami que Argentina no regulará la IA de forma preventiva",
+      "url": "https://prensamercosur.org/2026/12/16/argentina-milei-afirma-que-no-regulara-la-ia-de-forma-preventiva-y-llama-a-emprendedores-a-instalarse-en-el-pais/"
+    },
+    {
+      "title": "Allstate informa que sufrió ataques casi continuos con herramientas de IA durante varias semanas",
+      "url": "https://www.allstate.com/serviceupdate"
+    }
+  ],
+  "guid": "ia-2026-12-17",
+  "bytes": 4616057,
+  "seconds": 540.216,
+  "pub_date": "2026-12-17T06:19:23.621757-03:00",
+  "mp3_url": "https://github.com/rodrezmo/ai-daily-podcast/releases/download/ia-2026-12-17/episode.mp3"
 }
