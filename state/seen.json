@@ -2159,6 +2159,36 @@
       "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
       "title": "GitHub Enterprise Cloud con residencia de datos en Brasil e India ya está disponible en general",
       "date": "2026-12-17"
+    },
+    {
+      "url": "https://9to5mac.com/2026/12/17/perplexity-for-engineering-mac-ai-coding-agent",
+      "title": "Perplexity for Engineering: agente de programación en la app de Mac y en CLI",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://sakana.ai/sakana-code-release",
+      "title": "Sakana Code: agente de programación abierto (Apache 2.0) con Fugu Max v2",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents",
+      "title": "NVIDIA Nemotron 3.5 Decision: modelo abierto de 8B que decide entre opciones",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://dev.meta.ai/resources/blog/build-with-muse-image-2-and-muse-video-2",
+      "title": "Meta lanza Muse Image 2 y Muse Video 2 en su API",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "title": "IBM Research: RAD-TFM adapta modelos fundacionales tabulares con datos sintéticos",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
+      "title": "Datasette Enrichments con soporte para Datasette Agent",
+      "date": "2026-12-18"
     }
   ]
 }
