@@ -1,0 +1,106 @@
+## Titulares
+Lucía: Buen día, es viernes dieciocho de diciembre y esto es Radar IA.
+Martín: Hola, hola. Hoy viene cargado de agentes de programación, pero también hay cosas para quien trabaja con tablas y planillas.
+Lucía: Arrancamos con Perplexity. Lanzó Perplexity for Engineering, un agente de programación que vive en la app de Mac y en la línea de comandos.
+Martín: ¿Y qué tiene de distinto a lo que ya hay?
+Lucía: Dos cosas. Podés cambiar de modelo en la mitad de una tarea. Y podés correr varios agentes en distintas máquinas.
+Martín: Ajá. ¿Y el dato duro?
+Lucía: La empresa dice que el ochenta por ciento de sus pull requests de la primera semana de diciembre salió de esta herramienta.
+Martín: Ojo con eso. Es un número que da la propia Perplexity sobre su propio equipo. Nadie lo verificó por afuera.
+Lucía: Sí, y además lo que tenemos es una nota de un medio, no un anuncio técnico con detalle. Para mí es uno más en una lista que ya es larga. Hay que probarlo al lado de Codex o Claude Code antes de opinar en serio.
+Martín: Segunda. Sakana AI sacó Sakana Code, un agente de programación cuyo motor y línea de comandos son abiertos, con licencia Apache dos punto cero.
+Lucía: Esa me interesó más.
+Martín: Es una herramienta de línea de comandos y una app de escritorio. Usa su modelo orquestador, que se llama Fugu Max versión dos.
+Lucía: ¿Qué números dan?
+Martín: Un promedio de setenta y cinco por ciento en cinco benchmarks, con el nivel de esfuerzo más alto. Y unos cincuenta y siete centavos de dólar por tarea.
+Lucía: ¿Y la API?
+Martín: Un dólar por millón de tokens de entrada. Cuatro dólares cincuenta por millón de salida.
+Lucía: Es barato. Pero los benchmarks son de ellos mismos, eso hay que decirlo.
+Martín: Sí. Lo que me gustó es otra cosa: también arma informes a partir de documentos y hojas de cálculo. Eso no es solo para programar.
+Lucía: Tercera, y creo que es la más útil del día. NVIDIA presentó Nemotron tres punto cinco Decision.
+Martín: Contame.
+Lucía: Es un modelo abierto de ocho mil millones de parámetros. No te devuelve texto. Te devuelve una probabilidad para cada opción.
+Martín: O sea, le das las opciones y te dice cuál y con cuánta seguridad.
+Lucía: Exacto. Y tarda unos dieciocho milisegundos por decisión en una placa RTX Pro seis mil.
+Martín: ¿Hay casos reales?
+Lucía: Dos. SAP reporta casi noventa y nueve por ciento de acierto en unas cuatro mil decisiones sobre facturas. Y Docusign pasó de un F1 de alrededor de sesenta y seis a alrededor de ochenta y dos, ajustándolo con LoRA.
+Martín: El martes ya habíamos contado que GitHub Copilot sumaba modelos de decisión. Y la semana pasada, los modelos Gavel de Grafana. Esto parece una tendencia.
+Lucía: Sí. Un detalle: el artículo de NVIDIA no dice qué licencia tiene. Antes de meterlo en algo serio, hay que fijarse.
+Martín: Cuarta. Meta lanzó Muse Image dos y Muse Video dos en su API.
+Lucía: Ayer hablamos de Muse Ember uno punto uno, el modelo chico de Meta. Esto es otra familia, de medios.
+Martín: Muse Video dos genera clips de cuatro a treinta segundos, en setecientos veinte p, con sonido. Muse Image dos genera y edita imágenes.
+Lucía: ¿Precio?
+Martín: No lo publican en la nota. Eso me molesta un poco.
+Lucía: ¿Y dónde aparece?
+Martín: En la API de Meta. Para quien arma contenido, es una opción más de generación de medios por API.
+Lucía: Quinta, más de nicho pero me encanta. IBM Research publicó en el blog de Hugging Face un método que se llama RAD-TFM.
+Martín: Traducime.
+Lucía: Hay modelos fundacionales para datos tabulares, como TabPFN y TabICL. Este método los adapta con datos sintéticos, con menos de cien mil datasets extra.
+Martín: ¿Y cuánto mejora?
+Lucía: Hasta casi once puntos de AUC-ROC normalizado, en TabPFN versión dos. En TabICL versión dos, pasa de cero coma ochenta y cuatro a cero coma ochenta y siete, medido en ciento setenta y siete datasets.
+Martín: El miércoles contamos lo de NVIDIA y Kumo, el modelo que lee tablas directamente. Esto va por el mismo lado.
+Lucía: Sí. Pero ojo, la nota no especifica licencia. Y falta ver si el código está disponible.
+Martín: Y la sexta, de Simon Willison, que ya es casi un habitual del programa.
+Lucía: Bastante.
+Martín: Datasette Enrichments ahora funciona con Datasette Agent. Los enrichments aplican transformaciones fila por fila, como geocodificar o extraer cosas con expresiones regulares.
+Lucía: ¿Y qué hace el agente?
+Martín: Te los sugiere y te los configura sobre tus datos. Hay un video, es parte del Datasette Advent de este año.
+Lucía: Es chiquito como anuncio. Pero es de esas cosas que usás de verdad un martes a la tarde.
+
+## Para desarrolladores
+Lucía: Vamos con lo que le cambia el día a quien programa o arma datos.
+Martín: Para mí lo primero es Nemotron Decision. Hay muchísimas tareas que hoy resolvemos pidiéndole a un modelo grande que conteste con una palabra.
+Lucía: Y después parseás la respuesta, y a veces te contesta con un párrafo.
+Martín: Claro. Un modelo que te da una probabilidad por opción es más barato, más rápido y más fácil de auditar. Si la probabilidad es baja, lo mandás a revisión humana.
+Lucía: Eso de poder poner un umbral es oro para procesos de verdad.
+Martín: Segundo, los agentes de programación. Ya hay tantos que lo sensato es tener un par de tareas de prueba propias y pasarlas por cada uno.
+Lucía: Sakana Code es buen candidato para eso porque es en buena parte abierto y el costo por tarea es bajo. Pero no le creería el setenta y cinco por ciento hasta verlo con tu código.
+Martín: Y lo de Perplexity, lo mismo. Lo de cambiar de modelo a mitad de tarea suena bien. Habría que ver si en la práctica no se pierde contexto.
+Lucía: Tercero, para la gente de datos. Si hacés modelos predictivos con tablas chicas, tipo churn o riesgo, los modelos tabulares preentrenados ya son una alternativa a gradient boosting.
+Martín: No digo reemplazarlo. Digo ponerlo en la comparación.
+Lucía: Exacto. Y lo de Datasette sirve para la etapa anterior, la de limpiar la planilla desordenada antes de que llegue a cualquier modelo.
+Martín: Que es donde se va la mitad del tiempo, seamos honestos.
+Lucía: Más que la mitad. Y lo bueno de los enrichments es que la transformación queda definida, fila por fila. No es un agente que te reescribe la tabla y no sabés qué tocó.
+Martín: Eso es lo que más me cierra. El agente sugiere, pero lo que corre es algo que podés leer.
+Lucía: Y una última para quien arma contenido o integra medios. Muse Video dos y Muse Image dos ya tienen nombre de modelo en la API, y según Meta hay integraciones de terceros como fal y Runway.
+Martín: Sin precio publicado, igual. Yo no armaría nada en producción hasta saber cuánto cuesta un clip.
+Lucía: Justo. Primero el precio, después el entusiasmo.
+
+## Oportunidades de consultoría
+Martín: Hoy no vamos con la pyme. Vamos con estudios contables y profesionales independientes.
+Lucía: Me gusta. ¿Cuál es el problema?
+Martín: A un estudio le llegan comprobantes por todos lados. Por mail, por WhatsApp, fotos, PDF. Alguien tiene que mirar cada uno y decidir qué es y a qué cliente va.
+Lucía: Factura de compra, de venta, recibo, algo que no corresponde.
+Martín: Eso. Y ahí entra la noticia de hoy. Un modelo de decisión como Nemotron puede elegir entre opciones cerradas y decir con cuánta seguridad.
+Lucía: Lo de SAP con facturas es justo ese tipo de tarea. Aunque es SAP, no un estudio de cinco personas.
+Martín: Sí, no hay que vender ese noventa y nueve por ciento. Es su número, con sus datos.
+Lucía: Entonces, ¿qué se automatiza?
+Martín: Primero, extraer el texto del comprobante. Después, clasificarlo en categorías fijas que defina el estudio. Si la seguridad es alta, se carga en una planilla. Si es baja, queda en una bandeja para que lo mire una persona.
+Lucía: ¿Y qué haría falta?
+Martín: Un lote de comprobantes ya clasificados a mano para medir. Una máquina o un servicio donde correr el modelo. Y revisar la licencia, que todavía no está clara.
+Lucía: Yo agregaría una cosa: arrancar midiendo cuánto tiempo lleva hoy esa clasificación. Si no, después no sabés si sirvió.
+Martín: Totalmente. Es una idea para conversar con el estudio, no una promesa de que va a andar igual que en SAP.
+
+## Una cosa para probar hoy
+Lucía: La cosa para probar hoy sale de Simon Willison.
+Martín: Datasette Enrichments.
+Lucía: Sí. Agarrá una planilla real y desordenada que tengas. Una de clientes, de pedidos, lo que sea.
+Martín: Que tenga alguna columna de texto libre, mejor.
+Lucía: Paso uno: exportala a CSV.
+Lucía: Paso dos: cargala en Datasette. En la nota está cómo hacerlo.
+Lucía: Paso tres: elegí una columna donde haya algo escondido en el texto. Un código postal, un número de pedido, un teléfono.
+Martín: Paso cuatro: usá el enrichment de expresiones regulares para sacar eso a una columna nueva.
+Lucía: Y si tenés el Datasette Agent andando, pedile que te sugiera el enrichment. Fijate si lo que propone tiene sentido.
+Martín: Paso cinco: mirá diez filas a mano y contá cuántas salieron bien.
+Lucía: Eso es todo. Menos de media hora. El link a la nota y al video está en las notas del episodio.
+Martín: Y si te sale bien, ya tenés un ejemplo para mostrarle a alguien.
+
+## Quedaron afuera
+Lucía: Antes de irnos, tres cosas que quedaron afuera.
+Martín: Anthropic, Arm y el instituto Janelia avanzan con el Model Hardware Standard, para que los agentes operen dispositivos físicos. Se suman Infineon, Universal Robots y AWS, entre otros.
+Lucía: No entró porque hoy tiene poco impacto práctico para nosotros. Y no hay cifras ni fecha para la versión abierta.
+Martín: Segunda, Claude Conjectures. Anthropic publica cientos de conjeturas biológicas generadas por agentes, con becas de ciento veinte mil dólares más cien mil en créditos por conjetura.
+Lucía: Muy lejos de la audiencia, y solo hay evidencia preliminar en cuatro casos.
+Martín: Y la última, un plugin alfa de Simon Willison para usar modelos de OpenAI desde la herramienta llm, cobrado a tu suscripción de Codex.
+Lucía: Quedó afuera por alfa y por nicho. Si querés que sumemos alguna de estas, avisanos.
+Martín: Buen fin de semana, nos escuchamos el lunes.

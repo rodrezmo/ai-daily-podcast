@@ -1,0 +1,44 @@
+{
+  "title": "Radar IA, 18 de diciembre: Perplexity y Sakana con agentes de programación, un modelo de decisión de NVIDIA y IA para tablas",
+  "summary": "Perplexity lanza un agente de programación para Mac y consola, y Sakana abre el motor y la CLI del suyo. NVIDIA presenta Nemotron 3.5 Decision, Meta suma Muse Image 2 y Video 2 a su API, IBM adapta modelos tabulares con datos sintéticos y Datasette incorpora enrichments con agente.",
+  "stories": [
+    {
+      "title": "Perplexity for Engineering: agente de programación en la app de Mac y en CLI",
+      "url": "https://9to5mac.com/2026/12/17/perplexity-for-engineering-mac-ai-coding-agent"
+    },
+    {
+      "title": "Sakana Code: agente de programación abierto (Apache 2.0) con Fugu Max v2",
+      "url": "https://sakana.ai/sakana-code-release/"
+    },
+    {
+      "title": "NVIDIA Nemotron 3.5 Decision: modelo abierto de 8B que decide entre opciones",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
+    },
+    {
+      "title": "Meta lanza Muse Image 2 y Muse Video 2 en su API",
+      "url": "https://dev.meta.ai/resources/blog/build-with-muse-image-2-and-muse-video-2"
+    },
+    {
+      "title": "IBM Research: RAD-TFM adapta modelos fundacionales tabulares con datos sintéticos",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm"
+    },
+    {
+      "title": "Datasette Enrichments con soporte para Datasette Agent",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/"
+    }
+  ],
+  "discarded": [
+    {
+      "title": "Anthropic, Arm y HHMI Janelia avanzan el Model Hardware Standard (MHS)",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+    },
+    {
+      "title": "Claude Conjectures: catálogo de hallazgos biológicos generados por agentes y becas de hasta 100 M USD",
+      "url": "https://www.anthropic.com/conjectures"
+    },
+    {
+      "title": "llm-openai-via-codex 0.1a1: usar modelos de OpenAI con la suscripción de Codex desde la CLI `llm`",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
+    }
+  ]
+}
