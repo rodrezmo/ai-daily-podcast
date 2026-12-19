@@ -1,0 +1,111 @@
+## Titulares
+Lucía: Buen día, es sábado diecinueve de diciembre y esto es Radar IA.
+Martín: Hola. Hoy hay seis notas, y un par vienen con letra chica.
+Lucía: Arranquemos por la que más letra chica tiene. Anthropic anunció que va a ampliar los bloqueos al trabajo de investigación sobre modelos de lenguaje.
+Martín: ¿Bloqueos a qué, exactamente?
+Lucía: Desde el próximo modelo Opus, si le pedís trabajo sobre datos de preentrenamiento, tokenizers, arquitecturas, optimizadores o escalado, el pedido cae a un modelo Claude anterior.
+Martín: O sea, no te rechaza del todo, te pasa a un modelo más viejo.
+Lucía: Eso dice la nota. Y hay más. Cuentan que ya vienen entrenando sus modelos públicos para que mejoren menos en investigación de modelos de lenguaje, desde Fable cinco punto dos.
+Martín: Eso no lo sabía nadie.
+Lucía: Ellos mismos reconocen que no lo explicaron bien. Y admiten que un bloqueo de junio degradó respuestas sin avisar.
+Martín: Bueno, lo bueno es que lo dicen. Lo malo es que lo dicen ahora.
+Lucía: Aclaran que el machine learning clásico, tipo detección de fraude o sistemas de recomendación, no es el blanco.
+Lucía: Y aclaran que ahora el cambio de modelo es visible, y que en la API es opcional.
+Martín: Mi opinión: la aclaración sirve, pero el que hace fine tuning o toca tokenizers va a tener que probar antes de confiar. Un cambio de modelo en el medio de un flujo es lo peor que te puede pasar.
+Lucía: Segunda. OpenAI lanzó GPT Live uno punto dos, un modelo de voz que escucha, habla y ve al mismo tiempo.
+Martín: Full dúplex, con video.
+Lucía: Exacto. Es el modelo de voz por defecto en los planes pagos de ChatGPT y ya está en la API.
+Martín: ¿Cuántas voces?
+Lucía: Cuarenta y una voces en once idiomas dentro de ChatGPT, quince de ellas nuevas. En la API son cuarenta.
+Martín: ¿Y el precio?
+Lucía: No lo publicaron.
+Martín: Ahí está el detalle.
+Lucía: Los números que muestran vienen de clientes. Fin reporta cerca de un veinte por ciento más de fiabilidad. HubSpot dice que de ochenta pedidos hablados, setenta y nueve se delegaron bien.
+Martín: Son números de clientes que salen en el anuncio, no una evaluación independiente. Hay que tomarlos con pinzas.
+Lucía: Y OpenAI misma admite que se le pueden escapar los movimientos rápidos o el texto chico en el video.
+Martín: El jueves contamos Gemini Live uno y Gemini Live Duplex uno, así que la carrera de la voz en tiempo real está bien caliente.
+Lucía: Lo que nadie dice todavía es cómo anda con el castellano de acá.
+Martín: Tercera, y esta viene con advertencia.
+Lucía: Google presentó Gemini Titanium, un modelo de ciberseguridad hecho junto con Wiz.
+Martín: La advertencia es que los números los da la propia Google, sin evaluación independiente.
+Lucía: El modelo busca vulnerabilidades, evalúa si se pueden explotar, hace pruebas de penetración autorizadas y propone parches.
+Martín: Y los números que se mencionan son fuertes. Ciento cuarenta vulnerabilidades nuevas en Chromium, según Google.
+Lucía: Y sesenta y tres y medio por ciento de ejecuciones de código exitosas en un benchmark que se llama ExploitBench PLUS.
+Martín: El precio en la API es de seis dólares por millón de tokens de entrada y treinta de salida.
+Lucía: Pero el acceso es solo para socios aprobados. Infraestructura crítica, gobiernos aliados y proveedores de red team autorizados.
+Martín: El miércoles hablamos de cómo GPT seis Cyber logró ejecución de código en NGINX. Las dos grandes van por el mismo lado.
+Lucía: Para una pyme de acá no es algo que se pueda usar hoy. Pero sí cambia el ritmo de parches de los proveedores de los que dependés.
+Martín: Cuarta. Databricks liberó Unity Ontology.
+Lucía: Que antes se llamaba Genie Ontology.
+Martín: Esa. Es una capa de contexto para que los agentes entiendan las definiciones de negocio cuando consultan datos.
+Lucía: ¿Liberó con qué licencia?
+Martín: La nota no lo dice. Está en una rama de Unity Catalog open source, con un administrador de ontologías, un servidor MCP y APIs. Planean importar y exportar en RDF y OWL.
+Lucía: En paralelo anunciaron financiamiento.
+Martín: Cuatro mil millones de dólares, con una valuación de doscientos treinta y seis mil millones.
+Lucía: Lo cuenta Latent Space, no hay fuente primaria de Databricks en lo que leímos.
+Martín: Igual la idea me parece la más útil de la semana para quien hace informes. Que el agente sepa qué significa "cliente activo" en tu empresa vale más que un modelo nuevo.
+Lucía: Quinta. En el blog de Hugging Face salió un adaptador LoRA para Qwen cuatro que recorta tokens en agentes de código.
+Martín: ¿Cuánto recorta?
+Lucía: Es un adaptador único para Qwen cuatro, la versión de treinta y cinco B con tres B activos, dentro del agente Pi. Lo entrenaron con aprendizaje por refuerzo.
+Lucía: En esfuerzo alto usa un veintiuno por ciento menos de tokens por intento resuelto que el modelo base en esfuerzo bajo.
+Martín: ¿Y resuelve lo mismo?
+Lucía: La misma tasa. Sesenta y nueve coma tres por ciento en SWE-bench Pro Hard.
+Martín: Y el checkpoint que eligieron baja un diecinueve por ciento los tokens perdiendo menos de medio punto de promedio.
+Lucía: Es de esas noticias chicas que valen. Menos tokens de salida es menos plata y menos espera.
+Martín: Sexta y última. Simon Willison sacó dos plugins nuevos para Datasette.
+Lucía: Ayer hablamos de Datasette Enrichments con soporte para Datasette Agent. Este hombre no para.
+Martín: Uno es datasette open data search, que busca en portales de datos abiertos hechos con Socrata y te deja la importación prellenada.
+Lucía: Y el otro, datasette import from url, importa un CSV, un TSV o un JSON pegando la dirección.
+Martín: Los dos están en alfa. Hay un video de demostración en el blog.
+Lucía: Simple y útil. Para explorar datos abiertos sin escribir código, va.
+
+## Para desarrolladores
+Martín: Vamos a lo que te cambia el día a día si programás o armás datos.
+Lucía: Para mí lo primero es lo de Anthropic. Si usás Claude para algo que roce investigación de modelos, tokenizers, optimizadores, escalado, revisá tus flujos.
+Martín: Porque el problema no es solo el rechazo. Es que te pasen a un modelo anterior y te cambie la calidad de las respuestas.
+Lucía: Exacto. Si tenés un pipeline que depende de la calidad de la respuesta, conviene tener casos de prueba fijos y correrlos cada tanto.
+Martín: Y si hacés machine learning clásico, fraude, recomendación, en principio no te toca. En principio.
+Lucía: Lo segundo es el adaptador de Qwen. Si corrés modelos abiertos propios para agentes de código, ahí tenés una vía concreta para bajar costo casi sin perder resolución.
+Martín: Ojo que es para un modelo y un agente puntual. No es que le enchufás esto a cualquier cosa.
+Lucía: Claro. Pero muestra que con un LoRA bien entrenado se pueden recortar casi un quinto de los tokens de salida.
+Martín: Y lo tercero, para los que hacen BI. Lo de Unity Ontology es una señal de hacia dónde va esto.
+Lucía: Los agentes que consultan datos en lenguaje natural fallan mucho por definiciones. Qué es una venta, qué es un cliente, qué mes cuenta.
+Martín: Y acá la propuesta es exponer esas definiciones por MCP. Uses Databricks o no, la idea de tener un diccionario de negocio legible por agentes la podés armar con lo que tengas.
+Lucía: Sobre GPT Live, si trabajás en atención al cliente, sirve para probar prototipos. Pero sin precio público no armaría nada en producción todavía.
+
+## Oportunidades de consultoría
+Lucía: Hoy pensemos en otro perfil. No la pyme, sino el equipo de operaciones de una empresa mediana.
+Martín: Ese equipo que vive entre planillas de Excel que llegan de cada área.
+Lucía: Ese. El problema típico es que cada área define distinto las cosas. Para ventas un pedido es venta cuando se factura. Para logística, cuando se entrega.
+Martín: Y después el informe mensual no cierra y se pierde una semana discutiendo números.
+Lucía: La idea viene de la nota de Databricks, pero sin Databricks. Primero, un relevamiento de las definiciones clave con un referente de cada área.
+Martín: Eso es trabajo de personas, no de IA. Hay que sentarse.
+Lucía: Sí. Después, consolidar esas planillas en una base única, con la carga automatizada.
+Martín: Y encima de eso, un asistente que responde preguntas en lenguaje natural usando ese diccionario de definiciones como contexto.
+Lucía: Lo que se automatiza es la consolidación y las consultas repetitivas. Lo que no se automatiza es ponerse de acuerdo.
+Martín: ¿Qué haría falta?
+Lucía: Acceso a las planillas reales, un referente por área con tiempo, y alguien del equipo que se haga cargo del diccionario cuando cambie algo.
+Martín: Y aclarar desde el principio que el asistente responde con lo que hay en la base. Si los datos de origen están mal, va a responder mal.
+Lucía: Es una idea para charlar, no una promesa. Pero el dolor existe en casi cualquier empresa mediana.
+
+## Una cosa para probar hoy
+Martín: Para hoy, algo de menos de media hora. Probar el plugin de Datasette para importar datos desde una URL.
+Lucía: Contá el paso a paso.
+Martín: Uno. Si no tenés Datasette, lo instalás con pip, o con la herramienta de Python que uses.
+Martín: Dos. Instalás el plugin con el comando datasette install, seguido de datasette import from url, con guiones entre las palabras.
+Lucía: Acordate que está en alfa. Hacelo en una carpeta de prueba, no en algo que uses en serio.
+Martín: Tres. Levantás Datasette sobre una base vacía y entrás desde el navegador.
+Martín: Cuatro. Buscás un CSV público, por ejemplo de un portal de datos abiertos de tu ciudad, y copiás el link directo al archivo.
+Martín: Cinco. Lo pegás en el importador y mirás qué tabla te arma.
+Lucía: Y si te trabás, en el post de Simon Willison está el video de demostración. El link está en las notas.
+Martín: El ejercicio vale para ver cuánto tardás de un dato abierto a una tabla que podés filtrar y consultar.
+
+## Quedaron afuera
+Lucía: Antes de irnos, lo que quedó afuera hoy. Si querés que lo sumemos, avisá.
+Martín: Anthropic, Arm y HHMI extendieron el Model Hardware Standard para que los agentes operen dispositivos físicos.
+Lucía: No entró porque no trae cifras, dicen que se abre pronto sin fecha, y para la región hoy es poco práctico.
+Martín: Anthropic también presentó Claude Conjectures, con cientos de hipótesis genómicas y hasta cien millones de dólares en subsidios.
+Lucía: Es ciencia con agentes, interesante, pero no es una herramienta que puedas usar mañana.
+Martín: Y OpenAI publicó una medición de la supervisión humana en investigación hecha por agentes.
+Lucía: Esa no la llegamos a leer completa, solo el título. Preferimos no contarla a medias.
+Martín: Eso es todo por hoy. Buen sábado, nos escuchamos mañana.

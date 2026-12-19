@@ -1,0 +1,44 @@
+{
+  "title": "Radar IA, 19 de diciembre: Anthropic limita el uso de Claude para investigar LLMs, y más",
+  "summary": "Anthropic ampliará los bloqueos a trabajo de investigación en LLM desde su próximo Opus, OpenAI lanza GPT-Live-1.2 con video, y Google presenta Gemini Titanium para ciberseguridad. Además: Unity Ontology de Databricks, un adaptador LoRA para Qwen4 y plugins de Datasette para datos abiertos.",
+  "stories": [
+    {
+      "title": "Anthropic ampliará los bloqueos a trabajo de investigación en LLM desde su próximo modelo Opus",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+      "title": "OpenAI lanza GPT-Live-1.2 con video full-duplex, también en la API",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+    },
+    {
+      "title": "Google presenta Gemini Titanium, modelo de ciberseguridad con acceso restringido",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+      "title": "Databricks libera Unity Ontology, la capa de contexto para agentes sobre datos",
+      "url": "https://latent.space/p/databricks-unity-ontology/"
+    },
+    {
+      "title": "Un adaptador LoRA para Qwen4 recorta ~20% de tokens de salida en agentes de código",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters"
+    },
+    {
+      "title": "Datasette: plugins para buscar portales de datos abiertos e importar datos desde una URL",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/"
+    }
+  ],
+  "discarded": [
+    {
+      "title": "Anthropic, Arm y HHMI extienden el Model Hardware Standard para que agentes operen dispositivos físicos",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+    },
+    {
+      "title": "Anthropic presenta Claude Conjectures: cientos de hipótesis genómicas y hasta USD 100 millones en subsidios",
+      "url": "https://www.anthropic.com/conjectures"
+    },
+    {
+      "title": "OpenAI publica una medición de la supervisión humana en investigación hecha por agentes",
+      "url": "https://openai.com/index/human-oversight-of-ai-research/"
+    }
+  ]
+}
