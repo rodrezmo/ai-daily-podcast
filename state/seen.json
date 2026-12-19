@@ -2189,6 +2189,36 @@
       "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
       "title": "Datasette Enrichments con soporte para Datasette Agent",
       "date": "2026-12-18"
+    },
+    {
+      "url": "https://anthropic.com/news/expanding-safeguards-ai-research",
+      "title": "Anthropic ampliará los bloqueos a trabajo de investigación en LLM desde su próximo modelo Opus",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "title": "OpenAI lanza GPT-Live-1.2 con video full-duplex, también en la API",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "title": "Google presenta Gemini Titanium, modelo de ciberseguridad con acceso restringido",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://latent.space/p/databricks-unity-ontology",
+      "title": "Databricks libera Unity Ontology, la capa de contexto para agentes sobre datos",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "title": "Un adaptador LoRA para Qwen4 recorta ~20% de tokens de salida en agentes de código",
+      "date": "2026-12-19"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals",
+      "title": "Datasette: plugins para buscar portales de datos abiertos e importar datos desde una URL",
+      "date": "2026-12-19"
     }
   ]
 }
