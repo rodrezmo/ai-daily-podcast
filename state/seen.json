@@ -2219,6 +2219,36 @@
       "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals",
       "title": "Datasette: plugins para buscar portales de datos abiertos e importar datos desde una URL",
       "date": "2026-12-19"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+      "title": "Google presenta Gemini Helium: modelo rápido con 1M de contexto a USD 1,50 / 7,50 por millón de tokens",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://mistral.ai/news/mistral-5",
+      "title": "Mistral 5 Nano y Flash: modelos abiertos en vista previa, desde USD 0,105 por millón de tokens de entrada",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://infobae.com/tecno/2026/12/19/brasil-avanza-con-una-ley-para-regular-la-inteligencia-artificial-estos-son-los-limites-que-tendran-las-empresas",
+      "title": "Brasil: Diputados aprueba el trámite de urgencia de la ley de IA (PL 2338/23) y vota el texto el 21 de diciembre",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "title": "OpenAI mide la supervisión humana de la investigación en IA hecha con agentes (Codex)",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "title": "OpenAI lanza ChatGPT for Marketing, un plugin para planificar, crear y medir campañas",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "title": "IBM Granite Switch 4.1.2: un router de 8B en una GPU rivaliza con Claude Sonnet 5 para derivar consultas",
+      "date": "2026-12-20"
     }
   ]
 }
