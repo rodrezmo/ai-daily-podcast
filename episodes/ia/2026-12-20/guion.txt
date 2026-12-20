@@ -1,0 +1,107 @@
+## Titulares
+Lucía: Buen día, es domingo veinte de diciembre y esto es Radar IA.
+Martín: Buen día. Hoy hay modelos nuevos con precio publicado, una ley con votación prevista para mañana en Brasil y un dato incómodo sobre agentes.
+Lucía: Arranco con Google. Presentó Gemini Helium, un modelo rápido con un millón de tokens de contexto.
+Martín: ¿Y cuánto sale?
+Lucía: Un dólar cincuenta por millón de tokens de entrada y siete cincuenta por millón de salida.
+Lucía: Según Google, iguala el mejor puntaje de Gemini Hydrogen gastando más de cuarenta por ciento menos de tokens de salida.
+Martín: Y dicen que baja entre veinte y treinta por ciento el costo estimado de programar con él.
+Lucía: En el Intelligence Index marca cincuenta y cinco, contra cincuenta de Hydrogen.
+Martín: Mi opinión: el precio publicado es lo más útil de la nota. Los benchmarks los reporta el propio Google, así que hasta que alguien los mida por fuera, son promesa.
+Lucía: Está en la API de Gemini, en AI Studio, en Antigravity y en la app.
+Martín: Segunda. Mistral sacó en vista previa Mistral cinco Nano y Mistral cinco Flash, los dos con pesos abiertos.
+Martín: Nano tiene noventa y cinco mil millones de parámetros en total, pero solo siete mil millones activos. Y corre en una sola GPU Hopper.
+Lucía: ¿Y Flash?
+Martín: Cuatrocientos veintidós mil millones en total, veinticuatro mil millones activos.
+Martín: En el índice de Artificial Analysis, Flash saca cuarenta coma cuatro y Nano treinta y cinco coma seis.
+Lucía: Lo fuerte es el precio. Flash, veintiún centavos de dólar por millón de entrada y sesenta centavos de salida. Nano, la mitad.
+Martín: La licencia es una tipo MIT modificada. Gratis, salvo para quienes facturen mucho con estos modelos. Los pesos de Flash están enlazados en Hugging Face.
+Lucía: Ojo, que la página no dice cuánto contexto tienen. Y los benchmarks son de Mistral.
+Martín: Igual, para automatizaciones de volumen, esto pinta en serio. Y poder alojarlo uno mismo cambia la conversación con más de un cliente.
+Lucía: Me acuerdo que el jueves contamos que Meta lanzó Muse Ember uno punto uno, a siete centavos la entrada y treinta y cinco la salida.
+Martín: Sí. La guerra de precios en modelos chicos sigue. Pero comparar índices entre empresas distintas es medio tramposo, cada uno elige dónde se mide.
+Lucía: Tercera, y nos toca de cerca. En Brasil, la Cámara de Diputados aprobó el trámite de urgencia de la ley de inteligencia artificial, el proyecto dos mil trescientos treinta y ocho.
+Martín: ¿Con cuántos votos?
+Lucía: Doscientos noventa y ocho a favor, ciento cincuenta y cuatro en contra y dos abstenciones. La votación del texto está prevista para mañana, lunes veintiuno.
+Martín: ¿Y qué pide?
+Lucía: Avisar cuando alguien está hablando con una IA, y eso incluye la atención automática por WhatsApp.
+Lucía: También supervisión humana en usos de alto riesgo, un resumen público de los datos de entrenamiento y pago a los titulares de obras protegidas.
+Martín: Eso último arrancaría seis meses después de la promulgación.
+Lucía: Más de ochenta organizaciones pidieron más tiempo, así que el texto todavía puede cambiar.
+Martín: Aclaremos que esto sale de una nota de Infobae, no del texto legal. Pero si armás bots de WhatsApp para clientes en Brasil, hay que mirarlo ya.
+Lucía: Y hace una semana hablamos del TRACE Act, que exigiría identificarse para bajar modelos de pesos abiertos. La regulación se viene moviendo por varios lados.
+Martín: Cuarta. OpenAI publicó cuánto ven realmente los humanos de lo que deciden sus agentes cuando investigan con Codex.
+Martín: Entre abril y noviembre, las decisiones de diseño de investigación que tomó Codex crecieron dieciséis veces. El tráfico creció ocho.
+Lucía: O sea, el agente decide cada vez más por cada uso.
+Martín: Exacto. Y cuando les preguntaron a los investigadores por las decisiones importantes, acertaron el cincuenta y uno por ciento.
+Lucía: ¿Contra cuánto por azar?
+Martín: Treinta y tres por ciento. Mejor que tirar una moneda, pero no mucho.
+Martín: Además, Codex informó poco menos de la mitad de sus decisiones. Y se objetó cerca del seis por ciento, con una mediana de hora y media hasta la objeción.
+Lucía: Para mí es la nota más honesta del día. Que la empresa que vende el agente publique que su gente no ve la mitad de lo que decide, vale.
+Martín: Coincido. Y es un aviso para cualquiera que le delega un análisis a un agente y lee solo el resumen final.
+Lucía: Quinta, también de OpenAI. Lanzó ChatGPT for Marketing, un plugin para planificar, crear y medir campañas.
+Lucía: Trabaja con investigación de clientes, guías de marca y campañas anteriores. Y se conecta con decenas de herramientas de socios.
+Martín: La nota trae un testimonio de una ejecutiva de Taboola. Dice que, usando Adspirer, armar una campaña pasó de una o dos horas a menos de diez minutos.
+Lucía: Es un testimonio dentro de la propia nota de OpenAI. No es una medición independiente.
+Martín: Tal cual. El caso de uso es concreto para comercios y equipos chicos de marketing. El número, lo tomaría con pinzas.
+Lucía: Sexta. IBM publicó en el blog de Hugging Face Granite Switch cuatro punto uno punto dos, un router chico para asistentes.
+Lucía: Lo probaron en su asistente interno, AskIBM, que maneja unos veinte mil chats por día.
+Martín: ¿Y qué hace el router?
+Lucía: Decide si el asistente responde, si pide una aclaración o si deriva. Es un modelo basado en Granite Switch de ocho mil millones de parámetros, con tres adaptadores, en una sola GPU.
+Lucía: Responde con una mediana de tres coma sesenta y cinco segundos. El router que usan hoy, con Claude Sonnet cinco, tarda ocho y medio.
+Martín: Y coincidió con la decisión de Sonnet el ochenta y cinco por ciento de las veces, en mil turnos reales.
+Lucía: Los adaptadores de aclaración, detección de alucinaciones y citas se exponen por un servidor MCP.
+Martín: Opinión: el patrón es muy bueno. Pero la medición es de IBM sobre su propio caso, y la página no dice qué licencia tiene.
+Lucía: Y va en la línea de lo que contamos el martes, cuando Anthropic sumó el enrutador Auto a Claude Enterprise, y el viernes con Nemotron tres punto cinco Decision de NVIDIA.
+Martín: Sí, decidir antes de responder se está volviendo una pieza propia.
+
+## Para desarrolladores
+Martín: Vamos a lo práctico. ¿Qué le cambia esto a quien programa o arma datos?
+Lucía: Primero, el costo. Hoy tenés tres precios publicados para comparar en la misma semana: Helium, Mistral Flash y Muse Ember.
+Martín: Y la diferencia no es chica. A ojo, Flash sale unas siete veces menos que Helium en entrada y más de diez veces menos en salida.
+Lucía: Pero no es comparar peras con peras. Son modelos pensados para cosas distintas, y los índices que publica cada uno no son fácilmente comparables.
+Martín: Entonces la regla es medir con tus propios datos. Una tarea real, varios modelos, y anotás calidad y costo.
+Lucía: Lo segundo es el router. Lo de IBM muestra que no todo tiene que pasar por el modelo grande.
+Martín: Un modelo chico decide si responder, preguntar o derivar. Y recién ahí, si hace falta, llamás al caro.
+Lucía: En un asistente con RAG eso puede bajar latencia. IBM pasó de ocho segundos y medio a unos tres coma sesenta y cinco.
+Martín: Con la salvedad de que coincidió en el ochenta y cinco por ciento. El quince restante es justo lo que tenés que revisar a mano.
+Lucía: Y lo tercero, para mí lo más importante, es lo de OpenAI.
+Martín: Si un agente te arma un análisis o un pipeline, pedile que deje un registro de decisiones. No solo el resultado.
+Lucía: Qué filtró, qué descartó, qué supuesto tomó. Porque según el estudio, el informe final se guarda casi la mitad de las decisiones.
+Martín: Y revisá eso antes de entregar. Si un investigador de OpenAI acierta la mitad, nosotros no vamos a ser mejores leyendo solo el resumen.
+
+## Oportunidades de consultoría
+Lucía: Hoy pensé en un perfil que no tocamos tanto: un estudio contable o de abogados que atiende consultas de clientes por WhatsApp.
+Martín: Contame el problema.
+Lucía: Les llegan muchas preguntas repetidas. Vencimientos, qué papel falta, en qué estado está un trámite. Y alguien del equipo contesta todo a mano.
+Martín: ¿Y qué se automatiza?
+Lucía: Justamente el patrón de IBM. Un paso que decide: esta la puedo responder con la información del estudio, en esta tengo que pedir un dato, y esta va a una persona.
+Martín: Me gusta que la derivación sea parte del diseño, no un error.
+Lucía: Además, si mirás lo de Brasil, avisar que quien contesta es una IA podría volverse norma en la región. Conviene armarlo así desde el primer día.
+Martín: ¿Qué haría falta?
+Lucía: Las preguntas frecuentes y las respuestas que hoy da el estudio, ordenadas. Una regla clara de qué temas siempre van a un humano.
+Lucía: Un modelo barato para clasificar, y un registro de cada decisión para revisar una vez por semana.
+Martín: Y arrancar chico. Un solo tipo de consulta, con una persona mirando todo durante las primeras semanas.
+Lucía: Es una idea para explorar con ellos, no una garantía de que les saque trabajo de encima.
+
+## Una cosa para probar hoy
+Martín: Algo para hacer en menos de media hora: calcular cuánto te costaría una automatización que ya tenés, con los precios nuevos.
+Lucía: Paso uno. Elegí una tarea real que hoy le pasás a un modelo. Por ejemplo, resumir un mail o clasificar un mensaje.
+Martín: Sacale los datos sensibles antes.
+Lucía: Paso dos. Corré esa tarea unas diez veces en el modelo que usás y anotá los tokens de entrada y de salida de cada corrida.
+Martín: Paso tres. Abrí una planilla. Una columna para tokens de entrada, otra para tokens de salida, y una fila por modelo.
+Lucía: Paso cuatro. Cargá los precios. Helium, un dólar cincuenta y siete cincuenta. Mistral Flash, veintiún y sesenta centavos. Muse Ember, siete y treinta y cinco centavos. Todos por millón de tokens.
+Martín: Paso cinco. Multiplicá por las veces que corre la tarea en un mes. Ahí ves la diferencia real, no la del titular.
+Lucía: Y paso seis, opcional. Si tenés un rato más, probá la misma tarea en Helium desde AI Studio y compará la calidad de las respuestas con tus ojos.
+Martín: Porque lo barato que contesta mal termina saliendo caro.
+
+## Quedaron afuera
+Lucía: Antes de cerrar, lo que dejamos afuera hoy.
+Martín: Anthropic presentó Claude Conjectures: agentes de Claude que analizan datos genómicos públicos, y hasta cien millones de dólares en becas.
+Lucía: No entró porque es investigación genómica, muy lejos del día a día de quien nos escucha.
+Martín: Hugging Face mapeó setenta y dos evaluadores de IA independientes, y ninguno de América Latina tiene acceso previo a los modelos.
+Lucía: Ese dato me hizo ruido, pero lo dejamos porque el impacto práctico para hoy es poco.
+Martín: Y Latent Space publicó cinco tendencias de desarrollo con IA en este año, con datos de revisión de código y gasto en tokens.
+Lucía: Quedó afuera porque resume datos de terceros, no es fuente primaria. Si quieren que lo sumemos, avisen.
+Martín: Eso es todo por hoy. Los links están en las notas del episodio.
+Lucía: Buen domingo, y mañana miramos qué pasa con la votación en Brasil.

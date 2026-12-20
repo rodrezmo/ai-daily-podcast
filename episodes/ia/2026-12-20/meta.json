@@ -1,0 +1,44 @@
+{
+  "title": "Radar IA, 20 de diciembre: Gemini Helium, Mistral 5 y la ley de IA de Brasil, y más",
+  "summary": "Google lanza Gemini Helium y Mistral presenta Mistral 5 Nano y Flash con pesos abiertos en vista previa. Brasil define su ley de IA, con impacto en los chatbots de WhatsApp. Además: OpenAI mide cuánto supervisan los humanos a Codex, ChatGPT for Marketing y el router Granite Switch de IBM.",
+  "stories": [
+    {
+      "title": "Google presenta Gemini Helium: modelo rápido con 1M de contexto a USD 1,50 / 7,50 por millón de tokens",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+      "title": "Mistral 5 Nano y Flash: modelos abiertos en vista previa, desde USD 0,105 por millón de tokens de entrada",
+      "url": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+      "title": "Brasil: Diputados aprueba el trámite de urgencia de la ley de IA (PL 2338/23) y vota el texto el 21 de diciembre",
+      "url": "https://www.infobae.com/tecno/2026/12/19/brasil-avanza-con-una-ley-para-regular-la-inteligencia-artificial-estos-son-los-limites-que-tendran-las-empresas/"
+    },
+    {
+      "title": "OpenAI mide la supervisión humana de la investigación en IA hecha con agentes (Codex)",
+      "url": "https://openai.com/index/human-oversight-of-ai-research/"
+    },
+    {
+      "title": "OpenAI lanza ChatGPT for Marketing, un plugin para planificar, crear y medir campañas",
+      "url": "https://openai.com/index/market-beyond-your-means/"
+    },
+    {
+      "title": "IBM Granite Switch 4.1.2: un router de 8B en una GPU rivaliza con Claude Sonnet 5 para derivar consultas",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+    }
+  ],
+  "discarded": [
+    {
+      "title": "Claude Conjectures: agentes de Claude analizan datos genómicos públicos y Anthropic ofrece hasta USD 100 millones en becas",
+      "url": "https://www.anthropic.com/conjectures"
+    },
+    {
+      "title": "Hugging Face mapea 72 evaluadores de IA de terceros: ninguno de América Latina tiene acceso previo a los modelos",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
+    },
+    {
+      "title": "Latent Space: cinco tendencias de desarrollo con IA en 2026, con datos de revisión de código y gasto en tokens",
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/"
+    }
+  ]
+}
