@@ -1,0 +1,115 @@
+## Titulares
+Lucía: Buen día. Es lunes veintiuno de diciembre y esto es Radar IA.
+Martín: Hola. Hoy hay seis notas, y varias hablan de lo mismo: cuánto cuesta de verdad trabajar con agentes.
+Lucía: Arranquemos por ahí. Latent Space publicó su repaso de las cinco tendencias de desarrollo con IA del año.
+Martín: Y la tesis es que el cuello de botella ya no es escribir código. Es revisarlo.
+Lucía: El dato que dan es fuerte. Solo un treinta y tres por ciento de los PRs hechos por agentes se mergean en treinta días.
+Martín: Y los de humanos, ochenta y cuatro por ciento.
+Lucía: Más de dos veces y media de diferencia.
+Martín: Otro número, que citan de Jellyfish. El gasto mediano semanal en tokens por ingeniero pasó de treinta y siete a ciento quince dólares.
+Lucía: O sea, más del triple.
+Martín: Y como contrapunto, cuentan que el agente de Ramp da cuenta de cerca de tres cuartos de los PRs que esa empresa mergea.
+Lucía: Mi opinión: los números sirven, pero ojo, es un resumen de terceros, no la fuente primaria de cada dato.
+Martín: Igual, la idea central me cierra. Generar código es barato. Que alguien lo lea y se haga cargo, no.
+Lucía: Y el jueves ya habíamos contado que GitHub sumó modos Adaptive y Max a la revisión de código de Copilot. Todo apunta al mismo lugar.
+Martín: Segunda. OpenAI explicó cómo construyó Intelligent UI, lo que en ChatGPT arma una interfaz distinta para cada respuesta.
+Lucía: Contame la parte técnica.
+Martín: Tiene tres piezas. Un compilador del lado del servidor, un runtime en el cliente y renderizadores nativos para cada plataforma.
+Lucía: Y lo que me gustó es que cuentan un problema. En las pruebas de carga, el uso de CPU del servidor se duplicó.
+Martín: Con ayuda de Codex lo bajaron, y al lanzar quedó en un sobrecosto de un dígito bajo.
+Lucía: Opinión: es un post de ingeniería de la propia empresa, así que es promoción también. Pero al menos muestra un costo y cómo lo atacaron.
+Martín: Tercera, más chiquita pero muy práctica. Simon Willison publicó Datasette Lite como Web Component.
+Lucía: Datasette Lite es Datasette corriendo entero en el navegador.
+Martín: Ahora sale como paquete de npm, y hay una herramienta de configuración que te genera el HTML para embeberlo con tus propios datos.
+Lucía: Esta la seguimos de cerca. El miércoles hablamos de Datasette uno punto cero alfa cuarenta y nueve, y el sábado de los plugins para buscar portales de datos abiertos.
+Martín: Opinión honesta: no es la noticia más ruidosa del día, pero para quien entrega datos a otros, es la más útil.
+Lucía: Cuarta. Hugging Face presentó SmolSwarm, agentes chicos entrenados para colaborar.
+Martín: Tomaron Qwen tres coma cinco, el de nueve mil millones de parámetros, y lo afinaron con unas cuatro mil trayectorias de colaboración exitosas.
+Lucía: Con cuatro agentes afinados llegan a setenta y seis por ciento en el benchmark AoPS.
+Martín: Y dieciséis agentes sin afinar llegan a setenta y cuatro coma seis.
+Lucía: La diferencia está en los tokens. Los cuatro afinados usan unos setenta y seis mil tokens de salida. Los dieciséis, unos trescientos sesenta mil.
+Martín: Casi cinco veces más tokens de salida para un resultado parecido.
+Lucía: Esto se conecta con lo que contamos el lunes pasado, la segunda parte de la serie de Hugging Face sobre cuándo vale la pena que los agentes se comuniquen.
+Martín: Mi opinión: es un benchmark de problemas de matemática. No sé si se traslada a un flujo de datos de una empresa. Pero la lección de que más agentes no es mejor, esa sí vale.
+Lucía: Quinta. También de Hugging Face, un mapa del ecosistema de evaluadores externos de IA.
+Martín: Listaron setenta y dos organizaciones que evalúan modelos.
+Lucía: De esas, treinta y una tuvieron acceso previo o embebido a los modelos antes del lanzamiento. Y veinticinco de esas treinta y una tienen sede en Estados Unidos o el Reino Unido.
+Martín: Y solo veinte, más o menos un veintiocho por ciento, publican sus benchmarks y herramientas.
+Lucía: Opinión: cuando leemos que un modelo pasó evaluaciones independientes, conviene preguntar quién evaluó y si eso se puede revisar.
+Martín: Y desde acá uno se pregunta cuánto de eso mira cómo anda un modelo en español. El informe no lo responde, pero el mapa da para sospechar.
+Lucía: Sexta y última. El AI Scan de GitHub suma alertas de criptografía débil y de migración a algoritmos poscuánticos.
+Martín: Está en vista previa pública.
+Lucía: Y la nota es corta. Dice qué agrega, no mucho más.
+Martín: Opinión: el tema es serio y va a crecer. Pero hasta que no veamos cuántos falsos positivos tira, lo tomaría como una alarma más, no como una auditoría.
+
+## Para desarrolladores
+Lucía: Bueno, ¿qué cambia en el día a día de quien programa?
+Martín: Para mí lo central es lo de Latent Space. Si tu agente abre PRs que nadie mergea, no ahorraste tiempo. Lo pasaste a la revisión.
+Lucía: Entonces conviene medir eso en tu propio equipo. Qué porcentaje de lo que propone el agente termina entrando.
+Martín: Y cuánto tarda en entrar. Si la cola de revisión crece, el problema no es el modelo.
+Lucía: Lo segundo es la plata. Si el gasto de tokens por persona se triplicó en la mediana, vale la pena mirar la factura semana a semana, no a fin de mes.
+Martín: Y ahí entra SmolSwarm. Antes de sumar agentes, probá con menos. A veces el sistema más barato es el que tiene menos voces opinando.
+Lucía: Lo de OpenAI también deja algo. Lo que generás en tiempo real cuesta CPU. Si armás algo parecido, hacé pruebas de carga antes de lanzar, no después.
+Martín: Y para quien trabaja con datos, Datasette Lite como componente es una forma de mostrar una tabla explorable sin levantar un servidor.
+Lucía: Lo de GitHub, si tenés repos con código viejo, puede servir como primer barrido. Pero lo que te marque, revisalo a mano.
+Martín: Vuelvo un segundo a la revisión, porque creo que es lo que más le cambia a la gente.
+Lucía: Dale.
+Martín: Si el agente escribe rápido y vos revisás lento, la tentación es aprobar sin leer. Y ahí es donde se cuelan los problemas.
+Lucía: Una forma de bajarle el peso es pedirle al agente cambios más chicos. Un PR que se lee en cinco minutos tiene más chances de entrar que uno de mil líneas.
+Martín: Eso no lo dice la nota, eh. Es nuestra experiencia, nada más.
+Lucía: Sí, aclaro. Pero va en la línea del dato. Si casi dos de cada tres PRs de agentes no entran, algo en cómo se los pedimos está fallando.
+Martín: Y el otro punto es el de los evaluadores. Si elegís un modelo porque leíste que pasó evaluaciones, mirá quién las hizo.
+Lucía: Y si podés, armá tu propia prueba chica con tus datos y en tu idioma. Veinte casos reales valen más que un ranking ajeno.
+Martín: Totalmente. Sobre todo si después le vas a recomendar ese modelo a otro.
+
+## Oportunidades de consultoría
+Martín: Hoy no pensaría en la pyme. Pensaría en una institución o un área del sector público.
+Lucía: ¿Por qué?
+Martín: Porque muchas tienen que publicar datos. Licitaciones, horarios, padrones, estadísticas. Y lo hacen subiendo un Excel o un PDF que nadie puede filtrar.
+Lucía: Y el que lo quiere usar se lo descarga, lo abre, se pierde.
+Martín: Exacto. La idea es tomar esa planilla, limpiarla y publicarla en una página estática con Datasette Lite embebido.
+Lucía: Así quien entra puede buscar, filtrar y ordenar desde el navegador.
+Martín: Y como no hay servidor, no hay que mantener uno. Eso para un área con poco presupuesto técnico pesa.
+Lucía: ¿Y qué se automatiza?
+Martín: El paso de la planilla a la página. Un script que cada vez que llega el Excel nuevo lo limpia, lo convierte y vuelve a publicar.
+Lucía: ¿Y qué haría falta?
+Martín: Primero, definir con ellos qué datos se pueden publicar y cuáles no. Eso es lo más importante y no es técnico.
+Lucía: Segundo, alguien del lado de ellos que sea responsable de que la planilla llegue en un formato más o menos estable.
+Martín: Y tercero, un lugar donde alojar una página estática. Nada más.
+Lucía: Pará, ¿y dónde entra la IA en todo esto? Porque hasta acá es una tabla linda.
+Martín: Buena pregunta. La IA entra en la limpieza. Las planillas que se publican suelen venir con celdas combinadas, nombres escritos de tres formas distintas, fechas en cualquier formato.
+Lucía: Y un modelo puede ayudar a normalizar eso.
+Martín: Puede ayudar, sí. Pero con una persona que revise. No publicaría nada que limpió un modelo sin que alguien lo mire.
+Lucía: Que es justo lo que decíamos con los PRs. El cuello de botella es la revisión.
+Martín: Exacto. Y en el sector público, un error publicado pesa más que en un repo.
+Lucía: ¿Y cómo arrancarías la charla con alguien de ese perfil?
+Martín: Con un caso. Tomás una planilla que ya publican, la convertís en una página explorable y se la mostrás. Que la vean funcionando con sus propios datos públicos.
+Lucía: Me gusta porque no hay que venderle nada abstracto.
+Lucía: Lo aclaro: es una idea para conversar. No es que va a resolver la transparencia de nadie.
+Martín: No, es darle a la gente una tabla que se pueda usar en vez de un archivo que se descarga.
+
+## Una cosa para probar hoy
+Lucía: La cosa para probar hoy, en menos de media hora: embeber Datasette Lite en una página tuya.
+Martín: Dale, contalo paso a paso.
+Lucía: Uno. Buscá un conjunto de datos tuyo que no tenga nada sensible. Una tabla de gastos de prueba, una lista de libros, lo que sea.
+Martín: Dos. Abrí el post de Simon Willison sobre el Web Component. El link está en las notas.
+Lucía: Tres. Entrá a la herramienta de configuración que menciona y configurala con tus datos.
+Martín: Cuatro. Copiá el HTML que te genera.
+Lucía: Cinco. Pegalo en un archivo HTML vacío y abrilo en el navegador.
+Martín: Y seis, fijate si te sirve. Buscá algo, filtrá, ordená una columna.
+Lucía: Si anda, ya tenés un prototipo para mostrarle a alguien.
+Martín: Y si no anda, también aprendiste algo en veinte minutos.
+
+## Quedaron afuera
+Lucía: Antes de irnos, algunas notas que leímos y quedaron afuera.
+Martín: Anthropic presentó Claude Conjectures, un catálogo de propuestas de biología generadas por agentes, con hasta cien millones de dólares en subsidios.
+Lucía: No entró porque es biología y está lejos de lo que cubrimos acá.
+Martín: Latent Space también tuvo una charla con LangChain sobre lo que aprendieron operando sus propios agentes.
+Lucía: Quedó afuera porque es una conversación de podcast con pocos datos duros.
+Martín: GitHub Copilot llegó a disponibilidad general en Xcode.
+Lucía: Es una mejora puntual de un editor, con poco dato.
+Martín: Y GitHub sumó MCP Apps a la app de Copilot, en vista previa.
+Lucía: Por ahora hay muy poco detalle. Si alguno de estos temas te interesa, avisanos y lo sumamos.
+
+## Despedida
+Martín: Eso fue todo por hoy. Gracias por escuchar Radar IA, nos oímos mañana.

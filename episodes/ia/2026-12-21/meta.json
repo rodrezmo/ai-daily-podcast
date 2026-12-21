@@ -1,0 +1,48 @@
+{
+  "title": "Radar IA, 21 de diciembre: la revisión es el cuello de botella de los agentes, Intelligent UI en ChatGPT y Datasette Lite, y más",
+  "summary": "Los datos de Latent Space muestran que solo un tercio de los PRs hechos por agentes se mergea en 30 días. OpenAI cuenta cómo construyó Intelligent UI en ChatGPT y Simon Willison publica Datasette Lite como Web Component. Además: SmolSwarm, el mapa de evaluadores de IA de Hugging Face y las alertas poscuánticas de GitHub AI Scan.",
+  "stories": [
+    {
+      "title": "Latent Space: las 5 tendencias de desarrollo con IA de 2026 (la revisión es el cuello de botella)",
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/"
+    },
+    {
+      "title": "OpenAI explica cómo construyó Intelligent UI en ChatGPT, que genera una interfaz distinta para cada respuesta",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui/"
+    },
+    {
+      "title": "Datasette Lite como Web Component: datos de Datasette embebidos en cualquier página",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"
+    },
+    {
+      "title": "SmolSwarm: agentes chicos entrenados para colaborar igualan a un enjambre 4,8 veces más caro",
+      "url": "https://huggingface.co/blog/smolswarm"
+    },
+    {
+      "title": "Hugging Face mapea el ecosistema de evaluadores de IA: 72 organizaciones, solo 31 con acceso previo al lanzamiento",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
+    },
+    {
+      "title": "AI Scan de GitHub suma alertas de criptografía débil y migración poscuántica (vista previa pública)",
+      "url": "https://github.blog/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/"
+    }
+  ],
+  "discarded": [
+    {
+      "title": "Anthropic presenta Claude Conjectures: catálogo de propuestas de biología generadas por agentes y hasta USD 100M en subsidios",
+      "url": "https://www.anthropic.com/conjectures"
+    },
+    {
+      "title": "Latent Space con LangChain: qué aprendieron al operar sus propios agentes",
+      "url": "https://latent.space/p/langchain-agents/"
+    },
+    {
+      "title": "GitHub Copilot llega a disponibilidad general en Xcode",
+      "url": "https://github.blog/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/"
+    },
+    {
+      "title": "MCP Apps en la app de GitHub Copilot (vista previa pública)",
+      "url": "https://github.blog/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/"
+    }
+  ]
+}
