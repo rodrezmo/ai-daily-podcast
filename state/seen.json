@@ -2249,6 +2249,36 @@
       "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
       "title": "IBM Granite Switch 4.1.2: un router de 8B en una GPU rivaliza con Claude Sonnet 5 para derivar consultas",
       "date": "2026-12-20"
+    },
+    {
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026",
+      "title": "Latent Space: las 5 tendencias de desarrollo con IA de 2026 (la revisión es el cuello de botella)",
+      "date": "2026-12-21"
+    },
+    {
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "title": "OpenAI explica cómo construyó Intelligent UI en ChatGPT, que genera una interfaz distinta para cada respuesta",
+      "date": "2026-12-21"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component",
+      "title": "Datasette Lite como Web Component: datos de Datasette embebidos en cualquier página",
+      "date": "2026-12-21"
+    },
+    {
+      "url": "https://huggingface.co/blog/smolswarm",
+      "title": "SmolSwarm: agentes chicos entrenados para colaborar igualan a un enjambre 4,8 veces más caro",
+      "date": "2026-12-21"
+    },
+    {
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "title": "Hugging Face mapea el ecosistema de evaluadores de IA: 72 organizaciones, solo 31 con acceso previo al lanzamiento",
+      "date": "2026-12-21"
+    },
+    {
+      "url": "https://github.blog/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
+      "title": "AI Scan de GitHub suma alertas de criptografía débil y migración poscuántica (vista previa pública)",
+      "date": "2026-12-21"
     }
   ]
 }
