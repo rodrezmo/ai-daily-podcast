@@ -1,0 +1,128 @@
+## Titulares
+Lucía: Buen día, esto es Radar IA. Hoy es martes veintidós de diciembre de dos mil veintiséis.
+Martín: Buen día. Hoy hay modelos nuevos, un freno interno en un laboratorio, seguridad, y dos novedades de Copilot.
+Lucía: Y una de modelos chicos que corren en el celular, que a mí me interesa bastante.
+Martín: Arranquemos por la grande. Anthropic lanzó Claude Opus cinco punto seis y Claude Sonnet cinco punto seis.
+Lucía: Y lo que más me llamó la atención es lo que no cambió: el precio.
+Martín: Exacto. Opus sale cuatro dólares por millón de tokens de entrada, y veinte por millón de salida.
+Lucía: Y Sonnet, la mitad: dos dólares la entrada y diez la salida. Los dos cuestan lo mismo que sus antecesores.
+Martín: En rendimiento, Opus saca setenta y tres por ciento en Terminal-Bench, una prueba de tareas en la terminal.
+Lucía: ¿Y Sonnet?
+Martín: Casi sesenta y ocho. O sea, cinco puntos menos, por la mitad de precio.
+Lucía: Para mí esa es la noticia. La distancia entre los dos es chica, al menos en esa prueba.
+Martín: En esa prueba, sí. En tu trabajo puede ser otra cosa. Y hay un faltante: la página del anuncio no informa la ventana de contexto.
+Lucía: Raro, porque es de lo primero que uno busca. Bueno, ya están en Amazon Web Services, en Google Cloud, en Microsoft Foundry y en la plataforma de Claude.
+Martín: Segunda, también de Anthropic, pero de otro palo. Están probando una especie de velocidad límite para ellos mismos.
+Lucía: Contame, porque el nombre confunde. No es un límite para los usuarios.
+Martín: No. Es una espera de catorce días antes de usar un modelo nuevo, puertas adentro, para investigación de capacidades.
+Lucía: O sea, terminan de entrenar un modelo y no lo ponen enseguida a ayudar a investigar cómo hacer modelos más capaces.
+Martín: Esa es la idea. El piloto fue con uno que llaman Modelo ocho. Terminó de entrenarse el tres de diciembre y la política rigió desde el cuatro.
+Lucía: ¿Y la cumplieron?
+Martín: Según ellos, bastante. El uso estimado para ese tipo de investigación fue de cero coma tres por ciento.
+Lucía: ¿Comparado con qué?
+Martín: Con cerca de doce por ciento del modelo anterior, el siete, en sus primeros catorce días.
+Lucía: La diferencia es grande. Pero es una estimación de la propia empresa sobre sí misma, eso hay que decirlo.
+Martín: Tal cual. Y a vos, que usás la herramienta, hoy no te cambia nada. Es contexto de política.
+Lucía: Igual va en línea con algo del sábado. Contamos que Anthropic iba a ampliar los bloqueos a trabajo de investigación en modelos de lenguaje.
+Martín: Tercera. OpenAI presentó GPT seis punto dos Cyber, un modelo para seguridad.
+Lucía: ¿Qué hace, concretamente?
+Martín: Busca vulnerabilidades explotables, arregla los errores y después prueba si el parche aguanta.
+Lucía: Esa última parte me gusta. Arreglar es fácil de decir. Verificar que quedó arreglado es otra historia.
+Martín: El dato que publican es de una prueba que se llama ExploitBench Plus. Ahí logra ejecutar código arbitrario en casi el ochenta y tres por ciento de los casos.
+Lucía: ¿Y la competencia?
+Martín: Gemini Titanium, de Google, queda en sesenta y tres y medio. Es el modelo de seguridad que comentamos el sábado.
+Lucía: Ojo, que esos números los publica OpenAI sobre su propio producto. Yo los tomo con pinzas.
+Martín: Y además no lo podés usar. Es para clientes seleccionados de un programa que se llama Daybreak Red.
+Lucía: Entonces, para una empresa chica, impacto directo bajo. Sirve para saber hacia dónde va la cosa, y poco más.
+Martín: Cuarta. Los Claude nuevos ya están en GitHub Copilot, en disponibilidad general.
+Lucía: Acá importa la letra chica. ¿Qué plan necesito?
+Martín: Para Opus, Pro Plus, Max, Business o Enterprise. Sonnet está en esos mismos, y también en el Pro común.
+Lucía: O sea que con el Pro común tenés Sonnet, pero no Opus.
+Martín: Eso. Y se cobra por uso, al precio de lista del proveedor.
+Lucía: Y si alguien abre el selector y no los ve, paciencia. El despliegue es gradual.
+Martín: Quinta, y es prima hermana de la anterior. Gemini Helium también está disponible en Copilot.
+Lucía: Es el modelo rápido de Google que contamos el domingo.
+Martín: El mismo. Está en Pro, Pro Plus, Max, Business y Enterprise, también con facturación por uso.
+Lucía: Pero hay una excepción, ¿no?
+Martín: Sí. Las suscripciones anuales que todavía van con el esquema de pedidos premium se quedan afuera.
+Lucía: Mirá, por separado son dos avisos menores. Juntos muestran algo: en Copilot, elegir modelo ya es una decisión de plata.
+Martín: Coincido. Antes elegías el que más te gustaba y listo. Ahora conviene mirar la cuenta.
+Lucía: Y la sexta, la mía. Liquid AI aceleró sus modelos chicos, los LFM tres, para que corran más rápido en notebooks y celulares.
+Martín: ¿Cuánto más rápido?
+Lucía: En una Apple M cinco Max, el modelo de mil setecientos millones de parámetros pasa de cuatrocientos tokens por segundo a más de mil trescientos.
+Martín: Más del triple. ¿Y en el teléfono?
+Lucía: En un Samsung Galaxy S veintiséis Ultra va de cuarenta a ciento setenta y ocho. Cuatro veces y media.
+Martín: ¿Cuál es el truco?
+Lucía: Le suman un modelo auxiliar todavía más chico, que ellos llaman drafter. Propone el texto por adelantado y el modelo principal lo valida.
+Martín: Como un asistente que te deja el borrador hecho, y vos firmás o corregís.
+Lucía: Algo así. Ese auxiliar tiene unos trescientos cuarenta millones de parámetros.
+Martín: Igual, son equipos de gama muy alta. En la notebook de una oficina común, el número va a ser otro.
+Lucía: Totalmente. Y más rápido no quiere decir más inteligente. Sigue siendo un modelo chico, con lo que eso implica.
+
+## Para desarrolladores
+Martín: Vamos a lo práctico. Si programás o armás datos, ¿qué hacés distinto hoy?
+Lucía: Lo primero: si ya usás la versión anterior de Opus o de Sonnet por API, el precio por token no te frena para probar la nueva.
+Martín: Pero cuidado. Mismo precio por token no es lo mismo que mismo costo por tarea.
+Lucía: Claro. Si el modelo nuevo escribe más para llegar al mismo resultado, pagás más.
+Martín: Y la salida es lo caro. En los dos modelos cuesta cinco veces lo que cuesta la entrada.
+Lucía: Entonces, antes de cambiar, corré tus propios casos en las dos versiones. Compará calidad, y también tokens de salida.
+Martín: Lo segundo: no mandes todo a Opus por costumbre. Yo empezaría con Sonnet y subiría solo cuando falle.
+Lucía: ¿Y cómo sabés que falló? Porque ahí se cae la mitad de estos planes.
+Martín: Con algo que se pueda verificar. Que pasen los tests, que la consulta devuelva las filas que esperabas, que el total cierre.
+Lucía: Bien. Si no tenés cómo verificar, no estás eligiendo modelo, estás adivinando.
+Martín: Tercero, Copilot. Si trabajás en equipo, fijate qué plan tienen y quién puede usar qué modelo.
+Lucía: Y acuerden una regla simple. Por ejemplo, un modelo por defecto para lo diario, y el más caro para los problemas difíciles.
+Martín: Si no, a fin de mes alguien pregunta qué pasó con la factura, y nadie sabe.
+Lucía: Y cuarto, para quien arma cosas que corren en el equipo del usuario. Lo de Liquid cambia un poco qué tareas se sienten fluidas.
+Martín: ¿En qué tareas pensás?
+Lucía: Clasificar textos, sacar campos de un documento, resumir algo corto. Cosas acotadas, donde la espera molesta.
+Martín: Aunque yo mediría en el equipo más modesto que tenga tu usuario. No en el tuyo.
+Lucía: Buen punto. El tuyo siempre es mejor que el de tu usuario.
+
+## Oportunidades de consultoría
+Martín: Pasemos a consultoría. ¿A quién le sirve lo de hoy?
+Lucía: Hoy pensé en un estudio profesional chico. Contable o jurídico, tanto da.
+Martín: ¿Y cuál es el problema?
+Lucía: Los papeles les llegan por WhatsApp y por mail, todos mezclados. Alguien los abre uno por uno, les cambia el nombre y pasa los datos a un Excel.
+Martín: Y ahí muchos te dicen: a un servicio en la nube no le mando los papeles de mis clientes.
+Lucía: Esa es la traba, y es razonable. Por eso me sirve la noticia de los modelos chicos locales.
+Martín: Entonces la idea sería un clasificador que corra en una computadora del estudio.
+Lucía: Exacto. Los documentos van a una carpeta. El sistema lee el texto, sugiere qué tipo de documento es y saca tres o cuatro datos.
+Martín: ¿Como cuáles?
+Lucía: Nombre del cliente, fecha, tipo de trámite, vencimiento si lo hay. Y lo deja en una planilla, para que alguien lo revise.
+Martín: Subrayo lo de revisar. Que sugiera, no que decida. Un vencimiento mal leído en un estudio es un problema serio.
+Lucía: Sí. La planilla debería mostrar el dato y, al lado, de qué documento salió. Así, controlar es rápido.
+Martín: ¿Qué haría falta para arrancar?
+Lucía: Una muestra de documentos ya clasificados a mano, digamos cincuenta. Una computadora decente. Y una persona del estudio que conozca los casos raros.
+Martín: Y si los documentos son fotos, un paso previo para convertir la imagen en texto. Eso puede ser lo más difícil de todo.
+Lucía: Puede ser, sí. Por eso empezaría por un solo tipo de documento, el más repetido.
+Martín: También hay que probar cómo anda el modelo en español. La nota habla de velocidad, no de eso.
+Lucía: Cierto. Con esa muestra lo medís: cuántos acierta y cuántos no. Si no alcanza, lo decís y no se avanza.
+Martín: Me gusta que la primera entrega sea una medición, y no un sistema.
+
+## Una cosa para probar hoy
+Lucía: Una cosa para probar hoy, en menos de media hora. Calcular cuánto te cuesta de verdad una tarea con IA.
+Martín: Hacen falta una planilla y una tarea que ya repitas. Resumir un informe, por ejemplo.
+Lucía: Paso uno. Corré la tarea una vez y anotá cuántos tokens entraron y cuántos salieron. Si usás la API, la respuesta suele traer ese dato.
+Martín: Paso dos. En la planilla, poné una columna para la entrada y otra para la salida.
+Lucía: Paso tres. Multiplicá cada una por su precio y dividí por un millón. Para Sonnet, dos dólares y diez. Para Opus, cuatro y veinte.
+Martín: Hagamos un ejemplo. Diez mil tokens de entrada y mil de salida.
+Lucía: Con Sonnet son tres centavos de dólar. Con Opus, seis.
+Martín: Parece nada. Ahora, paso cuatro: multiplicá por las veces que la corrés en un mes.
+Lucía: Si son mil veces, treinta dólares contra sesenta. Ahí ya es una conversación.
+Martín: Y paso cinco, el que nadie hace. Corré la misma tarea con los dos modelos y leé los resultados sin saber cuál es cuál.
+Lucía: Si no notás la diferencia, ya sabés cuál usar.
+Martín: Y si la notás, sabés cuánto te cuesta esa diferencia. Las dos respuestas sirven.
+
+## Quedaron afuera
+Lucía: Y ahora, lo que quedó afuera. Si algo te interesa, avisanos y lo sumamos.
+Martín: Primero, el comentario de Simon Willison sobre los Claude nuevos. Habla de límites duplicados y de Sonnet en el plan gratuito.
+Lucía: No entró porque repite el lanzamiento que ya contamos, y no es la fuente primaria. Pero suma contexto.
+Martín: Después, Voyager, de OpenAI. Es un acceso anticipado a GPT Ada, para empresas y centros de investigación.
+Lucía: Quedó afuera porque la página no tiene fecha ni precios. Poco para verificar.
+Martín: Relacionada con esa: GPT Ada también figura en vista previa privada en GitHub Copilot.
+Lucía: De esa solo vimos el título del aviso, sin detalle de planes. Cuando haya más, vemos.
+Martín: Y la última, Claude Conjectures, de Anthropic. Un catálogo abierto de hipótesis biológicas, con hasta cien millones de dólares en subsidios.
+Lucía: Interesante, pero es del diecisiete, y es biología. Para lo que hacemos acá, poco uso práctico.
+Martín: Eso es todo por hoy. Los links están en las notas del episodio.
+Lucía: Gracias por escuchar Radar IA. Hasta mañana.

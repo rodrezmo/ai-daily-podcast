@@ -1,0 +1,48 @@
+{
+  "title": "Radar IA, 22 de diciembre: Claude Opus 5.6 y Sonnet 5.6, la velocidad límite de Anthropic y GPT-6.2 Cyber, y más",
+  "summary": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 con los mismos precios y prueba una espera de 14 días para el uso de un modelo nuevo en investigación de capacidades. OpenAI presenta GPT-6.2 Cyber para encontrar y parchear vulnerabilidades. Además: los modelos nuevos de Claude y Gemini Helium en GitHub Copilot, y los drafters de Liquid AI que aceleran modelos en notebooks y celulares.",
+  "stories": [
+    {
+      "title": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 con los mismos precios",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "title": "Anthropic prueba una 'velocidad límite' de 14 días para el uso de un modelo nuevo en investigación de capacidades",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+    },
+    {
+      "title": "OpenAI presenta GPT-6.2 Cyber para encontrar y parchear vulnerabilidades",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+    },
+    {
+      "title": "Claude Opus 5.6 y Sonnet 5.6 llegan a GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"
+    },
+    {
+      "title": "Gemini Helium disponible en GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/"
+    },
+    {
+      "title": "Liquid AI: LFM3 hasta 4,5 veces más rápido en notebooks y celulares con drafters DFlash2",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+    }
+  ],
+  "discarded": [
+    {
+      "title": "Claude 5.6 según Simon Willison: mismo precio, límites x2 y Sonnet como plan gratuito",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    },
+    {
+      "title": "Anthropic presenta Claude Conjectures: catálogo abierto de hipótesis biológicas y hasta USD 100 millones en subsidios",
+      "url": "https://www.anthropic.com/conjectures"
+    },
+    {
+      "title": "OpenAI Voyager: acceso anticipado a GPT-Ada para empresas y centros de investigación",
+      "url": "https://openai.com/index/voyager/"
+    },
+    {
+      "title": "GPT-Ada ya está en preview privada en GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/"
+    }
+  ]
+}
