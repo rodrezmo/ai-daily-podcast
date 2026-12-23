@@ -2309,6 +2309,36 @@
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "title": "Liquid AI: LFM3 hasta 4,5 veces más rápido en notebooks y celulares con drafters DFlash2",
       "date": "2026-12-22"
+    },
+    {
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "title": "ChatGPT for Financial Services se actualiza con GPT-6.3 Astra, add-ins de Excel y comparación de term sheets",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://openhands.dev/blog/openhands-joins-micro1",
+      "title": "micro1 compra OpenHands, el agente de código abierto, y ofrece tokens gratis a cambio de datos",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces",
+      "title": "Datasette: trazas con OpenTelemetry para encontrar y arreglar consultas SQL lentas (Advent Day 22)",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://mistral.ai/news/mistral-discovery",
+      "title": "Mistral Discovery: equipo científico y modelos Mistral 5 Nano y Flash aplicados a matemática y física",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr",
+      "title": "OpenRouter lanza Verified ZDR: enrutar solo a proveedores con retención cero verificada",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+      "title": "METR evalúa los sistemas de control y monitoreo de agentes internos de Anthropic",
+      "date": "2026-12-23"
     }
   ]
 }
