@@ -1,0 +1,116 @@
+## Titulares
+Lucía: Buen día. Hoy es miércoles veintitrés de diciembre y esto es Radar IA. Yo soy Lucía.
+Martín: Y yo, Martín. Hoy tenemos seis noticias, y en varias el que publica el número es el mismo que vende el producto.
+Lucía: Lo vamos a ir marcando. Arranquemos por OpenAI, que actualizó ChatGPT para servicios financieros.
+Martín: Ahora usa GPT seis punto tres Astra. Y suma complementos para Excel, Word y PowerPoint, con historial y memoria compartidos entre los tres.
+Lucía: También trae un buscador de información financiera y filtros para encontrar empresas.
+Martín: El dato que destacan es una prueba con cincuenta y seis tareas de banca de inversión. El modelo promedia casi cincuenta y uno por ciento.
+Lucía: ¿Contra qué lo comparan?
+Martín: Contra Claude Fable cinco punto dos, que saca casi cuarenta y siete. Y dicen que cada tarea les sale alrededor de un setenta por ciento menos.
+Lucía: Bueno, pero son tareas internas de OpenAI. Tomaron el examen y se pusieron la nota.
+Martín: Exacto. Y aun creyéndoles todo, el promedio queda apenas arriba de la mitad. Yo no le dejaría armar un modelo financiero sin que alguien lo revise.
+Lucía: A mí me interesa más lo del Excel que el puntaje. El agente se mete en la planilla, que es donde la gente ya trabaja.
+Martín: Ojo, que no es para cualquiera. Está disponible para instituciones financieras, y los clientes Enterprise tienen que pedir acceso a través de su equipo de cuenta.
+Lucía: Segunda noticia. OpenHands, el agente de código abierto, pasa a manos de una empresa que se llama micro1.
+Lucía: El blog asegura que para los usuarios actuales nada cambia. Es la frase de todas las compras.
+Martín: Sí, yo la leo como "nada cambia por ahora". Lo que sí aparece es una opción nueva: tokens gratis a cambio de compartir tus datos con micro1.
+Lucía: Que es opcional, eso hay que decirlo. Podés seguir con tu propio modelo y no compartir nada.
+Martín: Está bien que lo planteen de frente. Pero gratis no es. Pagás con datos.
+Lucía: Tercera, y es de las que me gustan. En el blog de Simon Willison sale un video de Alex Garcia sobre cómo encontrar una consulta SQL lenta.
+Martín: Otra vez Datasette. Lo nombramos bastante estos días.
+Lucía: Sí, el lunes hablamos de Datasette Lite. Pero esto sirve aunque no lo uses.
+Martín: A ver, contame.
+Lucía: Tienen un tablero con siete millones de registros de vuelos, y algo anda lento. Usan OpenTelemetry para ver las trazas, o sea, en qué se va el tiempo.
+Martín: Y ahí aparece la consulta culpable.
+Lucía: Y la arregla agregando índices. Nada de magia.
+Martín: Me encanta que en plena fiebre de agentes la solución sea un índice.
+Lucía: Además presenta tres plugins. Uno para ver las trazas en tu máquina, otro para mandarlas a otra herramienta, y otro para guardarlas en JSON o en Parquet.
+Martín: Lo único que me falta es el antes y el después. En el resumen que tenemos no figura cuánto mejoró el tiempo.
+Lucía: Cierto. Vamos a la cuarta, Mistral. El domingo contamos que habían sacado Mistral cinco Nano y Flash en vista previa.
+Martín: Y ahora arman un equipo científico de unas doce personas, Mistral Discovery, y muestran esos modelos haciendo matemática y física.
+Lucía: Dicen que Nano, el chico, resolvió cuatro problemas de Erdős en una laptop. Con un costo de menos de tres dólares.
+Martín: Y que Flash sacó puntaje perfecto en la Olimpíada Internacional de Matemática de este año. Cuarenta y dos sobre cuarenta y dos, por menos de un dólar.
+Lucía: Contra cincuenta y uno de Claude.
+Martín: Cincuenta y uno en dólares, aclaremos, no en puntos.
+Lucía: Sí, bien ahí, en dólares. Y de nuevo, la comparación la hizo Mistral.
+Martín: De nuevo, sí. Pero acá hay una diferencia: liberan la metodología, los conjuntos de datos y las trazas de razonamiento. Alguien de afuera puede ponerse a revisar.
+Lucía: Eso suma. Igual, que resuelva olimpíadas no quiere decir que te concilie bien una planilla de proveedores.
+Martín: Quinta. OpenRouter, el servicio que reparte tus pedidos entre distintos proveedores de modelos, lanzó una opción que se llama Verified ZDR.
+Lucía: Las siglas son por retención cero de datos. O sea que el proveedor no se guarda lo que le mandás.
+Martín: Lo nuevo es la palabra "verificada". Con esa opción, el pedido va solamente a proveedores que pasaron un control.
+Lucía: ¿Y quién controla?
+Martín: Hay dos caminos. Una auditoría independiente cada tres meses, o la evaluación de seguridad de Stripe.
+Lucía: Arranca con ciento veintisiete modelos. Y el primer proveedor auditado es Modal.
+Martín: O sea, recién empieza. Pero va en la dirección correcta.
+Lucía: Y si administrás una empresa, podés obligar a que toda la organización use esa opción.
+Martín: La sexta es la que más me hizo pensar. METR evaluó los controles que Anthropic les pone a sus propios agentes internos.
+Lucía: Dos investigadores de METR trabajaron dentro de Anthropic del ocho de octubre al once de diciembre. La pregunta era si esos agentes podían saltearse los controles.
+Martín: Y encontraron siete vulnerabilidades en los clasificadores de bloqueo. Con cuatro, por sí solas, se podía montar un despliegue interno no autorizado.
+Lucía: Pero lo más fuerte es lo de los revisores humanos. Inyectaron ochocientos sesenta y un intentos realistas en producción.
+Martín: ¿Y cuántos marcaron?
+Lucía: Ninguno.
+Martín: Cero. Y también probaron con intentos torpes, de los que deberían saltar a la vista. De setecientos ochenta y uno marcaron cinco.
+Lucía: Cinco. Menos del uno por ciento. Eso sí, a los revisores humanos les llegaron solo diecisiete de cada tanda.
+Martín: Para mí es la noticia del día. La evaluación viene de afuera, y los números no son precisamente para el folleto.
+Lucía: Y el lunes hablamos de la revisión como cuello de botella. Bueno, acá la revisión estaba, y no vio nada.
+Martín: Igual, no lo llevaría a "los agentes se descontrolan". Eran intentos inyectados a propósito, para medir el control.
+Lucía: Claro. Lo que muestra es que tener una persona que mira no alcanza.
+
+## Para desarrolladores
+Martín: Bajemos esto al trabajo de todos los días. ¿Por dónde empezamos?
+Lucía: Por METR, justamente. Si tu único control sobre un agente es que alguien apruebe lo que hace, ese control es más débil de lo que parece.
+Martín: ¿Y qué hacés en su lugar?
+Lucía: Limitás lo que puede tocar. Si el agente solo tiene que leer una base, dale un usuario de solo lectura. Entonces no dependés de que alguien esté atento un viernes a las seis.
+Martín: Y yo probaría el control. Metés vos una acción sospechosa y te fijás si alguien la marca.
+Lucía: Lo que hizo METR, pero en chiquito.
+Martín: Segundo tema, OpenHands. Si lo usás, revisá la configuración y fijate si quedó activado lo de compartir datos.
+Lucía: Aunque según el blog se elige.
+Martín: Sí, se elige. Lo digo por los equipos. Uno acepta los tokens gratis y capaz que los demás ni se enteran.
+Lucía: Y ese código a veces es de un cliente. Ahí la decisión no es solo tuya.
+Martín: Tercero, las consultas lentas. Lo que me llevo del video es el orden. Primero medís, después tocás.
+Lucía: Parece obvio, pero todos reescribimos alguna vez una consulta que no era la lenta.
+Martín: Me declaro culpable. Lo de exportar las trazas a Parquet me gusta para quien trabaja con datos. Las podés analizar como cualquier otra tabla.
+Lucía: Cuarto, OpenRouter. Si mandás datos sensibles a un modelo por API, ahora podés filtrar proveedores por retención cero verificada.
+Martín: Antes de activarlo, mirá si el modelo que usás está entre los ciento veintisiete. Cada endpoint muestra una insignia.
+Lucía: Y cuidado con creer que eso resuelve todo. Que el proveedor no guarde el dato no quiere decir que vos tengas permiso para mandarlo.
+Martín: Y con Mistral, yo probaría el modelo chico con una tarea mía. No con olimpíadas. Agarrás veinte casos reales que ya tengan la respuesta correcta, y contás cuántos acierta.
+Lucía: Vale para OpenAI también. El cincuenta y uno por ciento de ellos no te dice nada sobre tu planilla.
+
+## Oportunidades de consultoría
+Lucía: Pasemos a consultoría. Hoy no elegimos una pyme. Pensamos en un estudio contable.
+Martín: Que recibe de todo y por cualquier lado. Una foto por WhatsApp, un PDF por mail, un Excel que cada cliente arma a su manera.
+Lucía: Y alguien pasa eso a mano a otra planilla. Es un trabajo repetitivo, y encima con datos delicados: sueldos, facturas, documentos de personas.
+Martín: Entonces alguien pega todo en un chat de IA cualquiera, para ganar tiempo, y nadie sabe adónde fue a parar.
+Lucía: Ahí engancha lo de OpenRouter. La idea sería ordenar las dos cosas juntas: la carga de datos y por dónde pasan.
+Martín: ¿Cómo sería, en concreto?
+Lucía: Los comprobantes llegan a una sola carpeta. Un modelo lee cada uno y saca fecha, proveedor, número e importe. Eso cae en una planilla, en estado pendiente.
+Martín: Pendiente de que lo mire una persona. Pero recién dijimos que la gente que revisa no ve nada.
+Lucía: Buena objeción. Por eso no le pedís que mire todo. Primero ponés reglas: que los totales cierren, que la fecha tenga sentido, que el comprobante no esté repetido.
+Martín: Y la persona ve solamente lo que no pasó las reglas.
+Lucía: Eso, más una muestra al azar de los que sí pasaron. Y cada tanto metés un error a propósito, para ver si se detecta.
+Martín: Me cierra. ¿Y qué haría falta para arrancar?
+Lucía: Una tanda de comprobantes ya cargados a mano, para comparar. Un proveedor con retención cero verificada. Y una hoja que diga qué datos salen del estudio y cuáles no.
+Martín: Yo empezaría por esa hoja. Aunque la automatización no avance, ya les queda algo útil.
+Lucía: Y que la vea quien los asesore en lo legal. Eso no lo resuelve una insignia.
+Martín: Una aclaración: es una idea para charlar y probar en chico. No sabemos cuánto tiempo ahorra hasta medirlo con los papeles de ese estudio.
+
+## Una cosa para probar hoy
+Martín: Para hoy, media hora como mucho: buscar una consulta lenta y ver si le falta un índice.
+Lucía: Primer paso. Hacé una copia de la base, o usá una de prueba. En producción no.
+Martín: Segundo. Elegí el informe o el tablero que siempre tarda, y buscá la consulta que tiene detrás. Correla sola y anotá cuánto demora.
+Lucía: Tercero. Pedile a la base el plan de ejecución. En muchas bases es escribir la palabra explain adelante de la consulta. En SQLite es explain query plan.
+Martín: ¿Y qué mirás ahí?
+Lucía: Si está recorriendo la tabla entera para traerte unas pocas filas. En SQLite lo ves como scan.
+Martín: Cuarto. Si es así, fijate por qué columna estás filtrando y creá un índice sobre esa columna, en la copia.
+Lucía: Quinto. Corré de nuevo la misma consulta, un par de veces, y compará con lo que anotaste.
+Martín: Si no cambió nada, borrás el índice y listo. Los índices ocupan lugar y hacen un poco más lentas las escrituras, así que no los dejes de adorno.
+Lucía: Y si querés ver la versión completa, con trazas, el link al video está en las notas.
+
+## Quedaron afuera
+Martín: Cerramos con lo que quedó afuera. Si querés que desarrollemos algo de esto, avisanos.
+Lucía: Una de Argentina. Dice que el cincuenta y cuatro por ciento de los adultos usó IA generativa. Y que alguna tecnología de IA usa casi el cuarenta y dos por ciento de las pymes industriales y de software.
+Martín: Nos tentó, por lo local. Pero son cifras recicladas de relevamientos anteriores, no una novedad.
+Lucía: Anthropic publicó la segunda versión de la constitución de Claude, con una sección sobre trabajo autónomo entre agentes.
+Martín: Quedó afuera porque cambia el documento, pero no hay cambios grandes en cómo se comporta el modelo.
+Lucía: Y la última es una evaluación de safehttpx, para descargar direcciones que te pasa un usuario sin abrir agujeros de seguridad. Útil, pero muy específica de Python.
+Martín: Eso fue Radar IA. Gracias por escuchar, y que pases una linda Nochebuena mañana.

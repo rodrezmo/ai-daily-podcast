@@ -1,0 +1,44 @@
+{
+  "title": "Radar IA, 23 de diciembre: Mistral Discovery, ChatGPT con Excel para finanzas y la evaluación de METR a Anthropic, y más",
+  "summary": "Mistral presenta su equipo de ciencia con modelos chicos que resuelven problemas matemáticos a bajo costo, y OpenAI suma add-ins de Excel a ChatGPT para servicios financieros. METR evalúa los controles de agentes internos de Anthropic. Además: OpenHands pasa a micro1, OpenRouter lanza retención cero verificada y una receta de trazas con Datasette.",
+  "stories": [
+    {
+      "title": "ChatGPT for Financial Services se actualiza con GPT-6.3 Astra, add-ins de Excel y comparación de term sheets",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates/"
+    },
+    {
+      "title": "micro1 compra OpenHands, el agente de código abierto, y ofrece tokens gratis a cambio de datos",
+      "url": "https://www.openhands.dev/blog/openhands-joins-micro1"
+    },
+    {
+      "title": "Datasette: trazas con OpenTelemetry para encontrar y arreglar consultas SQL lentas (Advent Day 22)",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/"
+    },
+    {
+      "title": "Mistral Discovery: equipo científico y modelos Mistral 5 Nano y Flash aplicados a matemática y física",
+      "url": "https://mistral.ai/news/mistral-discovery/"
+    },
+    {
+      "title": "OpenRouter lanza Verified ZDR: enrutar solo a proveedores con retención cero verificada",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/"
+    },
+    {
+      "title": "METR evalúa los sistemas de control y monitoreo de agentes internos de Anthropic",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+    }
+  ],
+  "discarded": [
+    {
+      "title": "Anthropic publica la versión 2 de la constitución de Claude, ahora con sección de trabajo autónomo entre agentes",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+    },
+    {
+      "title": "Evaluación de safehttpx para descargar URLs de usuarios sin abrir agujeros de seguridad",
+      "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/"
+    },
+    {
+      "title": "IA en Argentina: 54% de los adultos usó IA generativa y 41,6% de las pymes industriales y de software usa alguna tecnología de IA",
+      "url": "https://www.paralelo32.com.ar/inteligencia-artificial-argentina-se-posiciona-entre-los-lideres-regionales-y-amplia-su-aplicacion"
+    }
+  ]
+}
