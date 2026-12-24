@@ -1,0 +1,120 @@
+## Titulares
+Lucía: Buen día. Hoy es jueves veinticuatro de diciembre, Nochebuena, y esto es Radar IA. Yo soy Lucía.
+Martín: Y yo, Martín. Seis noticias, para escuchar mientras se enfría el vitel toné.
+Lucía: Empezamos por OpenAI. Latent Space publicó una explicación de tres modos nuevos para trabajar con agentes, contados por quien lidera la experiencia de desarrolladores de OpenAI para Europa, Medio Oriente y África.
+Martín: El primero se llama Persistent Mode. Está en Codex y en la Responses API, y deja que una tarea corra sola durante horas.
+Lucía: A veces, más de un día.
+Martín: El segundo es Skydive. Le hablás y maneja la computadora por vos, sobre GPT seis punto uno Terra. Por ahora es para algunos usuarios pagos de escritorio.
+Lucía: Y el tercero es Dots, agentes personales que resumen actividad, redactan mails y arreglan la integración continua cuando se rompe.
+Martín: De los tres, a mí me interesa el primero. Que una tarea larga no dependa de que yo esté mirando es un cambio real.
+Lucía: A mí me frena Skydive. La nota misma plantea dudas de privacidad y de costo en tokens.
+Martín: Claro, es un agente que opera tu escritorio. Ahí tenés el mail, el banco, todo.
+Lucía: Y otra cosa: quien lo explica trabaja en OpenAI. Sirve para entender cómo está pensado, no para saber qué tan bien anda.
+Martín: Segunda. Anthropic actualizó la constitución de Claude, el documento que describe cómo quiere que se comporte el modelo.
+Lucía: Es la versión dos, y es bastante más corta que la primera.
+Martín: También cambia la estructura. Antes había cuatro valores en orden de prioridad. Ahora se organiza alrededor del rol y el carácter de Claude.
+Lucía: Y abandona la palabra "corrigibilidad". La prioridad de seguridad ahora se explica como supervisión humana.
+Martín: Mejor así. La otra palabra no la entendía nadie en una reunión.
+Lucía: Lo más práctico es que suma una guía para cuando Claude trabaja de forma autónoma junto a otros agentes.
+Martín: Y reemplaza dos reglas de criterio por una sola, el test del profesional ejemplar.
+Lucía: O sea, preguntarse qué haría un muy buen profesional en ese lugar. Así lo leo yo, al menos.
+Martín: Mi reparo es que un documento declara intenciones. Cómo se comporta en tu proceso lo sabés cuando lo probás.
+Lucía: Tercera, y es de acá. Dos encuestas sobre el uso de IA en empresas argentinas, que levanta el medio Paralelo treinta y dos.
+Martín: La primera es de nadIA, con apoyo del BID. Consultó a unas cuatrocientas firmas industriales y de software.
+Lucía: Casi el cuarenta y dos por ciento ya usa al menos una tecnología de IA.
+Martín: Pero ojo con ese promedio. En software y servicios informáticos, el número salta al ochenta y cinco por ciento.
+Lucía: Entonces, si sacás a los de software, el resto tiene que estar bastante por debajo.
+Martín: Exacto. El promedio mezcla dos mundos.
+Lucía: La segunda encuesta es del IAE Business School, a doscientos veintiún dueños de pymes.
+Martín: El veintiséis por ciento la usa regularmente. Otro treinta y ocho dice que la está implementando.
+Lucía: Y un veintinueve la está evaluando. Solo el siete por ciento no la tiene en los planes.
+Martín: "La estoy implementando" puede ser un proyecto serio o puede ser que alguien pagó un chat.
+Lucía: Tal cual. Y son doscientos veintiún casos, contados por un medio que no hizo las encuestas. Yo lo tomo como orientación, no como censo.
+Martín: Cuarta. Simon Willison evaluó una biblioteca de Python que se llama safehttpx.
+Lucía: Contá qué problema resuelve, porque el nombre no ayuda.
+Martín: Tenés un sistema que recibe un enlace de un usuario y lo va a buscar. Si no lo controlás, alguien te pasa una dirección interna y tu propio servidor le trae algo privado.
+Lucía: Eso es lo que se llama SSRF.
+Martín: Sí. Y safehttpx se defiende bien de una variante tramposa: el dominio que primero apunta a una dirección pública y después cambia a una privada.
+Lucía: ¿Y lo malo?
+Martín: Dos cosas. Puede mandarle nombres de servidores privados al DNS de Google. Y carga la respuesta entera en memoria.
+Lucía: ¿Cuánto es eso en números?
+Martín: Para bajar un archivo de ciento veintiocho megas, el pico de memoria llegó a unos trescientos cincuenta.
+Lucía: Casi el triple del archivo.
+Martín: Leyéndolo de a pedazos, con otra biblioteca, HTTPX dos, el pico quedó en unos cuarenta y cuatro.
+Lucía: Esta es la nota que más me gustó hoy. Alguien midió, mostró el número y contó también lo que no le cerró.
+Martín: Quinta, y seguimos con Willison. Presentó Datasette Edit, un editor que corre en el navegador para crear y limpiar archivos SQLite.
+Lucía: SQLite, para quien no lo usa, es una base de datos entera metida en un solo archivo.
+Martín: Trabaja en privado, sobre archivos locales tuyos. Y viene de Datasette Lite, que apareció el lunes en el programa.
+Lucía: La IA es opcional. Si querés ayuda para explorar o limpiar, conectás un agente con una cuenta de OpenRouter.
+Martín: Me gusta ese orden. Primero la herramienta sirve sola, y después, si querés, le sumás el modelo.
+Lucía: Pero hay que saber dónde está el límite. Si conectás el agente, ya entra en juego un servicio de afuera.
+Martín: Y la sexta es de la misma familia. Datasette Files, un plugin para guardar y administrar archivos.
+Lucía: Los archivos pueden vivir adentro de SQLite, en el disco o en un almacenamiento de objetos en la nube.
+Martín: Es la más chica del día, eh. No hay cifras ni pruebas de rendimiento.
+Lucía: Es chica, sí. Pero tener el documento al lado del dato es un problema de todas las oficinas.
+
+## Para desarrolladores
+Martín: Vamos a lo que cambia para quien programa o arma datos.
+Lucía: Yo empezaría por safehttpx, porque es un error que cometemos casi todos. Un agente que lee enlaces es un servidor que obedece a desconocidos.
+Martín: Y ahora cualquiera arma un agente que lee enlaces en una tarde.
+Lucía: Entonces, tres preguntas para tu código. Una: ¿qué pasa si me mandan una dirección interna?
+Martín: Dos: ¿qué pasa si el nombre cambia de dirección entre que lo controlo y lo pido?
+Lucía: Y tres: ¿qué pasa si el archivo es enorme?
+Martín: La tercera se olvida siempre. En la prueba de Willison, leer un giga de a pedazos sumó apenas unos cinco megas de memoria.
+Lucía: Es la diferencia entre que el proceso termine y que se te caiga un domingo.
+Martín: Y agrego algo mío: poné un tope de tamaño y un tiempo máximo. Leer de a pedazos no te salva de una descarga que no termina nunca.
+Lucía: Segundo tema, las tareas largas. Si un agente va a correr más de un día, cambia cómo le pedís las cosas.
+Martín: ¿En qué sentido?
+Lucía: En que el error de la primera hora lo descubrís al otro día. Yo le pondría puntos de control: que deje escrito qué hizo, qué decidió y qué le falta.
+Martín: Y un límite de gasto. La nota habla del costo en tokens por Skydive, pero en una tarea de horas yo lo miraría igual.
+Lucía: Además, después alguien tiene que leer todo eso. El lunes hablamos de las tendencias del año de Latent Space, y la revisión aparecía como el cuello de botella.
+Martín: Bueno, un agente que trabaja toda la noche te deja más para revisar a la mañana, no menos.
+Lucía: Por eso le daría tareas que se puedan comprobar solas. Que pasen las pruebas, que los totales cierren.
+Martín: Y tercero, la constitución de Claude. Si tenés varios agentes trabajando juntos, vale la pena leer esa parte.
+Lucía: Sí, pero no para confiarte. Te sirve para escribir mejores pruebas.
+Martín: Por ejemplo, ¿qué hace tu agente cuando otro agente le pide algo que no corresponde?
+Lucía: Esa es buena. Armás el caso, lo corrés y lo mirás. Si lo tenés que suponer, todavía no lo sabés.
+
+## Oportunidades de consultoría
+Lucía: Consultoría. Hoy pensé en el equipo de operaciones de una empresa mediana. Una distribuidora, ponele.
+Martín: ¿Qué les pasa?
+Lucía: Tienen la lista de productos en tres Excel. Uno de compras, otro de depósito y otro de ventas. El mismo artículo aparece escrito de tres maneras.
+Martín: Y cada fin de mes alguien los cruza a mano, y nunca dan igual.
+Lucía: Eso. La idea es armar un maestro de productos. Un solo archivo, limpio, del que salgan las otras listas.
+Martín: Y ahí entra lo de hoy, porque un archivo SQLite alcanza para empezar. No hace falta comprar un sistema nuevo.
+Lucía: Lo que se automatiza es el cruce. Un proceso toma los tres Excel, junta lo que coincide exacto y separa lo dudoso.
+Martín: ¿Y lo dudoso quién lo resuelve?
+Lucía: La IA propone y una persona decide. El modelo dice: estos dos parecen el mismo tornillo. Alguien de depósito confirma o rechaza.
+Martín: Que sea de depósito, no de sistemas. El que sabe si es el mismo tornillo es el que lo agarra todos los días.
+Lucía: Y cada decisión queda guardada, así el mes que viene no se pregunta de nuevo.
+Martín: Después podés colgarle documentos a cada producto. La ficha técnica, el remito, la foto. Para eso miraría Datasette Files, con cuidado porque es nuevo.
+Lucía: ¿Qué haría falta? Las tres planillas reales, sin maquillar. Un responsable del maestro, con nombre y apellido.
+Martín: Y acordar antes qué dato manda cuando dos planillas se contradicen. Eso no lo decide ningún modelo.
+Lucía: También hay que ver si esos datos pueden salir de la empresa. Los precios de compra, por ejemplo, yo no los mandaría a ningún lado sin preguntar.
+Martín: Y para abrir la charla, sirve la encuesta del IAE. Si el treinta y ocho por ciento dice que está implementando, preguntales en qué andan.
+Lucía: Buena. Muchas veces la respuesta es: arrancamos, pero los datos son un desastre.
+Martín: Empezaría con una sola familia de productos. Medís cuántos duplicados hay y ahí deciden si vale la pena seguir.
+Lucía: Y lo aclaro, es una idea para conversar. Puede que el diagnóstico diga que el problema era otro.
+
+## Una cosa para probar hoy
+Martín: Una cosa para probar hoy, antes de que lleguen los parientes. Limpiar una planilla con Datasette Edit.
+Lucía: Media hora como mucho. Y si se quema algo en el horno, no fuimos nosotros.
+Martín: Paso uno. Elegí una planilla chica, sin datos sensibles. La lista de regalos o los gastos del mes.
+Lucía: Paso dos. Guardá una copia y no toques el original.
+Martín: Paso tres. Entrá al post de Simon Willison y abrí la herramienta desde ahí. El link está en las notas. Corre en el navegador, no instalás nada.
+Lucía: Paso cuatro. Creá una base nueva y pasá ahí unas veinte filas. No la planilla entera.
+Martín: Paso cinco. Buscá tres problemas clásicos: nombres repetidos con distinta escritura, fechas en formatos mezclados y celdas vacías.
+Lucía: Y corregilos a mano, sin conectar la IA todavía.
+Martín: ¿Por qué sin IA?
+Lucía: Porque así te das cuenta de cuáles son las reglas. Si no sabés explicar cómo se limpia, tampoco se lo vas a poder pedir a un modelo.
+Martín: Paso seis, entonces: anotá esas reglas en tres renglones. Eso es lo que después le das al agente, o al que haga el trabajo.
+Lucía: Y guardá el archivo. Al final te quedan una tabla limpia y una receta, y la receta vale más.
+
+## Quedaron afuera
+Lucía: Nos queda contar qué dejamos afuera. Hoy son dos.
+Martín: La primera: Anthropic publicó dos informes técnicos sobre cómo alinea a Claude. Uno habla de entrenamiento y otro de evaluaciones.
+Lucía: No entró porque es documentación, sin cifras de resultados. Si te interesa el tema, va bien con la constitución que contamos recién.
+Martín: La segunda es Voyager, de OpenAI. Un acceso anticipado a GPT Ada, solo para socios seleccionados.
+Lucía: La página no tiene fecha, y el benchmark es de ellos y nadie lo verificó. Encima, casi nadie puede probarlo.
+Martín: Si querés que sigamos alguna de las dos, avisanos.
+Lucía: Eso fue Radar IA. Gracias por escuchar, y que pases una muy linda Nochebuena.

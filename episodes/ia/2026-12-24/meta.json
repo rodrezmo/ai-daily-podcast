@@ -1,0 +1,40 @@
+{
+  "title": "Radar IA, 24 de diciembre: la constitución v2 de Claude, safehttpx y cuántas pymes argentinas ya usan IA, y más",
+  "summary": "Anthropic publica la versión 2 de la constitución de Claude, más corta y con guía para trabajar con otros agentes. Una encuesta muestra cuántas firmas y pymes argentinas ya usan IA, y Simon Willison evalúa safehttpx. Además: los modos agénticos de OpenAI, Datasette Edit y Datasette Files.",
+  "stories": [
+    {
+      "title": "Anthropic actualiza la constitución de Claude (v2): más corta, sin 'corrigibilidad' y con guía para trabajar con otros agentes",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+    },
+    {
+      "title": "Evaluación de safehttpx: cómo pedir URLs de usuarios sin abrir SSRF, con datos de memoria",
+      "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/"
+    },
+    {
+      "title": "Argentina y la IA: 41,6% de firmas industriales y de software ya usa al menos una tecnología; 26% de las pymes la usa regularmente",
+      "url": "https://www.paralelo32.com.ar/inteligencia-artificial-argentina-se-posiciona-entre-los-lideres-regionales-y-amplia-su-aplicacion"
+    },
+    {
+      "title": "OpenAI: Persistent Mode, Skydive y Dots, tres modos agénticos explicados por su líder de experiencia de desarrollo",
+      "url": "https://latent.space/p/openai-agentic-modes/"
+    },
+    {
+      "title": "Datasette Edit: editor en el navegador para crear y limpiar archivos SQLite, con IA opcional",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/"
+    },
+    {
+      "title": "Datasette Files: almacenamiento y gestión de archivos en SQLite, disco u object storage (Advent Day 21)",
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/"
+    }
+  ],
+  "discarded": [
+    {
+      "title": "Anthropic publica dos informes técnicos sobre cómo alinea a Claude (entrenamiento y evaluaciones)",
+      "url": "https://www.anthropic.com/research/aligning-claude"
+    },
+    {
+      "title": "OpenAI lanza Voyager: acceso anticipado a GPT-Ada para socios seleccionados",
+      "url": "https://openai.com/index/voyager/"
+    }
+  ]
+}
