@@ -2339,6 +2339,36 @@
       "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
       "title": "METR evalúa los sistemas de control y monitoreo de agentes internos de Anthropic",
       "date": "2026-12-23"
+    },
+    {
+      "url": "https://anthropic.com/news/updating-claudes-constitution",
+      "title": "Anthropic actualiza la constitución de Claude (v2): más corta, sin 'corrigibilidad' y con guía para trabajar con otros agentes",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation",
+      "title": "Evaluación de safehttpx: cómo pedir URLs de usuarios sin abrir SSRF, con datos de memoria",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://paralelo32.com.ar/inteligencia-artificial-argentina-se-posiciona-entre-los-lideres-regionales-y-amplia-su-aplicacion",
+      "title": "Argentina y la IA: 41,6% de firmas industriales y de software ya usa al menos una tecnología; 26% de las pymes la usa regularmente",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://latent.space/p/openai-agentic-modes",
+      "title": "OpenAI: Persistent Mode, Skydive y Dots, tres modos agénticos explicados por su líder de experiencia de desarrollo",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit",
+      "title": "Datasette Edit: editor en el navegador para crear y limpiar archivos SQLite, con IA opcional",
+      "date": "2026-12-24"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files",
+      "title": "Datasette Files: almacenamiento y gestión de archivos en SQLite, disco u object storage (Advent Day 21)",
+      "date": "2026-12-24"
     }
   ]
 }
