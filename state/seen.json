@@ -2369,6 +2369,36 @@
       "url": "https://simonwillison.net/2026/Dec/21/datasette-files",
       "title": "Datasette Files: almacenamiento y gestión de archivos en SQLite, disco u object storage (Advent Day 21)",
       "date": "2026-12-24"
+    },
+    {
+      "url": "https://anthropic.com/news/claude-opus-5-6-and-sonnet-5-6",
+      "title": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 con los mismos precios que la versión anterior",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+      "title": "Simon Willison actualiza llm-anthropic para usar Claude 5.6 desde la línea de comandos",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "title": "Boris Cherny: Claude escribe casi todo el código que se integra en Anthropic",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://infobae.com/tecno/2026/12/24/india-investiga-a-meta-por-bloquear-a-asistentes-de-ia-rivales-en-whatsapp-mientras-permite-el-suyo",
+      "title": "India investiga a Meta por bloquear asistentes de IA rivales en WhatsApp mientras permite el suyo",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://infobae.com/tecno/2026/12/24/no-sabes-programar-google-antigravity-convierte-tus-ideas-en-webs-o-apps-desde-tu-celular",
+      "title": "Google Antigravity lanza app móvil para supervisar agentes que construyen webs y apps",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "title": "Defensores de la IA abierta se organizan en Washington contra la TRACE Act",
+      "date": "2026-12-25"
     }
   ]
 }
