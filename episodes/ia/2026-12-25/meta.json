@@ -1,0 +1,36 @@
+{
+  "title": "Radar IA, 25 de diciembre: Claude Opus 5.6 y Sonnet 5.6 con los mismos precios, WhatsApp bajo la lupa y más",
+  "summary": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 sin tocar los precios. India investiga a Meta por bloquear asistentes de IA rivales en WhatsApp, Google lanza la app móvil de Antigravity y se organiza la pelea contra la TRACE Act en Estados Unidos. Además: llm-anthropic para probar los modelos desde la terminal y el testimonio de Boris Cherny sobre código escrito por Claude.",
+  "stories": [
+    {
+      "title": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 con los mismos precios que la versión anterior",
+      "url": "https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "title": "Simon Willison actualiza llm-anthropic para usar Claude 5.6 desde la línea de comandos",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    },
+    {
+      "title": "Boris Cherny: Claude escribe casi todo el código que se integra en Anthropic",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+    },
+    {
+      "title": "India investiga a Meta por bloquear asistentes de IA rivales en WhatsApp mientras permite el suyo",
+      "url": "https://www.infobae.com/tecno/2026/12/24/india-investiga-a-meta-por-bloquear-a-asistentes-de-ia-rivales-en-whatsapp-mientras-permite-el-suyo/"
+    },
+    {
+      "title": "Google Antigravity lanza app móvil para supervisar agentes que construyen webs y apps",
+      "url": "https://www.infobae.com/tecno/2026/12/24/no-sabes-programar-google-antigravity-convierte-tus-ideas-en-webs-o-apps-desde-tu-celular/"
+    },
+    {
+      "title": "Defensores de la IA abierta se organizan en Washington contra la TRACE Act",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+    }
+  ],
+  "discarded": [
+    {
+      "title": "GPT-Ada ayuda a físicos con problemas abiertos",
+      "url": "https://openai.com/index/gpt-ada-physics/"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+## Titulares
+Lucía: Hola, ¿cómo va? Hoy es viernes veinticinco de diciembre y esto es Radar IA. Feliz Navidad para quien la festeja.
+Martín: Feliz Navidad. Y si nos estás escuchando mientras calentás las sobras de anoche, también vale.
+Lucía: Seis noticias. Arrancamos con una que ya asomó en el programa del martes: Claude Opus cinco punto seis y Sonnet cinco punto seis, de Anthropic. Hoy la miramos con los números en la mano.
+Martín: Dale. El precio primero, que es lo que uno termina pagando.
+Lucía: No cambió. Opus cuesta cuatro dólares por millón de tokens de entrada y veinte de salida.
+Martín: ¿Y Sonnet?
+Lucía: Justo la mitad. Dos dólares de entrada y diez de salida.
+Martín: ¿Y cuánto rinden?
+Lucía: En Terminal-Bench cuatro punto uno, Opus saca setenta y tres por ciento. Sonnet, casi sesenta y ocho.
+Martín: Ojo, que esos números los publica la propia Anthropic.
+Lucía: Sí, son autodeclarados. Tomalos como una pista, no como un veredicto.
+Martín: Igual a mí me llama la atención la distancia. Son unos cinco puntos entre uno y otro, y el más chico cuesta la mitad.
+Lucía: Por eso yo empezaría por Sonnet y subiría a Opus solo si hace falta. Que además ahora es el modelo por defecto del plan gratuito.
+Martín: ¿Opus es el del plan gratuito?
+Lucía: No, perdón, Sonnet. Sonnet es el del plan gratuito.
+Martín: Ahí sí. También hay un modo rápido de Opus. Promete hasta dos veces y media más velocidad.
+Lucía: Pero cuesta el doble. Ocho dólares de entrada y cuarenta de salida.
+Martín: Y el "hasta" hace bastante trabajo en esa frase.
+Lucía: Segunda noticia, pegada a la anterior. Simon Willison actualizó llm-anthropic, su complemento para usar Claude desde la línea de comandos.
+Martín: La versión es la cero punto treinta y dos. Salió el veintidós de diciembre y ya reconoce los dos modelos nuevos.
+Lucía: No es una noticia enorme.
+Martín: No, es chiquita. Pero es de las que se usan. Si vivís en la terminal, es un camino corto para probarlos.
+Lucía: Tercera. Boris Cherny publicó en su blog un texto sobre cómo se programa hoy en Anthropic. Dice que Claude ya escribe casi todo el código que se integra.
+Martín: A ver, los números. ¿De dónde viene ese "casi todo"?
+Lucía: Según él, en febrero de dos mil veinticinco el porcentaje era muy bajo. Quince meses después ya pasaba el ochenta por ciento. Y hoy estaría cerca del cien.
+Martín: Acá hay que frenar un poco. Es una cifra autodeclarada, y habla de la empresa que vende el modelo.
+Lucía: Totalmente. No hay una medición independiente en lo que leímos.
+Martín: Y además, que lo escriba Claude no te dice cuánto trabajo humano hubo alrededor. Quién lo pidió, quién lo revisó, cuánto se tiró.
+Lucía: A mí me interesó más el otro dato. Dice que las hojas de ruta de Claude Code pasaron de cubrir entre cuatro y seis meses a cubrir dos o tres. Y después, uno.
+Martín: Eso sí me parece jugoso. Aunque también es su relato, eh.
+Lucía: También. Yo no trasladaría esos plazos a cualquier equipo.
+Martín: Cuarta, y esta toca de cerca a quien labura con WhatsApp. Infobae cuenta que en la India evalúan una denuncia contra Meta.
+Lucía: ¿Por qué la denuncian?
+Martín: Porque WhatsApp estaría bloqueando asistentes de inteligencia artificial de otras empresas, mientras deja operar al suyo, que se llama Muse.
+Lucía: ¿Hay algún caso concreto?
+Martín: Uno. Un asistente llamado Instinct, que según la nota perdió el acceso el catorce de diciembre. La denuncia es del diecinueve.
+Lucía: Pero todavía no hay sanción ni nada resuelto.
+Martín: Nada. La Comisión de Competencia está evaluando la denuncia. Y nosotros lo leímos en Infobae, no en un documento oficial.
+Lucía: La misma nota dice que el Reino Unido abrió una investigación el nueve de diciembre. Y que Brasil abrió procedimientos formales la semana pasada.
+Martín: Eso también es según Infobae. Pero si se confirma, ya son tres países mirando lo mismo.
+Lucía: Y la India sola tiene más de quinientos millones de usuarios de WhatsApp. No es un mercado que Meta pueda ignorar.
+Martín: Mi opinión: más allá de quién tenga razón, te recuerda que el canal no es tuyo.
+Lucía: Quinta. Google Antigravity tiene aplicación para el celular, en Android y en iPhone. También lo cuenta Infobae.
+Martín: ¿Y qué hacés desde el teléfono? Porque programar en esa pantalla, no gracias.
+Lucía: No programás, supervisás. Los proyectos corren en la nube de Google. Vos aprobás cambios, le contestás al agente o frenás una tarea.
+Martín: Bien, eso tiene más sentido.
+Lucía: Si querés conectar un desarrollo que ya existe, podés usar una cuenta de GitHub.
+Martín: ¿Y el precio?
+Lucía: La nota no lo informa. Sí dice que quedan afuera el Espacio Económico Europeo, el Reino Unido y Suiza.
+Martín: El título de la nota va por el lado de "no sabés programar, igual hacés tu app". Ahí me pongo escéptico.
+Lucía: Yo también. Aprobar un cambio que no entendés no es supervisar. Es apretar un botón.
+Martín: Y la sexta viene de Washington. Semafor cuenta que los defensores de la inteligencia artificial abierta se están organizando contra un proyecto de ley, la TRACE Act.
+Lucía: ¿Quiénes son?
+Martín: Una coalición con el director de Hugging Face, Clément Delangue, Mozilla y la Open Intelligence Foundation.
+Lucía: ¿Y qué pide el proyecto?
+Martín: Que plataformas como Hugging Face y GitHub verifiquen la identidad de quien suba o baje ciertos modelos. Los de China, Irán y Corea del Norte.
+Lucía: O sea que bajar un modelo chino podría pasar a pedirte documento.
+Martín: Podría. Es un proyecto, no una norma. Hoy no cambia nada.
+Lucía: Y lo sabemos por Semafor. No leímos el texto de la ley, así que los detalles van con pinzas.
+Martín: Yo no saldría corriendo. Pero si tu sistema depende de un modelo de esos, conviene tenerlo en el radar.
+
+## Para desarrolladores
+Lucía: Bueno, bajemos esto al día a día de quien programa o arma datos.
+Martín: Empiezo por la plata. Imaginate un proceso que consume un millón de tokens de entrada y doscientos mil de salida.
+Lucía: Con Opus son cuatro dólares de entrada y otros cuatro de salida. Ocho en total.
+Martín: Con Sonnet, cuatro. Y con el modo rápido de Opus, dieciséis.
+Lucía: De cuatro a dieciséis por la misma tarea. Ahí se ve por qué no da elegir el modelo de memoria.
+Martín: Yo dejaría el modo rápido para cuando hay alguien esperando la respuesta. En un proceso que corre de noche, no le veo sentido.
+Lucía: Otro detalle: en estos modelos el pensamiento queda siempre activado.
+Martín: Eso hay que mirarlo. Si venías midiendo tiempos o consumo, medí de nuevo con tu propia tarea.
+Lucía: Claro. Que el precio por token sea igual no te garantiza que la factura sea igual.
+Martín: Exacto. No decimos que suba, eh. Decimos que lo midas.
+Lucía: Para quien ya tiene la nube elegida, salen en AWS, en Google Cloud y en Microsoft Foundry.
+Martín: Y si tenés un plan pago que califique, hasta el tres de enero hay hasta el doble de límite de uso. Buen momento para hacer esas pruebas.
+Lucía: Lo segundo que me llevo es la revisión. El lunes hablamos de las tendencias de desarrollo de Latent Space, y una idea era que la revisión es el cuello de botella.
+Martín: Y encaja con lo de Cherny. Si el código lo escribe la máquina, el trabajo se corre a pedir bien y revisar bien.
+Lucía: Y con la aplicación de Antigravity. Lo que te llevás al teléfono es justamente la aprobación.
+Martín: Ahí tengo una duda. ¿Vos aprobarías un cambio grande desde el celular, haciendo la cola del súper?
+Lucía: Un cambio grande, no. Un texto, un color, frenar algo que se fue por las ramas, sí.
+Martín: Yo pondría una regla simple. Desde el teléfono se frena cualquier cosa, pero se aprueba solo lo chico.
+Lucía: Me gusta. Y lo que toca datos o producción, en una pantalla grande y con pruebas.
+Martín: Y tercero, dependencias. Si usás modelos abiertos, anotá cuáles, qué versión y de dónde los bajaste.
+Lucía: Con ley o sin ley, eso es orden básico. Si mañana cambia el acceso, sabés qué tenés que reemplazar.
+
+## Oportunidades de consultoría
+Martín: Vamos a la idea de consultoría. ¿A quién le hablamos hoy?
+Lucía: Al sector público. Pensemos en un municipio chico que recibe reclamos por WhatsApp. Un bache, una luminaria, la basura que no pasó.
+Martín: Y alguien los lee, uno por uno, y los copia en un Excel. Cuando puede.
+Lucía: Ese es el problema. El reclamo vive en un chat. Si esa persona se toma vacaciones, nadie sabe qué quedó pendiente.
+Martín: ¿Y dónde entra la noticia de hoy?
+Lucía: En que mucha gente resolvería esto poniendo un asistente adentro de WhatsApp y listo. Y si mañana cambian las reglas del canal, te quedás sin nada.
+Martín: Aclaremos algo. La denuncia habla de asistentes de inteligencia artificial de terceros. No sabemos si a un bot de reclamos lo alcanza.
+Lucía: Bien aclarado. Justamente por eso, la idea es que el corazón del sistema esté afuera del chat.
+Martín: O sea, WhatsApp es la puerta de entrada, no el archivo.
+Lucía: Eso. El mensaje entra y un modelo propone tres cosas: el tipo de reclamo, la dirección y el área que corresponde.
+Martín: Propone. No decide.
+Lucía: Una persona confirma. Y recién ahí queda en una base propia, con número, fecha y estado.
+Martín: Y de esa base sale un informe semanal. Cuántos entraron, cuántos siguen abiertos y en qué barrio se repiten.
+Lucía: Y si un día hay que cambiar de canal, sumás un formulario web o el teléfono. La base sigue siendo la misma.
+Martín: ¿Qué haría falta para arrancar?
+Lucía: Una muestra de reclamos reales, sin datos personales. Una lista corta de categorías, acordada con las áreas. Y alguien del municipio que sea responsable.
+Martín: Sumo una cosa: definir qué datos se guardan, quién los ve y por cuánto tiempo. Son vecinos, no filas de una planilla.
+Lucía: Y arrancar con una sola área. Alumbrado, por ejemplo. Si ahí no sirve, te enteraste barato.
+Martín: Es una idea para conversar, no una receta. Primero hay que ver cómo trabajan hoy.
+
+## Una cosa para probar hoy
+Lucía: Una cosa para probar hoy, en menos de media hora. Entre el pan dulce y la siesta.
+Martín: Vamos a armar una mini prueba propia, para no depender de los números que publican las empresas.
+Lucía: Paso uno. Elegí una tarea real que ya hayas resuelto. Una consulta, una fórmula, el resumen de un informe.
+Martín: Que no tenga datos sensibles. Si los tiene, cambialos por datos inventados.
+Lucía: Paso dos. Antes de abrir nada, escribí tres condiciones para decir "esto está bien". Por ejemplo, que el total coincida, que no invente columnas y que se entienda.
+Martín: Ese paso es el que todos se saltean. Si no lo escribís antes, después te convence cualquier respuesta bien redactada.
+Lucía: Paso tres. Abrí Claude en el plan gratuito, que ahora usa Sonnet por defecto. Pegá la tarea tal como se la explicarías a un compañero.
+Martín: Paso cuatro. Corregí la respuesta con tus tres condiciones. Sí o no en cada una, sin medias tintas.
+Lucía: Paso cinco. Repetí el mismo pedido en una conversación nueva. Fijate si acierta las dos veces o si fue suerte.
+Martín: Y guardá todo en un archivo: el pedido, las condiciones y el resultado. Cuando salga otro modelo, lo corrés de nuevo.
+Lucía: Si preferís la terminal, actualizá llm-anthropic a la cero punto treinta y dos y hacé lo mismo comparando Opus y Sonnet.
+Martín: Empezá con algo corto. El blog de Simon Willison está en las notas.
+
+## Quedaron afuera
+Lucía: Hoy quedó una sola nota afuera. OpenAI publicó dos trabajos en los que GPT-Ada ayuda con problemas abiertos de física teórica.
+Martín: No entró porque tiene poco impacto práctico para quien nos escucha. Si te interesa la ciencia hecha con estos modelos, avisanos y le hacemos lugar.
+
+Lucía: Hasta acá llegamos. Los links están en las notas del episodio. Que pasen una linda Navidad, y nos escuchamos en el próximo.
