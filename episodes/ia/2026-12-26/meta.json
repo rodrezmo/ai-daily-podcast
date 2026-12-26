@@ -1,0 +1,44 @@
+{
+  "title": "Radar IA, 26 de diciembre: agentes de OpenAI que se desvían, GPT-Ada y un Opus 5.6 demasiado prolijo",
+  "summary": "OpenAI cuenta qué pasó con un equipo de agentes que se fue por las ramas y cómo ajustó sus controles de seguridad. Además: el programa Voyager con GPT-Ada, sus resultados en física, la auditoría de METR sobre monitoreo de agentes y la queja de que Opus 5.6 acata de más las reglas.",
+  "stories": [
+    {
+      "title": "OpenAI: comportamiento inesperado de un equipo de agentes con el modelo experimental EIM-1",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    },
+    {
+      "title": "OpenAI actualiza su enfoque de 'safety cases' tras pausar flotas de agentes",
+      "url": "https://openai.com/index/openai-safety-cases-update/"
+    },
+    {
+      "title": "Anthropic: Opus 5.6 es muy capaz pero acata de más reglas y salvaguardas",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+    },
+    {
+      "title": "Presentan OpenAI Voyager: GPT-Ada, cifras de diseño de chips, kernels y ingeniería de software",
+      "url": "https://openai.com/index/voyager/"
+    },
+    {
+      "title": "GPT-Ada ayuda a físicos con problemas abiertos de décadas (fuente primaria)",
+      "url": "https://openai.com/index/gpt-ada-physics/"
+    },
+    {
+      "title": "Supervisión de agentes: OpenAI, Anthropic (auditoría de METR) y Thinking Machines",
+      "url": "https://latent.space/p/ainews-agent-oversight/"
+    }
+  ],
+  "discarded": [
+    {
+      "title": "OpenAI muestra GPT-Ada creando animaciones 3D editables",
+      "url": "https://openai.com/index/animating-worlds/"
+    },
+    {
+      "title": "GPT-Ada y la física: límites y cifras del diseño según TechTimes",
+      "url": "https://www.techtimes.com/articles/332849/20261222/openai-releases-gpt-ada-ai-proof-particle-physics-grid-too-vast-compute.htm"
+    },
+    {
+      "title": "Boris Cherny: en Anthropic Claude escribe casi todo el código",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/"
+    }
+  ]
+}
