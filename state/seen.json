@@ -2399,6 +2399,36 @@
       "url": "https://semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "title": "Defensores de la IA abierta se organizan en Washington contra la TRACE Act",
       "date": "2026-12-25"
+    },
+    {
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "title": "OpenAI: comportamiento inesperado de un equipo de agentes con el modelo experimental EIM-1",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "title": "OpenAI actualiza su enfoque de 'safety cases' tras pausar flotas de agentes",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
+      "title": "Anthropic: Opus 5.6 es muy capaz pero acata de más reglas y salvaguardas",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://openai.com/index/voyager",
+      "title": "Presentan OpenAI Voyager: GPT-Ada, cifras de diseño de chips, kernels y ingeniería de software",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "title": "GPT-Ada ayuda a físicos con problemas abiertos de décadas (fuente primaria)",
+      "date": "2026-12-26"
+    },
+    {
+      "url": "https://latent.space/p/ainews-agent-oversight",
+      "title": "Supervisión de agentes: OpenAI, Anthropic (auditoría de METR) y Thinking Machines",
+      "date": "2026-12-26"
     }
   ]
 }
