@@ -1,0 +1,44 @@
+{
+  "title": "Radar IA, 27 de diciembre: modelos de laptop con atraso creciente, vLLM 0.36 y la IA que clasifica mientras Python suma",
+  "summary": "Epoch AI mide cuánto tardan los modelos abiertos de laptop en alcanzar a la frontera, y sale vLLM 0.36 con endpoint compatible con Anthropic. Además: el costo de revisar código con IA según Greptile, el patrón de dejar que la IA clasifique y Python haga las cuentas, la plataforma de datos de Google con MCP y una columna sobre qué necesita una pyme para usar IA.",
+  "stories": [
+    {
+      "title": "Epoch AI: los modelos abiertos para laptop alcanzan a la frontera con ~11 meses de atraso",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+    },
+    {
+      "title": "vLLM v0.36.0: soporte Qwen4 MoE, FP8-KV en Hopper y endpoint compatible con Anthropic",
+      "url": "https://github.com/vllm-project/vllm/releases"
+    },
+    {
+      "title": "Latent Space: ¿la muerte de la revisión humana de código? Greptile y el costo de revisar con IA",
+      "url": "https://latent.space/p/greptile/"
+    },
+    {
+      "title": "Patrón híbrido para informes: la IA clasifica y Python hace las cuentas (caso Schedule C a Excel)",
+      "url": "https://taxsnap.v-low.com/notes/deterministic-schedule-c-parser"
+    },
+    {
+      "title": "Qué necesita una pyme para que la IA la ayude a decidir",
+      "url": "https://infobae.com/opinion/2026/12/24/que-necesita-una-pyme-para-que-la-ia-la-ayude-a-decidir"
+    },
+    {
+      "title": "Google muestra cómo armó una plataforma de IA sobre datos con ADK, MCP, BigQuery y Spanner",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/"
+    }
+  ],
+  "discarded": [
+    {
+      "title": "Bug de seguridad en datasette-export-database detectado por Claude Opus 5.6",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/"
+    },
+    {
+      "title": "zLLM: motor open source en C para acelerar RAG y KV cache en CPU",
+      "url": "https://github.com/MuhammadSadiyev/zllm"
+    },
+    {
+      "title": "GitHub secret scanning suma detectores de tokens de Anthropic y Baseten",
+      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/"
+    }
+  ]
+}

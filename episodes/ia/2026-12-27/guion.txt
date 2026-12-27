@@ -1,0 +1,128 @@
+## Titulares
+Lucía: Hola, ¿qué tal? Hoy es domingo veintisiete de diciembre y esto es Radar IA.
+Martín: Buen domingo. Hoy tenemos modelos que corren en una laptop, revisión de código por un dólar y una idea que se repite: que la IA no haga las cuentas.
+Lucía: Arranquemos por la laptop. Epoch AI midió cuánto tardan los modelos abiertos chicos en alcanzar a los mejores del mundo.
+Martín: ¿Chicos cuánto?
+Lucía: De menos de cuarenta mil millones de parámetros. O sea, los que entran en una MacBook Pro de cuarenta y ocho gigas.
+Martín: Que tampoco es la máquina que tiene cualquiera.
+Lucía: No, para nada. Y el atraso promedio desde enero de dos mil veinticuatro es de unos once meses.
+Martín: Dicho así suena muy bien. Lo que me frenó es la tendencia: la brecha se está agrandando.
+Lucía: Sí. En dos mil veinticuatro era de unos seis meses. Ahora, en diciembre, pasó los dieciséis.
+Martín: Más del doble. Así que eso de que lo local ya alcanzó a la frontera, según estos datos, no.
+Lucía: Y depende mucho de la tarea. En programación con agentes, el atraso es de entre cinco y siete meses.
+Martín: ¿Y en qué les va peor?
+Lucía: En saber cosas de memoria, sin conexión. Ahí son unos veintiocho meses.
+Martín: Mi lectura: para trabajar sobre un texto que vos le das, lo miraría en serio. Para preguntarle datos sueltos sin conexión, no.
+Lucía: Segunda noticia, y va pegada. Salió una versión nueva de vLLM, la cero punto treinta y seis.
+Martín: Para quien no lo usa: es un programa de código abierto para servir modelos en tu propia infraestructura.
+Lucía: Es grande: más de mil cambios, de más de cuatrocientas personas.
+Martín: A mí me interesa uno. Suma una entrada compatible con el formato de mensajes de Anthropic.
+Lucía: Traducilo.
+Martín: Si tenés una herramienta de agentes que ya habla ese formato, la podés apuntar a un modelo tuyo sin cambiar el cliente.
+Lucía: También suma soporte para Qwen cuatro, en su variante de mezcla de expertos.
+Martín: Y una mejora en cómo maneja la memoria de atención en las placas Hopper. Es una función nueva.
+Lucía: Entonces, si tenés esas placas, probalo aparte antes de pasarlo a producción.
+Martín: Tal cual.
+Lucía: Tercera. Latent Space entrevistó al CEO de Greptile, que hace revisión de código con IA. El título pregunta si murió la revisión humana.
+Martín: El título es bastante más grande que la evidencia.
+Lucía: Coincido. Él dice que su revisión básica, de un dólar, encuentra casi el setenta por ciento de los errores graves y críticos.
+Martín: ¿Medido por quién?
+Lucía: Por ellos, en su propia prueba.
+Martín: Bueno. Entonces es una cifra autorreportada, de alguien que vende el servicio. Y aun tomándola como buena, se le escapan tres de cada diez.
+Lucía: De los graves, encima.
+Martín: Lo que sí me parece valioso es lo del costo. Plantea qué pasa si le bajás el esfuerzo de razonamiento para llevar una revisión de ocho dólares a cincuenta centavos.
+Lucía: Y qué errores se pierden en el camino.
+Martín: Claro, y al menos pone la pregunta sobre la mesa. Cifra no da. El lunes hablamos de esto mismo: la revisión como cuello de botella del desarrollo con IA.
+Lucía: Cuarta noticia, y es la que más me gustó. Es el caso de alguien que dejó de pedirle a la IA que sume.
+Martín: Primero la etiqueta: lo publica taxsnap, un producto que vende justamente esa herramienta. Y está pensado para impuestos de Estados Unidos.
+Lucía: Bien aclarado. Igual, la idea sirve en cualquier lado. La IA solo clasifica cada gasto por comercio. Los totales los hace Python, con aritmética decimal exacta.
+Martín: ¿Y cuánto erraba cuando sumaba la IA?
+Lucía: Según el autor, con cuarenta y ocho ítems, se desviaba entre doce y cuatrocientos dólares.
+Martín: Eso es una planilla cortita.
+Lucía: Y con el sistema mixto, dice que el desvío fue cero.
+Martín: Ese cero no me sorprende, porque suma un programa. Ahora, cero error en la suma no quiere decir cero error en la clasificación.
+Lucía: Claro. Si pusiste un gasto en la categoría equivocada, el total da perfecto y está mal igual.
+Martín: Quinta. Una columna de opinión en Infobae sobre qué necesita una pyme para que la IA la ayude a decidir.
+Lucía: Es opinión, y no trae cifras.
+Martín: No, pero el argumento es sensato. Hoy podés consultar stock, ventas o cobranzas con IA desde el celular. La respuesta vale lo que valen tus datos.
+Lucía: El ejemplo que da es muy claro. Si las reservas están anotadas en una planilla, el sistema te puede decir que hay stock cuando ya está comprometido.
+Martín: Y lo que propone es bien terrenal. Definir cuándo se registra una reserva, y quién actualiza el inventario.
+Lucía: Me gusta porque ninguna de esas cosas necesita IA.
+Martín: El jueves contamos que el veintiséis por ciento de las pymes argentinas usa IA de forma regular. Esta columna sirve para pensar qué hay que ordenar antes.
+Lucía: Y la sexta. Google mostró cómo armó una plataforma interna de IA sobre los datos de la cadena de suministro de sus centros de datos.
+Martín: Escala Google, me imagino.
+Lucía: Más de cien fuentes de datos. Dicen que explorar cómo están armadas las tablas pasó de semanas a minutos.
+Martín: Ese número es de Google hablando de Google. Lo tomo con pinzas.
+Lucía: Yo también. Lo interesante es el diseño. La IA no consulta cualquier cosa. Hay una capa con las tablas autorizadas y los filtros obligatorios.
+Martín: ¿Y la consulta en sí?
+Lucía: Cada consulta SQL que escribe la IA se analiza antes de correr.
+Martín: Eso es lo que me llevo. No confían en que el modelo se porte bien: lo verifican con un programa.
+
+## Para desarrolladores
+Lucía: Pasemos a qué cambia para quien programa o arma datos. ¿Viste que hay un hilo entre la nota de los gastos y la de Google?
+Martín: Sí, es el mismo patrón. La IA interpreta, y un programa común calcula o controla.
+Lucía: Exacto. Y el control de las consultas se puede copiar.
+Martín: Google usa una biblioteca de Python que se llama sqlglot. Convierte la consulta en un árbol, y sobre ese árbol podés aplicar reglas.
+Lucía: Por ejemplo, ¿esta tabla está en la lista permitida? ¿Está puesto el filtro obligatorio? Si no, no corre.
+Martín: Y eso se puede hacer en chico.
+Lucía: Yo empezaría con una lista corta de tablas y un par de filtros. Guardados en un archivo, con control de versiones.
+Martín: Otro detalle del caso de los gastos: antes de mandarle nada a la IA, sacan los datos personales con expresiones regulares.
+Lucía: Está bien como primer filtro, pero no me quedaría tranquila solo con eso.
+Martín: No, yo tampoco. Un nombre escrito en un comentario libre se te puede pasar.
+Lucía: Y ahí entra lo de los modelos locales. Si el dato no puede salir de la empresa, la opción es un modelo abierto en tu equipo.
+Martín: Con vLLM como servidor, y ahora con la entrada compatible con Anthropic, podés probar tus herramientas de agentes contra ese modelo.
+Lucía: Pero con la expectativa bien puesta. Epoch dice que en programación con agentes están unos cinco a siete meses atrás.
+Martín: Y no los usaría como enciclopedia. Pasales siempre el documento o la tabla.
+Lucía: ¿Y con la revisión de código? ¿Vos qué harías?
+Martín: No usaría el mismo nivel para todo. Una revisión barata para los cambios de rutina, y una más profunda para lo que toca plata, permisos o datos.
+Lucía: Y una persona mirando esos cambios delicados.
+Martín: Sí, eso no lo saco. Y a la herramienta la probaría con errores que ya tuviste, a ver si los encuentra.
+
+## Oportunidades de consultoría
+Martín: Vamos a la idea de consultoría. Hoy, ¿para quién?
+Lucía: Para un estudio contable. Chico o mediano, de los que reciben los gastos de cada cliente como venga.
+Martín: Un Excel de uno, algo por WhatsApp de otro.
+Lucía: Y alguien del estudio que se sienta a clasificar renglón por renglón.
+Martín: ¿Y qué se automatiza?
+Lucía: Solo la primera clasificación. La IA lee la descripción de cada movimiento y propone una categoría, de una lista que define el estudio.
+Martín: Una lista cerrada, que no invente.
+Lucía: Eso. Y si no está segura, que lo marque como dudoso. Después, un programa común hace los totales.
+Martín: Y la salida es un Excel, donde ya trabajan. Una hoja con el detalle, otra con los totales y otra con los dudosos.
+Lucía: Y ahí entra la persona del estudio, que revisa los dudosos y firma. El criterio profesional sigue siendo suyo.
+Martín: Ojo, que las categorías del caso son de Estados Unidos.
+Lucía: Sí, se copia el método. Las reglas las pone el estudio.
+Martín: ¿Y qué haría falta para arrancar?
+Lucía: Tres cosas. La lista de categorías por escrito. Movimientos de meses pasados ya clasificados a mano, para comparar. Y una decisión sobre los datos personales.
+Martín: Qué se borra antes, y si el modelo corre afuera o en una máquina del estudio.
+Lucía: Yo arrancaría con un solo cliente y un solo mes ya cerrado. Comparás lo que propuso la IA con lo que hizo la persona.
+Martín: Y si no coincide lo suficiente, lo sabés temprano.
+Lucía: Tal cual. También puede salir que el problema era otro: que los datos llegan tarde o incompletos. Eso la IA no lo arregla.
+Martín: Como decía la columna de Infobae: primero el orden.
+
+## Una cosa para probar hoy
+Martín: Para probar hoy, bajemos eso a algo que se hace en menos de media hora. Con una planilla y el asistente que ya uses.
+Lucía: Dale. ¿Qué necesito?
+Martín: Primer paso: armá una lista de unos cuarenta gastos, con descripción e importe. Pueden ser tuyos o inventados.
+Lucía: Si son reales, sacá antes nombres, números de cuenta y todo lo que identifique a alguien.
+Martín: Segundo paso: escribí cinco o seis categorías. Comida, transporte, servicios, lo que te sirva. Y agregá una que se llame dudoso.
+Lucía: Tercero, me imagino, le paso la lista a la IA.
+Martín: Sí, pero primero hacé la prueba mala. Pedile que clasifique y que además te dé el total de cada categoría. Guardá esa respuesta.
+Lucía: Para tener con qué comparar.
+Martín: Claro. Cuarto: abrí una conversación nueva. Pasale solo las descripciones, sin los importes, numeradas.
+Lucía: Y ahí le pido una categoría por renglón, de mi lista, y nada más.
+Martín: Eso. Y que ponga dudoso si no está segura.
+Lucía: Quinto: pego las categorías al lado de los importes en la planilla y sumo con una fórmula. Un sumar si, o una tabla dinámica.
+Martín: Y sexto, comparás los totales de la IA con los de la planilla. Si no dan igual, fijate si falló la suma o si cambió la clasificación.
+Lucía: Capaz que coinciden, eh.
+Martín: Puede pasar. Pero en la planilla podés rastrear de dónde sale cada total. En la respuesta del chat, no tanto.
+Lucía: Y no te olvides de mirar las categorías a mano. La suma perfecta no te salva de una mala clasificación.
+
+## Quedaron afuera
+Lucía: Cerramos con lo que quedó afuera. Por ejemplo, un error de seguridad en un complemento de Datasette, el que exporta bases de datos.
+Martín: Un nombre de archivo malicioso podía terminar ejecutando código. Lo encontró Claude Opus cinco punto seis y ya está corregido. No entró porque es un complemento puntual, y de ese modelo ya hablamos esta semana.
+Lucía: Otra: zLLM, un motor en C que promete acelerar mucho las consultas sobre documentos, sin placa de video.
+Martín: Dice que va de trece a veintiuna veces más rápido en una parte del proceso. Pero los números son del propio proyecto, que tiene veintiuna estrellas en GitHub. Muy temprano.
+Lucía: Y la última: GitHub ahora detecta credenciales de Anthropic y de Baseten que se te escapen en el código.
+Martín: Es gratis en repositorios públicos. Sirve, pero es un cambio chico.
+Lucía: Si alguno te interesa, avisanos y lo sumamos. Los links están en las notas.
+Martín: Gracias por escuchar, buen domingo y hasta mañana.
