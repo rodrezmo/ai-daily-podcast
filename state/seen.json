@@ -2429,6 +2429,36 @@
       "url": "https://latent.space/p/ainews-agent-oversight",
       "title": "Supervisión de agentes: OpenAI, Anthropic (auditoría de METR) y Thinking Machines",
       "date": "2026-12-26"
+    },
+    {
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "title": "Epoch AI: los modelos abiertos para laptop alcanzan a la frontera con ~11 meses de atraso",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://github.com/vllm-project/vllm/releases",
+      "title": "vLLM v0.36.0: soporte Qwen4 MoE, FP8-KV en Hopper y endpoint compatible con Anthropic",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://latent.space/p/greptile",
+      "title": "Latent Space: ¿la muerte de la revisión humana de código? Greptile y el costo de revisar con IA",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://taxsnap.v-low.com/notes/deterministic-schedule-c-parser",
+      "title": "Patrón híbrido para informes: la IA clasifica y Python hace las cuentas (caso Schedule C a Excel)",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://infobae.com/opinion/2026/12/24/que-necesita-una-pyme-para-que-la-ia-la-ayude-a-decidir",
+      "title": "Qué necesita una pyme para que la IA la ayude a decidir",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+      "title": "Google muestra cómo armó una plataforma de IA sobre datos con ADK, MCP, BigQuery y Spanner",
+      "date": "2026-12-27"
     }
   ]
 }
