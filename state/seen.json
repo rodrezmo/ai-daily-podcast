@@ -2459,6 +2459,36 @@
       "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
       "title": "Google muestra cómo armó una plataforma de IA sobre datos con ADK, MCP, BigQuery y Spanner",
       "date": "2026-12-27"
+    },
+    {
+      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
+      "title": "GitHub secret scanning suma detectores de Anthropic, Baseten, LogicMonitor y Stone Pagamentos",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://github.blog/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
+      "title": "Copilot para JetBrains: disparador cron en Automations, sesiones remotas y elicitation de MCP",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
+      "title": "Simon Willison: cómo arma y publica plugins de Datasette con Claude Code (Datasette Advent, día 25)",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "title": "Intel presenta la GPU D270 con hasta 480 GB de LPDDR5X para inferencia de modelos grandes",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "title": "Epoch AI: los chips de Nvidia usan entre 6% y 9% de la capacidad mundial de litografía EUV",
+      "date": "2026-12-28"
+    },
+    {
+      "url": "https://github.com/MuhammadSadiyev/zllm",
+      "title": "zLLM: motor de inferencia local en C y CUDA con cuantización de 3 bits",
+      "date": "2026-12-28"
     }
   ]
 }
