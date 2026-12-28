@@ -1,0 +1,126 @@
+## Titulares
+Lucía: Buen día. Hoy es lunes veintiocho de diciembre de dos mil veintiséis y esto es Radar IA. Soy Lucía.
+Martín: Y yo soy Martín. Hoy hay seis noticias, varias de herramientas y dos de fierros. Y un par de números para agarrar con pinzas.
+Lucía: Empecemos por una chiquita pero útil. GitHub sumó cuatro detectores a su escaneo de secretos.
+Martín: O sea, el sistema que busca claves que alguien subió sin querer al repositorio.
+Lucía: Ese mismo. Los nuevos son Anthropic, Baseten, LogicMonitor y Stone Pagamentos, que es un proveedor de pagos brasileño.
+Martín: ¿Y cambia algo o es solo una lista más larga?
+Lucía: Cambia para los tokens O Auth de Anthropic. Quedan bloqueados por defecto con la protección de push.
+Martín: Eso es lo que importa. No te avisa después, te frena antes de que la clave llegue al repositorio.
+Lucía: Con Baseten es distinto. Si aparece una clave en un repositorio público, se le reporta al proveedor para que la revoque o la rote.
+Martín: ¿Y cuánto cuesta?
+Lucía: En repositorios públicos es gratis. En los privados de organizaciones hace falta GitHub Secret Protection.
+Martín: Para mí es la noticia más útil del día. No es vistosa, pero evita un problema muy concreto.
+Lucía: Seguimos con GitHub. El jueves salió una actualización de Copilot para los entornos de JetBrains.
+Martín: Acá lo interesante es el disparador cron. Podés programar tareas del agente para que corran a un horario.
+Lucía: Pero ojo, el cron está en preview.
+Martín: También podés revisar lo que pide el agente y responderle con un comentario.
+Lucía: Eso me gusta. Una respuesta con explicación sirve más que un "no" pelado.
+Martín: Y suma respuesta a los pedidos de información de servidores MCP. El servidor te pregunta algo que le falta y vos le contestás.
+Lucía: Lo que ya pasó a disponibilidad general son las aprobaciones asistidas. Y además se pueden excluir hosts internos del proxy.
+Martín: Suena aburridísimo, pero al que trabaja detrás de un proxy corporativo le cambia la semana.
+Lucía: Mi opinión: está bien encaminado, pero yo no pondría nada crítico en un cron que todavía es preview.
+Martín: Coincido. Tercera. Simon Willison publicó el viernes cómo arma y publica plugins de Datasette con Claude Code.
+Lucía: Datasette es la herramienta para explorar y publicar datos. Venimos hablando bastante de ella. El miércoles contamos lo de las trazas para encontrar consultas lentas.
+Martín: Sí, es parte de su serie de Advent, y este es el día veinticinco. Hay un video y una nota con el flujo completo.
+Lucía: ¿Y qué tiene el flujo?
+Martín: Tres piezas. Una plantilla de cookiecutter para arrancar, GitHub Actions para publicar la versión, y Claude Code para generar el código.
+Lucía: Acá no hay un número para dar. Es un método.
+Martín: Y está bien que sea eso. El agente escribe el código, pero la estructura y la publicación ya están resueltas por otro lado.
+Lucía: Exacto. Vale más que una demo suelta, porque lo podés repetir.
+Martín: Vamos a los fierros. Intel presentó una placa que se llama D doscientos setenta, para correr modelos grandes.
+Lucía: El titular habla de hasta cuatrocientos ochenta gigas de memoria.
+Martín: Es memoria LPDDR cinco X. La placa consume trescientos cincuenta watts y se enfría por aire.
+Lucía: ¿Y qué tan rápido va?
+Martín: Con un modelo Qwen cuatro de treinta y cinco mil millones de parámetros, Intel habla de cerca de mil tokens por segundo en uso interactivo.
+Lucía: Y más de dos mil en modo de alto rendimiento.
+Martín: Sí, pero son pruebas internas del fabricante, con hardware de preproducción. Nadie de afuera las confirmó en lo que leímos.
+Lucía: Y hay algo que no cierra. El titular dice cuatrocientos ochenta gigas, pero las pruebas mencionan ciento sesenta gibibytes.
+Martín: ¿Y explican la diferencia?
+Lucía: No. No la explican, así que nosotros tampoco vamos a adivinar.
+Martín: Entonces, es una placa para seguir de cerca, no para decidir una compra con esos números.
+Lucía: Quinta. Epoch AI calculó cuánto de la capacidad mundial de litografía ultravioleta extrema usan los chips de Nvidia.
+Martín: Traducido: es la tecnología con la que se fabrican los chips más avanzados.
+Lucía: Eso. En dos mil veintiséis, Nvidia usó entre casi seis y casi nueve por ciento del total mundial.
+Martín: Dicho así parece poco.
+Lucía: Pero en dos mil veintitrés era cerca del uno por ciento.
+Martín: Ah, bueno. Ahí cambia la película.
+Lucía: Y este año su uso creció cerca de un setenta y dos por ciento, contra una capacidad global que creció alrededor de una cuarta parte.
+Martín: ¿Y la memoria? Porque siempre se habla de los procesadores.
+Lucía: La memoria de alto ancho de banda explica cerca del cincuenta y ocho por ciento, según Epoch.
+Martín: Para el primer semestre de dos mil veintisiete proyectan entre seis y once por ciento, más o menos. Es una proyección, con un rango amplio.
+Lucía: Me parece buen contexto. No te cambia el lunes, pero ayuda a entender por qué el cómputo y la memoria siguen siendo un cuello de botella.
+Martín: Y la última. Un motor de inferencia local que se llama zeta ele ele eme. Está escrito en C y CUDA.
+Lucía: Es de código abierto, con licencia Apache dos. Y comprime los modelos a tres bits.
+Martín: El dato: en una RTX cuarenta cincuenta, con seis gigas de memoria, corre un Qwen dos punto cinco de siete mil millones de parámetros.
+Lucía: ¿A qué velocidad?
+Martín: Llega a cincuenta y un tokens por segundo. Pero son números del propio proyecto.
+Lucía: Y solo con Qwen dos punto cinco. No hay verificación independiente.
+Martín: Tampoco encontramos fecha de publicación. Así que no te podemos decir si es de esta semana.
+Lucía: Interesante para experimentar. Para producción, yo esperaría a que lo pruebe alguien más.
+
+## Para desarrolladores
+Martín: Bueno, ¿qué cambia en el día a día? Yo arrancaría por las claves.
+Lucía: Sí. Si usás Anthropic en tus proyectos, fijate si tus repositorios tienen activa la protección de push.
+Martín: En los públicos no hay excusa, porque es gratis. En los privados de una organización, hay que ver si tienen Secret Protection.
+Lucía: Y una aclaración. El bloqueo por defecto que cuenta la nota es para los tokens O Auth de Anthropic. No asumas que cubre cualquier clave.
+Martín: Buen punto. El detector es una red, no un reemplazo de guardar bien los secretos.
+Lucía: Lo segundo es el cron de Copilot en JetBrains. ¿Para qué lo usarías?
+Martín: Para algo de bajo riesgo. Por ejemplo, que revise a la mañana los cambios del día anterior y me deje un resumen.
+Lucía: Es decir, que lea y cuente, pero que no toque nada.
+Martín: Claro. Si falla, me quedé sin un resumen. No me quedé sin una tabla.
+Lucía: Y si tenés servidores MCP internos detrás de un proxy, lo de excluir hosts te puede destrabar la conexión.
+Martín: Después está lo de Willison, que para gente de datos es lo más copiable.
+Lucía: ¿Aunque no uses Datasette?
+Martín: Aunque no lo uses. La idea es tener una plantilla, una publicación automática y recién ahí meter al agente.
+Lucía: Porque si cada herramienta chica arranca de cero, el agente te arma una estructura distinta cada vez.
+Martín: Y después, ¿quién mantiene eso? Vos.
+Lucía: En inferencia local, la lección de hoy es más de método. Hay dos noticias con números lindos, y las dos con números propios.
+Martín: Entonces medí con tu modelo, tu máquina y tus textos. Tokens por segundo solo no alcanza.
+Lucía: Sobre todo con tres bits. Yo compararía también la calidad de las respuestas, no solamente la velocidad.
+Martín: Ayer justo contamos otro dato de Epoch: los modelos abiertos para laptop llegan a la frontera con unos once meses de atraso.
+Lucía: Que para muchas tareas de clasificar o resumir puede estar bien. Pero hay que probarlo, no suponerlo.
+
+## Oportunidades de consultoría
+Lucía: Hoy dejemos descansar a la pyme. Pensemos en una institución pública, por ejemplo un área que recibe notas y reclamos.
+Martín: Contame el problema.
+Lucía: Entran pedidos por mail o por formulario. Alguien los lee uno por uno y los carga en un Excel, con tema, urgencia y área.
+Martín: Y a fin de mes, otra persona arma el informe con ese mismo Excel.
+Lucía: Tal cual. Y muchas veces tienen datos personales que no pueden mandar a un servicio en la nube.
+Martín: Ahí entra lo de los modelos locales.
+Lucía: Sí. La idea es un clasificador que corra en una máquina de la institución. Lee el texto y propone tema, urgencia y área.
+Martín: Propone. No decide.
+Lucía: Exacto, una persona confirma o corrige. Y esa corrección queda guardada, para saber en qué se equivoca.
+Martín: Y el informe mensual no lo escribiría el modelo. Los totales los haría con código común.
+Lucía: Es lo que mencionamos ayer: la IA clasifica y Python hace las cuentas.
+Martín: ¿Qué haría falta para arrancar?
+Lucía: Primero, una muestra de pedidos ya clasificados a mano. Sin eso no podés medir nada.
+Martín: Segundo, una lista de categorías acordada. Que suele ser más difícil que la parte técnica.
+Lucía: Tercero, una máquina con placa de video adecuada para el modelo que elijan, y alguien interno que se haga cargo.
+Martín: Y cuarto, hablar temprano con sistemas y con legales. Que corra local no resuelve por sí solo los permisos ni el resguardo de los datos.
+Lucía: Yo no lo armaría directamente sobre zeta ele ele eme, porque le falta verificación. Lo pondría como una opción más para comparar.
+Martín: Y empezaría con una prueba chica, sobre un solo tipo de trámite. Si no clasifica bien, se sabe rápido y se corta ahí.
+
+## Una cosa para probar hoy
+Martín: Para hoy, algo corto y sin instalar nada. Revisar la protección de push en un repositorio tuyo.
+Lucía: Media hora, como mucho. Elegí uno público, así no dependés de una licencia.
+Martín: Paso uno. Entrá al repositorio en GitHub y abrí la configuración.
+Lucía: Paso dos. En el menú, buscá la parte de seguridad. El nombre exacto puede variar, pero tiene que hablar de seguridad o de protección de secretos.
+Martín: Paso tres. Fijate que estén activos el escaneo de secretos y la protección de push. Si no están, activalos.
+Lucía: Paso cuatro. Andá a la solapa de seguridad del repositorio y mirá si hay alertas de secretos abiertas.
+Martín: Paso cinco. Si encontrás una clave real, primero revocala en el proveedor y generá otra.
+Lucía: Eso es clave. Borrar el archivo no alcanza, porque queda en el historial.
+Martín: Y por favor, no pruebes el bloqueo subiendo una clave verdadera.
+Lucía: Paso seis. Anotá qué repositorios te faltan revisar. Con diez minutos por semana lo vas cerrando.
+
+## Quedaron afuera
+Lucía: Vamos con lo que no entró. La primera: un error en un plugin de Datasette para exportar bases. Un nombre de archivo malicioso podía terminar ejecutando código.
+Martín: Ya está corregido, y según el autor lo encontró Opus cinco punto seis. Quedó afuera porque es del veintidós, no tiene identificador de vulnerabilidad y el único registro es un issue.
+Lucía: Segunda. El proyecto TRACE Act en Estados Unidos. Pediría a plataformas como Hugging Face y GitHub registrar a quienes suban o bajen ciertos modelos extranjeros.
+Martín: El viernes contamos que los defensores de la IA abierta se están organizando en contra. No entró porque está en comisión. No es ley.
+Lucía: Tercera. Un artículo sobre cómo parsear JSON en la placa de video, hecho en Rust.
+Martín: La idea es linda, pero es la primera parte de una serie y todavía no tiene mediciones. Si aparecen, lo miramos.
+Lucía: Y la cuarta: el balance de fin de año de Armin Ronacher sobre programar con agentes.
+Martín: Es una opinión, sin datos duros. Para leer con un mate, no para un titular.
+Lucía: Si querés que desarrollemos alguna, avisanos. Los links están en las notas.
+Martín: Eso fue Radar IA. Que tengas un buen lunes, y nos escuchamos mañana.

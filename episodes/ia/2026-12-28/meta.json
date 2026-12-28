@@ -1,0 +1,48 @@
+{
+  "title": "Radar IA, 28 de diciembre: secret scanning para claves de Anthropic, cron en Copilot para JetBrains y una GPU de Intel con números por confirmar",
+  "summary": "GitHub suma detectores de secretos, entre ellos tokens OAuth de Anthropic con bloqueo por defecto, y Copilot para JetBrains estrena disparador cron. Además: el flujo de Simon Willison para armar plugins de Datasette con Claude Code, la GPU D270 de Intel, el uso de litografía EUV por Nvidia según Epoch AI y el motor local zLLM. En consultoría, una idea de clasificación local para una institución pública.",
+  "stories": [
+    {
+      "title": "GitHub secret scanning suma detectores de Anthropic, Baseten, LogicMonitor y Stone Pagamentos",
+      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/"
+    },
+    {
+      "title": "Copilot para JetBrains: disparador cron en Automations, sesiones remotas y elicitation de MCP",
+      "url": "https://github.blog/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
+    },
+    {
+      "title": "Simon Willison: cómo arma y publica plugins de Datasette con Claude Code (Datasette Advent, día 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
+    },
+    {
+      "title": "Intel presenta la GPU D270 con hasta 480 GB de LPDDR5X para inferencia de modelos grandes",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
+    },
+    {
+      "title": "Epoch AI: los chips de Nvidia usan entre 6% y 9% de la capacidad mundial de litografía EUV",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+    },
+    {
+      "title": "zLLM: motor de inferencia local en C y CUDA con cuantización de 3 bits",
+      "url": "https://github.com/MuhammadSadiyev/zllm"
+    }
+  ],
+  "discarded": [
+    {
+      "title": "Opus 5.6 detectó un bug de ejecución de código en datasette-export-database (fix 0.3a3)",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/"
+    },
+    {
+      "title": "Proyecto TRACE Act en EE.UU.: verificación de identidad para descargar ciertos modelos de IA",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models"
+    },
+    {
+      "title": "Parsear JSON en la GPU: primera parte de una serie",
+      "url": "http://chunkofcoal.com/posts/gpu-json/"
+    },
+    {
+      "title": "Armin Ronacher: Endings and Beginnings, balance del año con agentes",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
+    }
+  ]
+}
