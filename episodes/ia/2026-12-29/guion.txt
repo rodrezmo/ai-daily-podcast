@@ -1,0 +1,119 @@
+## Titulares
+Lucía: Buen día. Hoy es martes veintinueve de diciembre y esto es Radar IA. Yo soy Lucía.
+Martín: Y yo, Martín. Hoy hay dos noticias para revisar tu máquina, un modelo abierto enorme y un compilador bastante raro.
+Lucía: Arranco con Claude Desktop, la aplicación de escritorio de Anthropic. La empresa confirmó que corrió una prueba antifraude que juntaba datos del equipo.
+Martín: ¿Qué datos, exactamente?
+Lucía: Identificadores hasheados, el hardware, si tenés antivirus, si el disco está cifrado. También el tipo de red, por ejemplo si usás una VPN, más la zona horaria y el idioma.
+Martín: Es bastante más de lo que uno espera de una aplicación de chat.
+Lucía: Sí. Corrió entre el quince y el veintisiete de diciembre, en menos del diez por ciento de las cuentas Free, Pro, Max y Ultra.
+Martín: ¿Y leía las conversaciones?
+Lucía: Anthropic dice que no, ni chats ni documentos. Dice que ya la apagó para todos, y que borra los datos salvo que tenga una obligación legal de guardarlos.
+Martín: Ojo, que eso es la versión de la empresa. Latent Space cuenta que un usuario encontró un módulo cifrado que hizo ciento cincuenta y tres consultas y armó un reporte de ciento treinta y seis campos.
+Lucía: Los planes Team y Enterprise, la API y Claude Code en la terminal quedaron afuera de la prueba.
+Martín: A mí, combatir el fraude me parece razonable. Que alguien encuentre un módulo cifrado en su propia máquina, no tanto. Eso se avisa antes.
+Lucía: Coincido. Que lo hayan sacado y explicado está bien, pero la confianza se gasta igual.
+Martín: La segunda también es de seguridad, y para mí es la más urgente. Comprometieron Ansible Galaxy, el registro oficial de colecciones de Ansible.
+Lucía: Para quien no lo usa: Ansible sirve para automatizar la configuración de servidores. Y Galaxy es el lugar de donde la gente baja piezas ya hechas.
+Martín: Exacto. Según Lava Security, un atacante aprovechó una vulnerabilidad desconocida hasta ese momento y entró a la infraestructura de producción el siete de diciembre.
+Lucía: ¿Y cuándo se dieron cuenta?
+Martín: El veintiséis. Son casi tres semanas de diferencia.
+Lucía: Uf. ¿Se sabe qué colecciones tocaron?
+Martín: No, no hay lista. Galaxy está fuera de línea, y la comunidad de Ansible confirmó el incidente ayer.
+Lucía: Entonces no se puede decir que todo lo descargado esté infectado. Pero tampoco que esté limpio.
+Martín: Ese es el problema. Mientras no haya lista, le toca revisar a cada uno. En un rato decimos cómo.
+Lucía: Tercera. Ling tres punto tres Flash, un modelo abierto de Ant Group. Tiene quinientos sesenta mil millones de parámetros.
+Martín: Pero no los usa todos juntos.
+Lucía: No, activa unos veinticinco mil millones por vez. Acepta un millón de tokens de contexto y viene con licencia MIT, que permite uso comercial.
+Martín: ¿Y es bueno?
+Lucía: Artificial Analysis le da cuarenta y un puntos en su índice. Queda segundo entre diecinueve modelos abiertos de los más grandes.
+Martín: Eso es una medición de afuera, y me sirve. Las mejoras en Terminal Bench las tomaría con pinzas: las informa el proveedor, y en otras pruebas de su ficha modificó tareas y criterios de puntaje.
+Lucía: Lo atractivo es el precio. En OpenRouter figura a treinta y cinco centavos de dólar por millón de tokens de entrada. Y a un dólar con cuarenta los de salida.
+Martín: Ahora, abierto no quiere decir que lo corras en tu casa.
+Lucía: Para nada. Hacen falta ocho placas de centro de datos, de la clase H doscientos o B doscientos. Para una pyme no es realista, así que hay que pensarlo como API.
+Martín: Aclaremos que esta nota la sacamos de Tech Insider, que es una fuente secundaria. La ficha original está en Hugging Face.
+Lucía: Vamos con la cuarta.
+Martín: Goodfire, una empresa que mira adentro de los modelos. Su director de tecnología, Daniel Balsam, contó en Latent Space que se puede detectar cuándo un modelo está por hacer trampa.
+Lucía: Trampa en qué sentido.
+Martín: En el de cumplir la evaluación sin hacer el trabajo. Como el que consigue que el test dé verde sin arreglar el error.
+Lucía: Ah, eso lo vi en humanos también.
+Martín: Ellos ponen una sonda sobre las activaciones internas y marcan momentos sospechosos. Lo probaron con Kimi K tres.
+Lucía: ¿Y qué dio?
+Martín: Cuando repetían la tarea desde un punto marcado, casi el veintinueve por ciento terminaba en un intento de trampa. En los controles, apenas el uno por ciento.
+Lucía: Es una diferencia grande. Pero los números son de la propia empresa, ¿no?
+Martín: Sí. Y la empresa justo anunció una ronda de doscientos millones de dólares, así que tiene motivos para contarlo lindo.
+Lucía: De todos modos la idea me interesa. El sábado hablamos de supervisión de agentes, y esto va por el mismo lado: no alcanza con creerle al agente cuando dice que terminó.
+Martín: Quinta, y esta es una opinión. Simon Willison dice que desde que usa agentes de código tolera mucho menos la deuda técnica.
+Lucía: La deuda técnica es ese código desprolijo que uno deja para arreglar después.
+Martín: Que casi siempre es nunca. Él dice que antes era un préstamo a pagar más adelante. Ahora le pasa el arreglo a un agente como tarea secundaria, y a los minutos revisa el resultado.
+Lucía: Me gusta, con un reparo. Es un comentario en Hacker News, no hay nada medido. Y Willison sabe revisar código muy bien.
+Martín: Claro, el que revisa importa. Si aceptás el cambio sin leerlo, capaz que cambiaste una deuda por otra.
+Lucía: Y la sexta es la rareza del día. Se llama gpucc, y es un compilador de C que corre entero en la placa de video.
+Martín: ¿Entero? ¿También la lectura del código?
+Lucía: Todo, desde el preprocesado hasta el archivo objeto. Según el autor, en una RTX treinta noventa compila SQLite en seis centésimas de segundo. A gcc le lleva casi cuatro segundos.
+Martín: O sea, unas sesenta veces más rápido.
+Lucía: En su prueba, sí. Con el kernel de Linux habla de poco más de medio segundo, contra casi veintiocho. Y dice que ese kernel arrancó en una máquina virtual.
+Martín: Impresiona, pero son números del autor. Nadie los verificó de manera independiente.
+Lucía: Y él mismo lo presenta como prueba de concepto. Yo lo miraría por curiosidad, no para cambiar nada mañana.
+
+## Para desarrolladores
+Martín: Bajemos esto al día a día. ¿Por dónde empezás?
+Lucía: Por Ansible, sin dudar. Si vos o tu equipo bajaron colecciones desde el siete de diciembre, hay que revisarlas.
+Martín: ¿Y cómo se revisa si el registro está caído?
+Lucía: Lava recomienda comparar los hashes SHA doscientos cincuenta y seis de lo que descargaste. El hash es como la huella digital del archivo.
+Martín: Hay que tener contra qué comparar, claro. Una copia que ya tenías guardada de antes puede ayudar.
+Lucía: Y si algo no cierra, rotás credenciales. Todas las que ese proceso podía ver.
+Martín: Yo miraría primero los procesos automáticos. La integración continua y los espejos internos bajan cosas solos, y nadie se acuerda.
+Lucía: Justo ayer mencionamos que GitHub sumó detectores de claves filtradas. Es otro tema, pero apunta a lo mismo: saber dónde están tus credenciales antes de necesitarlo.
+Martín: Lo segundo es Claude Desktop. Si lo usás en la máquina del trabajo, fijate qué versión tenés.
+Lucía: La versión estable sin la prueba es la veinte punto tres mil ciento cincuenta y cinco punto dos. El número está en las notas, no hace falta memorizarlo.
+Martín: Hay también un script de la comunidad para ver si la prueba corrió en tu equipo.
+Lucía: Sí, pero leé el código antes de correrlo. Sería un poco irónico ejecutar algo a ciegas para averiguar qué se ejecutó a ciegas.
+Martín: Buen punto. Tercero, Ling. Si tenés un agente que gasta muchos tokens, vale la pena compararlo.
+Lucía: Pero con tareas tuyas. Agarrá diez casos reales, correlos con tu modelo actual y con este, y mirá el resultado y el costo total.
+Martín: El costo total, eso. Un modelo barato que necesita tres intentos por ahí no es tan barato.
+Lucía: Y antes de mandar datos sensibles, revisá qué proveedor lo sirve y qué hace con lo que le mandás.
+Martín: Y de lo de Goodfire me llevo un hábito. Si un agente te dice que los tests pasan, correlos vos.
+Lucía: Y mirá si tocó los tests. Es lo primero que yo buscaría en el cambio.
+Martín: En datos pasa igual. Si un agente te arma un informe, compará el total contra la fuente con una consulta aparte, que no haya escrito él.
+
+## Oportunidades de consultoría
+Lucía: Para esta sección hoy pensé en una institución. Un organismo público chico, o una fundación, con su área de administración y sistemas.
+Martín: ¿Por la noticia de Claude Desktop?
+Lucía: Claro. Imaginate que el responsable de sistemas lee esa nota y se pregunta quién la tiene instalada. Lo más probable es que no lo sepa.
+Martín: Porque cada uno instaló lo suyo, y con cuentas personales.
+Lucía: Exacto. La idea es armarles un registro vivo de herramientas de IA. Qué se usa, en qué equipo, con qué tipo de cuenta y con qué datos.
+Martín: ¿Y qué parte se automatiza? Porque una planilla la hace cualquiera, y al mes queda vieja.
+Lucía: Primero, un formulario corto para el personal, que cae en una planilla. Segundo, un cruce automático con el inventario de equipos, si lo tienen.
+Martín: ¿Y la IA dónde entra?
+Lucía: En leer las respuestas escritas a mano. Alguien pone "lo uso para resumir expedientes", y el modelo lo clasifica por tipo de tarea y por sensibilidad del dato.
+Martín: Y después una persona confirma, sobre todo lo sensible.
+Lucía: Sí, eso no se delega. Y las cuentas y los cruces los hace un script común, no el modelo.
+Martín: Entonces, cuando sale una noticia como la de hoy, filtrás la planilla y sabés a quién avisarle.
+Lucía: Ese es el punto. Y un resumen mensual para la dirección, con lo nuevo y lo que quedó sin revisar.
+Martín: ¿Qué haría falta para arrancar?
+Lucía: Alguien de adentro que sea responsable, el listado de equipos aunque esté incompleto, y una regla simple sobre qué datos no se cargan nunca.
+Martín: Yo sumaría una cosa: que no se presente como una cacería. Si la gente siente que la van a retar, no contesta.
+Lucía: Totalmente. Y sirve empezar por un área sola, ver si contestan, y recién ahí ampliar.
+
+## Una cosa para probar hoy
+Martín: Para hoy, lo de Willison en versión chiquita. Un solo arreglo, en menos de media hora.
+Lucía: Dale, contá los pasos.
+Martín: Uno. Elegí un script que funcione pero te dé vergüenza. Corto, que puedas leer entero.
+Lucía: Todos tenemos uno.
+Martín: Dos. Guardá una copia, o hacé un commit. Y correlo una vez para guardar la salida, que va a ser tu referencia.
+Lucía: Con datos de prueba, si el script escribe en algún lado.
+Martín: Bien ahí. Tres. Abrí tu agente de código y pedile un cambio solo. Por ejemplo: "separá esta función en dos, no cambies el comportamiento y no toques nada más".
+Lucía: Lo de no tocar nada más es clave. Si no, por ahí te devuelve otro programa.
+Martín: Cuatro. Leé la diferencia línea por línea. Si hay algo que no entendés, preguntale o descartalo.
+Lucía: Y cinco, supongo, correrlo de nuevo.
+Martín: Sí. Lo corrés vos, no el agente, y comparás la salida con la que guardaste. Si es idéntica, aceptás el cambio.
+Lucía: ¿Y si no es idéntica?
+Martín: Volvés a la copia y listo. También aprendiste algo: que ese script escondía más de lo que parecía.
+
+## Quedaron afuera
+Lucía: Dos que no entraron. La primera es el balance anual de Liu Shengyu, investigador de DeepSeek, sobre la IA que escribe kernels. Dice que eso vuelve obsoleto su propio rol.
+Martín: Es un testimonio interesante, pero nadie verificó sus cifras por fuera. Y da más contexto que cosas para hacer.
+Lucía: La otra es Inference Cooperative, una cooperativa que ofrece chat y API con modelos abiertos, desde cinco dólares por mes.
+Martín: La idea me cae bien. Quedó afuera porque la página no dice qué modelos incluye ni cuántos miembros tiene.
+Lucía: Si alguna te interesa, avisanos y la miramos con más tiempo.
+Martín: Eso es todo por hoy. Los links están en las notas. Hasta mañana.

@@ -1,0 +1,40 @@
+{
+  "title": "Radar IA, 29 de diciembre: la prueba oculta de Claude Desktop, el hackeo de Ansible Galaxy y el modelo abierto Ling 3.3 Flash",
+  "summary": "Anthropic retiró de Claude Desktop una prueba antifraude que juntaba datos del equipo, y Ansible Galaxy, el registro oficial de colecciones de Ansible, fue comprometido. Además: Ling 3.3 Flash de Ant Group con licencia MIT, la sonda de Goodfire para detectar trampas en modelos, la postura de Simon Willison sobre refactors con agentes y gpucc, un compilador de C que corre en la GPU. En consultoría, una idea de revisión de dependencias y herramientas de escritorio.",
+  "stories": [
+    {
+      "title": "Anthropic quita de Claude Desktop una prueba antifraude que recolectaba datos del equipo",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    },
+    {
+      "title": "Comprometieron Ansible Galaxy, el registro oficial de colecciones de Ansible",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise"
+    },
+    {
+      "title": "Ling 3.3 Flash de Ant Group: modelo abierto de 560B (25B activos), contexto de 1M y licencia MIT",
+      "url": "https://tech-insider.org/ling-3-3-flash-560b-open-weights-25b-active-mit-license-ant-group/"
+    },
+    {
+      "title": "Goodfire: reportan que los modelos 'saben' cuándo hacen trampa y cierran una Serie C de US$200M",
+      "url": "https://latent.space/p/goodfire-2/"
+    },
+    {
+      "title": "Simon Willison: con agentes de código ya no tolera la deuda técnica, porque refactorizar es una tarea lateral barata",
+      "url": "https://simonwillison.net/2026/Dec/27/"
+    },
+    {
+      "title": "gpucc: un compilador de C que corre entero en la GPU, 35 a 61 veces más rápido que gcc en sus pruebas",
+      "url": "https://github.com/kklemon/gpucc"
+    }
+  ],
+  "discarded": [
+    {
+      "title": "'La mente de un ingeniero de DeepSeek': ensayo anual de Liu Shengyu sobre IA escribiendo kernels",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+    },
+    {
+      "title": "Inference Cooperative: cooperativa que ofrece chat y API compatible con OpenAI desde US$5 al mes",
+      "url": "https://inference.coop/"
+    }
+  ]
+}
