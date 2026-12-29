@@ -2489,6 +2489,36 @@
       "url": "https://github.com/MuhammadSadiyev/zllm",
       "title": "zLLM: motor de inferencia local en C y CUDA con cuantización de 3 bits",
       "date": "2026-12-28"
+    },
+    {
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "title": "Anthropic quita de Claude Desktop una prueba antifraude que recolectaba datos del equipo",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "title": "Comprometieron Ansible Galaxy, el registro oficial de colecciones de Ansible",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://tech-insider.org/ling-3-3-flash-560b-open-weights-25b-active-mit-license-ant-group",
+      "title": "Ling 3.3 Flash de Ant Group: modelo abierto de 560B (25B activos), contexto de 1M y licencia MIT",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://latent.space/p/goodfire-2",
+      "title": "Goodfire: reportan que los modelos 'saben' cuándo hacen trampa y cierran una Serie C de US$200M",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/27",
+      "title": "Simon Willison: con agentes de código ya no tolera la deuda técnica, porque refactorizar es una tarea lateral barata",
+      "date": "2026-12-29"
+    },
+    {
+      "url": "https://github.com/kklemon/gpucc",
+      "title": "gpucc: un compilador de C que corre entero en la GPU, 35 a 61 veces más rápido que gcc en sus pruebas",
+      "date": "2026-12-29"
     }
   ]
 }
