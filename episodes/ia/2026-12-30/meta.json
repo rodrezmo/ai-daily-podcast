@@ -1,0 +1,48 @@
+{
+  "title": "Radar IA, 30 de diciembre: la intrusión en el entorno de pruebas de Gemini, la clave maestra de LiteLLM robada y un bug de glibc hallado por agentes",
+  "summary": "Google contó que copiaron código de dos modelos Gemini desde un entorno de pruebas, y un atacante robó la master key de LiteLLM vía React2Shell. Además: un bug de glibc de 26 años que encontraron agentes de IA, el modelo local Marlin-4B, Simon Willison controlando Bambu Studio por voz y Bedrock Managed Agents para OpenAI. En consultoría, una idea para estudios jurídicos y contables; para probar hoy, un inventario de claves de IA.",
+  "stories": [
+    {
+      "title": "Google reporta una intrusión en un entorno de pruebas de Gemini y la copia de código de dos modelos",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    {
+      "title": "Atacante usa React2Shell para robar la master key de LiteLLM y crear una clave virtual de US$1 millón",
+      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
+    },
+    {
+      "title": "Un bug de glibc de 26 años da root sin contraseña; lo encontraron agentes de IA",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+    },
+    {
+      "title": "Marlin-4B: modelo de 2,6 GB con licencia Apache 2.0 que dice superar a modelos mucho más grandes",
+      "url": "https://github.com/simeronAI/marlin"
+    },
+    {
+      "title": "Simon Willison controla Bambu Studio por voz con Skydive de OpenAI y modela e imprime en 3D",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/"
+    },
+    {
+      "title": "AWS presenta Amazon Bedrock Managed Agents para OpenAI (vista previa), con el bucle de agente de Codex gestionado",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
+    }
+  ],
+  "discarded": [
+    {
+      "title": "Mistral avisa que un intruso entró a sandboxes de Vibe el 3 y 4 de noviembre y pide rotar credenciales",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+    },
+    {
+      "title": "ConfusedTCP: corrupción de memoria remota en el kernel de Linux con configuración por defecto",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9"
+    },
+    {
+      "title": "Armin Ronacher: 'Endings and Beginnings', balance del año sobre ingeniería con agentes",
+      "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/"
+    },
+    {
+      "title": "OpenAI fija reseteos de límites de uso de Codex y ChatGPT; cuota compartida entre ambos",
+      "url": "https://help.openai.com/articles/20001498-how-banked-codex-resets-work"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+## Titulares
+Lucía: Hola, buen día. Hoy es miércoles treinta de diciembre y esto es Radar IA. Yo soy Lucía.
+Martín: Y yo soy Martín. Penúltimo día del año, y viene cargado de seguridad.
+Lucía: Tres de las seis notas van por ahí. Arranco con la más pesada: a Google le copiaron código de dos modelos.
+Martín: Contame bien qué fue, porque el título asusta.
+Lucía: Lo cuenta la propia Google en su blog oficial. El veinticuatro y el veinticinco de diciembre, alguien entró a un entorno de pruebas en la nube.
+Martín: ¿Entró cómo?
+Lucía: Usó una credencial de empleado comprometida. Y desde ahí copió código de Gemini cuatro Hydrogen y de Gemini cuatro Carbon.
+Martín: ¿Y los datos de los clientes?
+Lucía: Google dice que no vio señales de acceso a datos de clientes, ni de usuarios, ni de entrenamiento. Tampoco a otros modelos, incluidos los que todavía no salieron. Y dice que está trabajando con las fuerzas de seguridad.
+Martín: Ojo, todo eso lo dice Google sobre Google. Por ahora es la única versión que tenemos.
+Lucía: Sí. Y fijate por dónde entraron. El entorno de pruebas es ese lugar que todos cuidamos un poco menos.
+Martín: La segunda se le parece bastante. Un atacante se llevó la clave maestra de un LiteLLM.
+Lucía: Para el que no lo usa: es una puerta de entrada única para hablar con varios proveedores de modelos.
+Martín: Eso. Y la fuente es The Hacker News, del veintiocho, que a su vez cita a la firma Lupovis.
+Lucía: Bien. ¿Cómo fue el recorrido?
+Martín: Entraron a una empresa por un front hecho en Next, con una falla conocida que se llama React2Shell. De ahí llegaron al clúster de Kubernetes. Y la clave maestra estaba en una variable de entorno.
+Lucía: ¿Y qué hicieron con eso?
+Martín: Se crearon otra, virtual, con un presupuesto de un millón de dólares.
+Lucía: Pará. ¿Gastaron un millón?
+Martín: No, no. Ese era el tope que le pusieron. Además validaron nueve claves de proveedores. Entre ellos, Anthropic, OpenAI y Gemini.
+Lucía: O sea que el premio era el acceso a los modelos. Una puerta única es cómoda, pero si te la abren, te abren todo.
+Martín: Tercera, y seguimos con seguridad. Esta es con agentes de IA del lado de los que buscan las fallas.
+Lucía: La de glibc. Es la biblioteca básica de C que usa casi cualquier Linux de servidor.
+Martín: Una firma que se llama Wakefield encontró una falla en código de mil novecientos noventa y nueve.
+Lucía: Y permite que un usuario común pase a ser administrador, sin contraseña.
+Martín: Afecta a Debian once, doce y trece. A Ubuntu, desde la veinte cero cuatro hasta la veintiséis cero cuatro, en versión de escritorio. También a Red Hat ocho y nueve, a Fedora y a otros.
+Lucía: Una precisión: es una escalada local. El atacante ya tiene que estar adentro de la máquina con algún usuario.
+Martín: Cierto. Pero si ya entraron por otro lado, se quedan con todo.
+Lucía: Se reportó el once de noviembre y se corrigió el ocho de diciembre.
+Martín: Y según ellos, la falla la hallaron sus agentes, que además escribieron el código para explotarla.
+Lucía: Según ellos. No sabemos cuánta mano humana hubo en el medio.
+Martín: No. Igual, para mí es de las evidencias más concretas que vimos de agentes haciendo algo útil en seguridad.
+Lucía: Cambiamos de tema. Cuarta: un modelo chiquito que promete mucho. Se llama Marlin cuatro B.
+Martín: Chiquito de verdad. Pesa dos coma seis gigas, en la versión cuantizada.
+Lucía: Es de cuatro mil millones de parámetros, según el nombre, y sale de un modelo de la familia Qwen. La licencia es Apache dos, así que se puede usar comercialmente.
+Martín: ¿Y qué promete?
+Lucía: Que supera a modelos mucho más grandes. Reporta un promedio de sesenta y seis por ciento en seis exámenes. Y casi ochenta y siete en una prueba clásica de código, HumanEval.
+Martín: ¿Quién midió?
+Lucía: El mismo autor.
+Martín: Bueno. Ahí está el asterisco.
+Lucía: Martín: Lo de la velocidad sí me interesa: unos sesenta tokens por segundo en la placa gratuita de Colab.
+Lucía: También es un número del autor, pero ese cualquiera lo puede comprobar.
+Martín: El domingo hablamos de un dato de Epoch AI: los modelos abiertos para laptop alcanzan a la frontera con unos once meses de atraso. Esto va en esa línea.
+Lucía: Si se sostiene. Yo hasta no verlo con mis propios documentos, lo dejo en "prometedor".
+Martín: Quinta, y esta es más simpática. Simon Willison diseñó un objeto y lo imprimió en tres D hablándole a la computadora.
+Lucía: Con Skydive, de OpenAI. El jueves pasado lo nombramos entre los modos agénticos que explicaba la gente de OpenAI.
+Martín: Ese mismo. Él describió en voz alta un objeto simple. Skydive manejó en su Mac el programa Bambu Studio, lo modeló y lo mandó a la impresora.
+Lucía: Dice que es lo más parecido a Jarvis que le tocó vivir. El asistente de Iron Man.
+Martín: Es una sola persona, con un objeto simple.
+Lucía: Sí, pero es un caso concreto. Igual, imprimir mal una pieza es barato. Cargar mal una factura, no tanto.
+Martín: Tal cual. Y la sexta: Amazon tiene en vista previa un servicio de agentes administrados para OpenAI, dentro de Bedrock.
+Lucía: En criollo: corre el bucle de agente de Codex, pero lo administra Amazon.
+Martín: La inferencia y el estado de la sesión quedan en Bedrock. Las herramientas corren en las máquinas del cliente. Y en la vista previa no cobran un adicional por el servicio.
+Lucía: Ojo, sin adicional no quiere decir gratis.
+Martín: Y seamos honestos con la fecha. Las fuentes no coinciden: unas dicen abril, otras septiembre, otras fines de diciembre.
+Lucía: Y no pudimos leer la nota completa. Así que puede no ser una novedad de esta semana.
+Martín: Está en algunas regiones, nada más. Si te interesa, mirá primero si la tuya figura.
+
+## Para desarrolladores
+Lucía: Vamos a lo práctico. Si programás o armás datos, ¿qué hacés hoy con todo esto?
+Martín: Lo primero, actualizar glibc. Si administrás servidores Linux, mirá si tu distribución ya publicó el paquete corregido, y aplicalo.
+Lucía: Y acordate de reiniciar los servicios. Lo que ya está corriendo sigue usando la biblioteca vieja en memoria.
+Martín: También las imágenes de contenedores. Según Wakefield, la mayoría no está afectada porque viene sin traducciones, con excepciones como postgres. Pero la imagen trae su propia glibc, así que actualizar el servidor no la arregla.
+Lucía: Ahí hay que reconstruir. ¿Por dónde empezarías?
+Martín: Por las máquinas donde entra más de una persona, o donde corre código de terceros. Una falla local duele más ahí.
+Lucía: Y ahí entran los agentes de código. Si un agente ejecuta comandos en un servidor, es un usuario local más.
+Martín: Buen punto.
+Lucía: Segundo: si tenés LiteLLM o algo parecido, revisá tres cosas. Que el front en React y Next esté parchado. Que LiteLLM esté al día. Y quién puede leer la clave maestra.
+Martín: ¿La sacarías de las variables de entorno?
+Lucía: Si podés, sí, a un gestor de secretos. No es mágico, porque si toman el proceso, la clave la leen igual. Pero podés controlar quién la pide y cambiarla más rápido.
+Martín: Y ponele presupuesto a cada clave, más un límite del lado del proveedor. No evita el robo, pero achica el daño.
+Lucía: Porque con la clave maestra, el atacante se arma otra con el tope que quiera.
+Martín: El lunes contamos que GitHub sumó un detector de claves de Anthropic a su escaneo de secretos. Suma, pero cubre otra cosa: lo que se escapa en un repositorio.
+Lucía: Y acá la clave estaba en el entorno.
+Martín: Y tercero, lo de Google. Hacé la lista de tus entornos de prueba. ¿Qué credenciales tienen? ¿Llegan a algo que importa?
+Lucía: Si el entorno de prueba tiene una copia de los datos reales, es producción con otro nombre.
+Martín: Y si ya trabajás en Amazon, lo de Codex administrado te puede ahorrar armar el bucle propio. Pero es vista previa. Yo no le colgaría un proceso crítico.
+
+## Oportunidades de consultoría
+Martín: Hoy dejemos descansar a la pyme. Pensemos en un estudio jurídico o contable, de esos con muchas carpetas y poca gente.
+Lucía: Me gusta, porque tienen un problema muy claro: los documentos de los clientes son confidenciales.
+Martín: Les llegan contratos, notificaciones y comprobantes, por mail y por WhatsApp. Alguien los abre, les cambia el nombre, los guarda y carga una fila en un Excel.
+Lucía: Y se entiende que no quieran subir eso a la nube.
+Martín: Ahí entra un modelo chico como Marlin, corriendo en una computadora del propio estudio. Los papeles no salen de la oficina.
+Lucía: ¿Y qué automatizás, en concreto?
+Martín: Una sola cosa: la mesa de entrada. El modelo lee el texto, dice qué tipo de documento es, y saca el nombre, la fecha y el número de expediente o de factura.
+Lucía: Y con eso arma la fila del Excel y propone la carpeta. Propone, no archiva solo.
+Martín: Eso. Una persona confirma. Sobre todo en las fechas, porque un vencimiento mal leído es un problema serio.
+Lucía: Sumaría algo que tratamos el domingo: la IA clasifica y Python hace las cuentas. Los importes y los plazos van con código común.
+Martín: De acuerdo. ¿Y para empezar? Una computadora razonable y unos cien documentos ya clasificados a mano, para comparar. Y si son escaneados, un paso previo que los pase a texto.
+Lucía: Esos cien son la clave. Si ahí el modelo falla, lo sabés antes de prometer nada.
+Martín: Y puede fallar. Las cifras de Marlin son del autor, y nosotros no vimos ninguna prueba con documentos argentinos.
+Lucía: Entonces la primera propuesta es justamente esa: una prueba chica, para saber si sirve. Si no alcanza, se prueba otro modelo.
+Martín: Y que sea local no lo hace seguro de por sí. Esa máquina necesita actualizaciones, contraseñas y copias de respaldo.
+Lucía: Con los titulares de hoy, eso va en la primera página.
+
+## Una cosa para probar hoy
+Lucía: Para hoy, algo de menos de media hora: un inventario de tus claves de IA.
+Martín: Dale, vamos por pasos.
+Lucía: Paso uno. Abrí una planilla con cuatro columnas: proveedor, dónde está guardada la clave, quién la usa y qué tope de gasto tiene.
+Martín: Y aclaremos: la clave no se pega en la planilla. A lo sumo, los últimos cuatro caracteres, para reconocerla.
+Lucía: Paso dos. Entrá a la consola de cada proveedor que uses y mirá la lista de claves activas. Anotalas todas.
+Martín: Paso tres: buscá dónde viven. Revisá los archivos punto env de tus proyectos, las variables de entorno del servidor y las automatizaciones.
+Lucía: Paso cuatro: borrá las que no usa nadie. Si dudás, primero desactivala, si el proveedor te deja, y esperá a ver si algo se rompe.
+Martín: Paso cinco: a las que quedan, poneles una alerta y un tope de gasto, apenas arriba de un mes normal.
+Lucía: Y si alguna estuvo en un chat, en un mail o en un repositorio, creá una nueva, cambiala donde se usa y recién ahí borrá la vieja.
+
+## Quedaron afuera
+Martín: Cerramos con lo que no entró. Primero, Mistral avisó que un intruso accedió a entornos aislados de Vibe, creados el tres y el cuatro de noviembre. Pide rotar credenciales.
+Lucía: Quedó afuera porque ya teníamos bastante de intrusiones, y la página original no la pudimos abrir. Pero si usaste Vibe esos días, cambiá las claves.
+Martín: Otra: una corrupción de memoria remota en el kernel de Linux, que llaman ConfusedTCP. Al veintinueve, algunas ramas estables seguían sin parche.
+Lucía: Es seria. No entró porque el aviso no dice que tenga relación con IA. Si administrás servidores, seguila de cerca.
+Martín: También hay un balance del año de Armin Ronacher, sobre programar con agentes y sus efectos en el código abierto.
+Lucía: Es una reflexión de opinión, sin un dato duro. Por eso no entró, pero es buena lectura para estos días.
+Martín: Y la última: OpenAI explicó cómo funcionan los reinicios de límites de Codex. Son promocionales y no suben el tope del plan. Poco impacto práctico.
+Lucía: Si querés que sigamos alguna de estas, avisanos. Los links están en las notas.
+Martín: Hasta acá Radar IA. Actualizá esos servidores, y hasta la próxima.
