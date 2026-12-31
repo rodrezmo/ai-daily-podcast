@@ -1,0 +1,111 @@
+## Titulares
+Lucía: Buen día. Hoy es jueves treinta y uno de diciembre, último día del año, y esto es Radar IA.
+Martín: Y hay cinco noticias, aunque sea treinta y uno. Una directamente arranca mañana.
+Lucía: Esa es la primera. California empieza a exigir marcas ocultas en el contenido que generan los modelos de imagen, video y audio.
+Martín: Marcas ocultas quiere decir metadatos. Algo que no ves, pero que dice que eso lo hizo una máquina.
+Lucía: Claro. Y desde mañana, primero de enero, las plataformas que ofrecen para descargar modelos sin esas marcas se arriesgan a una multa.
+Martín: ¿De cuánto?
+Lucía: Cinco mil dólares por infracción.
+Martín: Ahí lo que me llama la atención es a quién le toca. No es solo para las empresas grandes.
+Lucía: No. Son dos leyes, y la segunda, que se firmó en septiembre, amplía el alcance a cualquiera que cree un modelo accesible desde California.
+Martín: Que, dicho así, es casi cualquiera que suba un modelo a internet.
+Lucía: Dicho así, sí. Pero ojo con la fuente. Esto sale en Reclaim The Net, que es un medio de opinión. No es el texto de la ley.
+Martín: O sea que antes de asustarse, conviene leer la norma.
+Lucía: Exacto. También cuentan que las redes y los buscadores con más de dos millones de usuarios por mes van a tener que detectar y mostrar esas marcas.
+Martín: A mí la idea de etiquetar me parece razonable. Lo que no me cierra es cargarle la multa al que comparte un modelo abierto.
+Lucía: Es la parte más discutible, sí. Vamos con la segunda.
+Lucía: Apareció computer please, una máquina Linux a la que entrás por SSH.
+Martín: Esta me divirtió. No creás cuenta ni elegís contraseña.
+Lucía: Tu clave SSH es tu identidad. Entrás con esa clave y te toca una máquina privada, con disco que persiste.
+Martín: Y por abajo es bastante raro. Es Linux compilado a WebAssembly, corriendo adentro de la infraestructura de Cloudflare.
+Lucía: Trae Bash, salida a internet y un agente de código ya instalado.
+Martín: ¿Y ese agente quién lo paga?
+Lucía: No te pide clave de ninguna API. Tiene un tope de treinta pedidos por hora y ciento cincuenta por día.
+Martín: Para jugar, sobra. Para trabajar, ni se te ocurra.
+Lucía: Lo dicen ellos mismos. La página lo define como un juguete que puede desaparecer.
+Martín: Se agradece la honestidad. La tercera es de Simon Willison, que hizo un calendario de adviento con videos de Datasette.
+Lucía: El veinticuatro y el veintiocho hablamos de algunas entregas de esa serie. Ahora publicó la retrospectiva.
+Martín: Fueron veinticinco videos, uno por día, del primero al veinticinco de diciembre. En total, poco más de dos horas y cuarto.
+Lucía: Y lo que nos interesa a nosotros es que los últimos los editaron agentes. Claude Code y Codex.
+Martín: ¿Editar video con un agente de código?
+Lucía: Sí. Les daba el archivo de video y el de subtítulos, y trabajaban a partir de eso.
+Martín: Tiene sentido. Con los subtítulos, el agente sabe qué se dice y en qué segundo.
+Lucía: Lo que también me gustó es que publicó los números. Unas veinte mil vistas en total, y una mediana de seiscientas cuarenta y siete por video.
+Martín: Son números modestos, y los cuenta igual. Eso vale más que otra demo perfecta.
+Lucía: Cuarta, y esta es de nicho. Salió una versión nueva de llama ce pe pe, el motor para correr modelos en tu propia máquina.
+Martín: Mejora una de las cuentas centrales, la multiplicación de matriz por vector, en placas Intel de la generación Xe dos.
+Lucía: ¿Cuánto mejora?
+Martín: No sabemos. No publicaron mediciones.
+Lucía: Bueno, entonces es una mejora prometida.
+Martín: Es una mejora de código que está publicada, pero sin cifra. Si tenés una de esas placas, actualizá y medí. Si no, seguí de largo.
+Lucía: Y la última es para guardar. Una guía visual de Jonathan Huang sobre cómo funciona un modelo de lenguaje.
+Martín: Tuvo unos mil puntos en Hacker News, que es bastante para algo didáctico.
+Lucía: Arranca con un modelo mínimo, que mira una palabra y adivina la siguiente. Y desde ahí llega hasta un transformer.
+Martín: Pasa por los tokens, los embeddings, la atención. Todo en orden.
+Lucía: Y cierra con dos preguntas buenas. Por qué alucinan los modelos, y por qué a veces ayuda repetir una instrucción.
+Martín: Si alguien te pidió en estas fiestas que le expliques qué es la inteligencia artificial, mandale eso.
+Lucía: Y te ahorrás la sobremesa.
+
+## Para desarrolladores
+Martín: Bueno, vamos a lo que cambia para quien programa o arma datos.
+Lucía: Yo empezaría por lo de Willison. Ahí hay un patrón para copiar, aunque nunca edites un video.
+Martín: Contame.
+Lucía: Le pidió a Claude páginas con la transcripción y los fotogramas clave. Cuando le funcionó, empaquetó ese proceso como una skill.
+Martín: O sea, instrucciones guardadas para que el agente lo repita igual la próxima vez.
+Lucía: Eso. Primero lo resolvés una vez, conversando. Después lo guardás. Me parece mejor que diseñar la automatización de entrada.
+Martín: Y sirve para un informe mensual, para limpiar un archivo que siempre llega roto, para lo que se repita.
+Lucía: El otro detalle es darle al agente un formato que pueda leer. Los subtítulos son texto con tiempos. Eso es mucho más manejable que un video crudo.
+Martín: Bien. Y el segundo es lo de California. ¿Le importa a alguien que programa desde acá?
+Lucía: Si solo usás modelos de texto, por lo que cuenta la nota, no parece apuntarte. Habla de imagen, video y audio.
+Martín: Pero si publicás un modelo de esos, aunque sea un ajuste tuyo, y se puede bajar desde California, yo lo miraría.
+Lucía: Y otra cosa práctica. Si tu sistema procesa imágenes, fijate si en el camino borra los metadatos.
+Martín: Eso pasa seguido. Achicás una imagen, la volvés a guardar y se perdió todo lo que traía.
+Lucía: No digo que hoy sea un problema legal para vos. Digo que conviene saber si lo estás haciendo.
+Martín: De acuerdo. Y lo de Intel, repito: actualizar, medir antes y después, y recién ahí opinar.
+
+## Oportunidades de consultoría
+Lucía: Pasemos a la idea para ofrecer. Hoy no vamos con un comercio, vamos con un estudio jurídico chico.
+Martín: Dale. ¿Cuál es el problema?
+Lucía: Los clientes mandan audios por WhatsApp. Largos, con fechas, nombres, montos, todo mezclado. Alguien los tiene que escuchar y pasar a la carpeta del caso.
+Martín: Y cuando nadie tiene tiempo, el audio queda en el teléfono de una sola persona.
+Lucía: Ese es el riesgo de verdad. Entonces, la idea es transcribir esos audios en una computadora del propio estudio.
+Martín: Ahí un modelo de voz local tendría una ventaja clara. Es información confidencial, y no sale de la oficina.
+Lucía: Primer paso, alguien guarda el audio en una carpeta del caso. Segundo, un proceso lo transcribe. Tercero, arma una ficha corta.
+Martín: ¿Qué lleva la ficha?
+Lucía: Quién habla, de qué caso, qué fechas menciona y qué está pidiendo. Y siempre con el audio original al lado.
+Martín: Ojo con un detalle. Si la transcripción es local pero la ficha la arma un modelo en la nube, el texto igual sale de la oficina.
+Lucía: Buen punto. O usás también un modelo local para esa parte, o lo hablás con el estudio antes de empezar.
+Martín: Y las fechas las tiene que confirmar una persona. Un plazo mal anotado en un estudio es un problema serio.
+Lucía: Sí, eso no se negocia. La ficha es un borrador, no un registro definitivo.
+Martín: Me hace acordar a algo que contamos el domingo, el patrón donde la inteligencia artificial clasifica y Python hace las cuentas.
+Lucía: Es la misma lógica. El modelo lee y ordena, y lo delicado queda en reglas fijas y en una revisión humana.
+Martín: ¿Y qué haría falta para arrancar?
+Lucía: Una muestra de audios que el estudio autorice a usar, una computadora decente y una sola persona responsable de revisar.
+Martín: Y una prueba corta antes de proponer nada. Si transcribe mal los audios de ese estudio, se dice y se busca otra opción.
+Lucía: Exacto. Primero medir, después ofrecer.
+
+## Una cosa para probar hoy
+Martín: Para probar hoy, la máquina Linux por SSH. Son quince minutos, y es treinta y uno, nadie te va a pedir un informe.
+Lucía: Eso esperamos. ¿Cómo se hace?
+Martín: Primero, abrí una terminal. Fijate si ya tenés una clave SSH. Si no, la creás con el comando ssh guion keygen y aceptás lo que propone.
+Lucía: Una sugerencia. Creá una clave nueva solo para esto, no uses la del trabajo.
+Martín: Sí, mejor. Segundo, te conectás por SSH a la dirección que figura en la página. El link está en las notas.
+Lucía: Y ya estás adentro de tu máquina.
+Martín: Tercero, escribí el comando agent. Es el agente de código que viene incluido.
+Lucía: ¿Y qué le pedís?
+Martín: Algo chico. Que arme una tabla con veinte ventas inventadas, y un cálculo que sume el total por mes.
+Lucía: Cuarto paso, y el más importante: revisá la cuenta vos. Pedile que te muestre las filas y sumá un mes a mano.
+Martín: Y quinto, salí y volvé a entrar con la misma clave. El archivo debería seguir ahí.
+Lucía: Con una advertencia. Nada de datos reales, ni contraseñas, ni archivos de clientes. Es un juguete y puede desaparecer.
+Martín: Datos inventados y listo. Es una buena forma de probar un agente sin tocar tu computadora.
+
+## Quedaron afuera
+Lucía: Y ahora, lo que quedó afuera. Primero, una de DeepMind: un agente de seguridad que vigila las herramientas que usan otros agentes.
+Martín: Se dice que redujo los ataques un setenta y cinco por ciento. No entró porque no encontramos ni el paper ni una fuente primaria.
+Lucía: Otra. OpenCode, en su versión dos punto siete, permitiría que los agentes llamen a su API aunque tengas bloqueada la consola.
+Martín: Interesante si das permisos finos. Pero no pudimos confirmar la fecha, así que la dejamos pasar.
+Lucía: También hay un artículo en Towards Data Science sobre cómo estimar la calidad de una aplicación cuando el modelo que la evalúa también se equivoca.
+Martín: El tema me encanta. Pero no pudimos abrir la nota, y no vamos a contar algo que no leímos.
+Lucía: Y la última. AMD dice que un modelo de Meta de treinta mil millones de parámetros corre local en sus equipos Ryzen AI Max.
+Martín: Quedó afuera porque no pudimos verificar ni la fecha ni los requisitos. Si alguna te interesa, avisanos y la seguimos.
+Lucía: Eso es todo por hoy y por este año. Gracias por escuchar, buen brindis, y nos encontramos en dos mil veintisiete.

@@ -1,0 +1,44 @@
+{
+  "title": "Radar IA, 31 de diciembre: las marcas ocultas obligatorias en California, una máquina Linux por SSH con agente y agentes que editan video",
+  "summary": "California empieza a exigir marcas ocultas en el contenido de modelos de imagen, video y audio, con multas de cinco mil dólares por infracción. Además: computer please, una máquina Linux por SSH con agente de código incluido, la retrospectiva de Simon Willison sobre videos editados con Claude Code y Codex, una mejora Vulkan para Intel en llama.cpp y una guía visual de cómo funcionan los LLM. En consultoría, una idea para estudios jurídicos; para probar hoy, la máquina por SSH.",
+  "stories": [
+    {
+      "title": "California: AB 853 y SB 1000 obligan a marcar con metadatos ocultos el contenido de modelos de imagen, video y audio",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging"
+    },
+    {
+      "title": "Retrospectiva del calendario de adviento de Datasette: 25 videos editados con ayuda de Claude Code y Codex",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+    },
+    {
+      "title": "computerplease.dev: una máquina Linux gratuita por SSH con un agente de código incluido",
+      "url": "https://computerplease.dev/"
+    },
+    {
+      "title": "llama.cpp b13851: optimización Vulkan para multiplicación matriz-vector en GPUs Intel Xe2",
+      "url": "https://github.com/ggml-org/llama.cpp/releases"
+    },
+    {
+      "title": "How LLMs work: guía visual e intuitiva de Jonathan Huang",
+      "url": "https://www.jonathanlhuang.com/llms/"
+    }
+  ],
+  "discarded": [
+    {
+      "title": "AMD: Muse Glimmer 1.5 de Meta (30B denso) corre local en Ryzen AI Max",
+      "url": "https://www.amd.com/en/blogs/2026/run-muse-glimmer-15-on-amd-ryzen-ai-max-agentic-pcs.html"
+    },
+    {
+      "title": "Towards Data Science: estimar calidad real de una app de IA con un juez LLM imperfecto",
+      "url": "https://towardsdatascience.com/estimating-the-true-quality-of-your-ai-application-with-an-imperfect-llm-judge"
+    },
+    {
+      "title": "OpenCode 2.7 permite a los agentes llamar a su API aunque se bloquee el shell",
+      "url": "https://thenewstack.io/opencode-code-mode-api/"
+    },
+    {
+      "title": "DeepMind: agente de seguridad que vigila llamadas a herramientas redujo ataques 75%",
+      "url": "https://thenewstack.io/deepmind-security-oversight-agent/"
+    }
+  ]
+}
