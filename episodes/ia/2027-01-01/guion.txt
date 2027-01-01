@@ -1,0 +1,120 @@
+## Titulares
+Lucía: Buen día y feliz año. Hoy es viernes primero de enero de dos mil veintisiete, y esto es Radar IA.
+Martín: Feliz año. Si estás escuchando esto un primero de enero a la mañana, gracias, de verdad.
+Lucía: Hay seis noticias, y dos son para revisar qué claves tenés dando vueltas. Pero arranquemos por un modelo nuevo.
+Martín: Grok cinco. Y lo que me interesa es que hay una medición de afuera, no solo la de la empresa.
+Lucía: Claro, la de Artificial Analysis. Le da sesenta puntos en su índice.
+Martín: Que lo deja en línea con Gemini cuatro Neon.
+Lucía: Yo me quedo con ese número, que es de afuera.
+Martín: Y a quien lo usa por API lo que más le importa es el precio.
+Martín: Dos dólares el millón de tokens de entrada, seis el de salida.
+Lucía: Y lo que queda en caché baja a veinte centavos.
+Martín: Ojo con la letra chica. El contexto llega a quinientos mil tokens, pero pasando los doscientos cincuenta y seis mil se duplica la tarifa.
+Lucía: O sea, cuatro de entrada y doce de salida. Mi opinión: vale la pena probarlo, pero con tus propios casos. Un índice general no te dice cómo anda con tus datos.
+Martín: Segunda. Mistral confirmó una intrusión en los entornos aislados de Vibe Code y Vibe Work.
+Lucía: Los sandboxes, donde trabaja el agente.
+Martín: Exacto. Alguien accedió a un número limitado de ellos, creados el tres y el cuatro de noviembre.
+Lucía: ¿Y cuándo avisaron?
+Martín: Por mail, desde el veinticuatro de diciembre. El veintisiete se lo confirmaron a la agencia AFP.
+Lucía: Pudo quedar expuesto código de repositorios de GitHub conectados, archivos subidos, historiales de sesión y secretos guardados.
+Martín: "Pudo", porque Mistral no sabe qué se copió. Tampoco sabe cuántos clientes están afectados.
+Lucía: Eso es lo que más me preocupa. Si no se sabe qué se llevaron, lo sensato es asumir que tu clave está entre lo que se llevaron.
+Martín: Y es lo que pide la empresa: rotar credenciales. El miércoles contamos otra intrusión, la de un entorno de pruebas de Gemini, en Google.
+Lucía: Dos noticias así en una misma semana. El entorno donde corre el agente también hay que cuidarlo.
+Martín: Tercera, y va por el mismo lado. Un investigador dice que ChatGPT Desktop sube cambios de tu código aunque hayas apagado el entrenamiento y la analítica.
+Lucía: Acá frenemos un segundo. Es el hallazgo de un tercero, publicado en un blog. No hay confirmación de OpenAI.
+Martín: Bien ahí. Según esa nota, la aplicación manda los diffs de Git, en texto plano, a un servicio de analítica de ChatGPT.
+Lucía: Diffs son las diferencias: qué líneas cambiaste en cada archivo.
+Martín: Y también entrarían archivos que Git todavía no sigue. El ejemplo que da es el punto env punto local.
+Lucía: Que es justo donde mucha gente guarda las claves.
+Martín: Dice que lo probó con todo apagado, en una versión puntual de la aplicación, y que el servidor aceptó el envío en cada turno.
+Lucía: Habría un tope: un mega y doscientos cincuenta y seis archivos por turno. Para un proyecto chico, es un montón.
+Martín: Siempre según el investigador, no le pasa a la versión de línea de comandos de Codex. Tampoco si entrás con clave de API, ni a las empresas con retención cero de datos.
+Martín: Yo no lo daría por probado. Pero la precaución es tan barata que la tomaría igual.
+Lucía: Cuarta, y cambiamos de aire. Hugging Face publicó la versión uno de Agentic Resource Discovery.
+Martín: Que, traducido, es un protocolo para que un agente busque solo lo que necesita. Datos, servidores MCP o habilidades, mientras está trabajando.
+Lucía: Y con eso sacaron Banyan, un catálogo de datos públicos. Tiene más de ciento veinticinco mil variables.
+Martín: ¿De dónde salen?
+Lucía: Del censo de Estados Unidos, del Banco Mundial, de los balances que se presentan ante la SEC y de Data Commons.
+Martín: Los resultados son buenos. El tiempo por pregunta bajó de unos ciento treinta segundos a cuarenta y seis.
+Lucía: Y el costo bajó a la mitad, con una exactitud igual o mejor.
+Martín: Ahora, lo midieron ellos mismos, con dieciocho preguntas. Las repitieron varias veces, pero son dieciocho.
+Lucía: De acuerdo. El número lo tomo con pinzas, la idea me parece muy buena: primero encontrar la variable exacta, después traer el dato.
+Martín: Quinta, un baño de realidad. Salió un paper con un benchmark que se llama PersonalOSWorld.
+Lucía: Mide agentes que manejan aplicaciones como las manejaría una persona, mirando la pantalla.
+Martín: Armaron cuarenta y seis mundos personales simulados, con cerca de un año de historia cada uno.
+Lucía: Y ciento dos tareas largas, de varias sesiones. Probaron ocho modelos de los más avanzados.
+Martín: El mejor fue GPT seis punto tres Astra. Resolvió casi dos tercios de los pasos intermedios.
+Lucía: Suena bien, hasta que mirás las tareas completas.
+Martín: Ahí termina una de cada cuatro.
+Lucía: Una de cada cuatro, y es el mejor. El paper es un preprint, pero para mí es el dato del día.
+Martín: Para mí también. Casi terminar un trámite es no terminarlo.
+Lucía: Y la sexta es de acá. Un balance del año que publicó La Brújula Veinticuatro.
+Martín: Según PwC, el sesenta y uno por ciento de los trabajadores argentinos encuestados usó IA en el último año.
+Lucía: Todos los días, bastante menos: el veintisiete por ciento.
+Martín: Y según la UADE, la usan cuatro de cada diez pymes.
+Lucía: Con una aclaración importante: la mayoría está en etapa experimental.
+Martín: Yo ahí leo que probar ya probaron muchas. Falta que quede funcionando.
+Lucía: Son encuestas distintas, ojo, así que no las sumaría. Pero como foto sirve.
+
+## Para desarrolladores
+Martín: Vamos a lo práctico. ¿Qué cambia si programás o armás datos?
+Lucía: Primero, las claves. Si usaste Vibe Code o Vibe Work, y sobre todo a principios de noviembre, rotá todo lo que haya pasado por ahí.
+Martín: ¿Todo es qué, concretamente?
+Lucía: Tokens de GitHub, claves de API, contraseñas de bases. Y no alcanza con borrarlas del proyecto: hay que anularlas donde se crearon y generar otras.
+Martín: Y mirar los historiales de sesión. A veces uno pegó una clave en el chat y ni se acuerda.
+Lucía: Sí, ese es el lugar donde nadie busca.
+Martín: Segundo, ChatGPT Desktop. Hasta que OpenAI lo aclare, en repositorios sensibles yo usaría la línea de comandos o una clave de API.
+Lucía: Que son dos de los casos que el investigador dice que no están afectados.
+Martín: Y algo que sirve con cualquier herramienta: que las claves de producción no vivan en la carpeta donde trabaja el agente.
+Lucía: Tercero, costos. Si vas a probar Grok cinco, poné un control antes de cada llamada.
+Martín: Por el salto de los doscientos cincuenta y seis mil tokens.
+Lucía: Claro. Si te pasás, pagás el doble por token. Muchas veces conviene recortar el contexto, o partir el trabajo en dos.
+Martín: Y aprovechar la caché. La parte fija de las instrucciones sale la décima parte si ya está guardada.
+Lucía: Cuarto, lo de Hugging Face, que para quien arma datos es lo más interesante.
+Martín: Porque lo habitual es tirarle al agente el esquema entero, o la tabla entera, y rezar.
+Lucía: Y acá el patrón es otro: un catálogo que se puede buscar. El agente encuentra la variable, y recién ahí consulta.
+Martín: En su prueba, los tokens bajaron más de la mitad.
+Lucía: Y podés correr un catálogo propio, no estás obligado a usar el de ellos. Eso sí, alguien tiene que escribir buenas descripciones.
+Martín: Eso no te lo salva ningún protocolo.
+Lucía: Y quinto, el benchmark. Si tu agente maneja pantallas, medí tareas terminadas, no pasos bien hechos.
+Martín: Y poné puntos de control, para que una persona revise antes de seguir.
+
+## Oportunidades de consultoría
+Lucía: Hoy pensemos en una institución. Un municipio, una universidad, un organismo chico.
+Martín: Me gusta, porque ahí el problema no suele ser la falta de datos. Es que nadie sabe dónde están.
+Lucía: Tal cual. Imaginate que alguien pide cuántos trámites entraron por mes, y hay cuatro planillas con cuatro números distintos.
+Martín: Y la persona que sabe cuál es la buena está de vacaciones.
+Lucía: En enero, seguro. Entonces la idea es un catálogo interno de datos, con un buscador en lenguaje común.
+Martín: Como el de Hugging Face, pero con las planillas de la casa.
+Lucía: Eso. Cada planilla tiene una ficha: qué contiene, quién la mantiene, cada cuánto se actualiza y qué significa cada columna.
+Martín: ¿Y qué parte se automatiza?
+Lucía: Un primer borrador de las fichas, a partir de los encabezados y unas filas de ejemplo. Después, la búsqueda: alguien pregunta y el sistema le dice qué planilla usar y quién responde por ella.
+Martín: O sea que no contesta el número. Dice dónde está.
+Lucía: Al principio sí, y a propósito. Con agentes que terminan una tarea de cada cuatro, yo no arrancaría prometiendo respuestas automáticas.
+Martín: Buen punto. ¿Y qué haría falta?
+Lucía: Una sola área para empezar, unas diez planillas y una persona de adentro que valide las fichas. También acordar qué queda afuera, sobre todo los datos personales.
+Martín: Eso último lo pondría primero. Después de las noticias de hoy, la primera pregunta va a ser a dónde viajan los datos.
+Lucía: Y hay que tener la respuesta por escrito. Es una idea para conversar, no una receta: si nadie mantiene las fichas, en unos meses queda viejo.
+
+## Una cosa para probar hoy
+Martín: Para hoy, algo tranquilo: probar Banyan, el catálogo de datos públicos. Con media hora tendría que alcanzar.
+Lucía: No pide clave de API, y eso ya te ahorra un rato.
+Martín: Paso uno. Entrá a la nota del blog de Hugging Face, está en las notas del episodio, y copiá la dirección del servidor MCP.
+Lucía: Paso dos. Agregala como servidor MCP en el asistente o el editor que uses, si los admite. Hacelo en una carpeta vacía, sin nada sensible.
+Martín: Paso tres. Hacele una pregunta concreta. Por ejemplo, cómo evolucionó la población de Argentina en los últimos diez años, según el Banco Mundial.
+Lucía: Y pedile que te diga qué variable usó, con el nombre exacto y la fuente.
+Martín: Paso cuatro, el que todos se saltean. Buscá ese dato en el sitio del Banco Mundial y compará dos o tres años.
+Lucía: Si coincide, bien. Y si no, fijate si eligió mal la variable o si leyó mal el número.
+Martín: Son dos errores distintos, y se arreglan distinto.
+Lucía: Y de paso ves si un catálogo así te serviría con tus propios datos.
+
+## Quedaron afuera
+Martín: Cerramos con lo que no entró. River uno Base, un modelo abierto de más de dos billones y medio de parámetros, hecho por cuatro personas.
+Lucía: La historia es linda. Pero es un modelo base, sin versión para seguir instrucciones y sin pruebas. Todavía no es algo para usar.
+Martín: También quedó afuera unkernel. Es un kernel de Linux real compilado a WebAssembly, que serviría para aislar código de agentes.
+Lucía: Por el tema de hoy venía justo, pero el proyecto es muy joven. Preferimos esperar.
+Martín: Y una de Argentina: que los pedidos de personal con conocimientos de IA se multiplicaron por diez.
+Lucía: Lo dicen CAPE y la Universidad Blas Pascal, y lo publicó Infobae. El titular es fuerte, pero sale de un panel chico de agencias. El dato nos pareció débil.
+Martín: Si querés que sigamos alguna de estas, avisanos.
+Lucía: Eso es todo por hoy. Feliz año, rotá esas claves, y hasta la próxima.
