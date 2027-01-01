@@ -1,66 +1,6 @@
 {
   "ia": [
     {
-      "url": "https://techtimes.com/articles/328360/20261001/google-unveils-gemini-4-argon-new-frontier-model-brings-deep-reasoning-more-complex-workflow.htm",
-      "title": "Google presenta Gemini 4 Argon, por ahora solo para defensores de ciberseguridad",
-      "date": "2026-10-01"
-    },
-    {
-      "url": "https://blog.cloudflare.com/clef-decision-models",
-      "title": "Cloudflare lanza Clef y Clef-flash, modelos abiertos de decisión (Apache 2.0)",
-      "date": "2026-10-01"
-    },
-    {
-      "url": "https://huggingface.co/blog/nvidia/kumo-tabular",
-      "title": "NVIDIA Kumo Tabular: modelo abierto de predicción sobre tablas sin entrenar ni armar features",
-      "date": "2026-10-01"
-    },
-    {
-      "url": "https://blog.cryptographyengineering.com/2026/09/30/is-sandboxing-sufficient-to-contain-rogue-agents",
-      "title": "Matthew Green: ¿alcanza el sandboxing para contener agentes fuera de control?",
-      "date": "2026-10-01"
-    },
-    {
-      "url": "https://huggingface.co/blog/huggingface/anatomy-of-a-bug-fixing-agent",
-      "title": "Anatomía de un agente que arregla bugs: 29 parches aceptados en Transformers por unos USD 250",
-      "date": "2026-10-01"
-    },
-    {
-      "url": "https://anthropic.com/news/barclays-scales-claude",
-      "title": "Barclays escala Claude: 16.000 colegas usan un asistente de conocimiento",
-      "date": "2026-10-01"
-    },
-    {
-      "url": "https://anthropic.com/claude-sonnet-5-5",
-      "title": "Anthropic lanza Claude Sonnet 5.5: más rápido y hasta 30% más barato por tarea",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
-      "title": "OpenAI presenta Dots: agentes siempre activos en ChatGPT con su propia computadora",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://databricks.com/blog/introducing-aidecide-make-fast-decisions-your-governed-data",
-      "title": "Databricks presenta ai_decide: decisiones rápidas sobre datos con SQL o API",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://databricks.com/blog/how-choose-your-first-genie-agents-maximum-impact",
-      "title": "Databricks: cómo elegir los primeros Genie Agents con una grilla de 5 criterios",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://huggingface.co/blog/Hcompany/holo4",
-      "title": "H company lanza Holo4: modelos abiertos para agentes que usan la computadora",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://github.blog/changelog/2026-10-02-copilot-code-review-api-support-and-new-default-effort-level",
-      "title": "GitHub Copilot: revisión de código por API y nivel de esfuerzo Balanced por defecto",
-      "date": "2026-10-02"
-    },
-    {
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon",
       "title": "Google presenta Gemini 4 Argon, con acceso limitado al inicio",
       "date": "2026-10-03"
@@ -2519,6 +2459,36 @@
       "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
       "title": "AWS presenta Amazon Bedrock Managed Agents para OpenAI (vista previa), con el bucle de agente de Codex gestionado",
       "date": "2026-12-30"
+    },
+    {
+      "url": "https://artificialanalysis.ai/articles/grok-5",
+      "title": "Grok 5: 1,8 billones de parámetros, 60 puntos en Artificial Analysis y API a USD 2/6 por millón de tokens",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://esecurityplanet.com/threats/news-mistral-ai-vibe-sandbox-breach",
+      "title": "Mistral confirma intrusión en sandboxes de Vibe Code y Vibe Work y pide rotar credenciales",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "title": "Investigador documenta que ChatGPT Desktop sube diffs de Git locales aunque entrenamiento y analítica estén apagados",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "title": "Hugging Face publica Agentic Resource Discovery 1.0 y Banyan, un catálogo de datos públicos para agentes vía MCP",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.51073",
+      "title": "PersonalOSWorld: benchmark de agentes personales persistentes sobre interfaces gráficas reales",
+      "date": "2027-01-01"
+    },
+    {
+      "url": "https://labrujula24.com/notas/2026/12/30/la-ia-gano-terreno-en-la-argentina-el-impacto-en-2026-y-los-desafios-para-el-nuevo-ano-n537676",
+      "title": "La IA ganó terreno en Argentina en 2026: 61% de trabajadores la usó y 41,6% de las pymes la aplica",
+      "date": "2027-01-01"
     }
   ]
 }
