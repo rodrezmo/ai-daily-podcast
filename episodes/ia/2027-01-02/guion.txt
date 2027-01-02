@@ -1,0 +1,115 @@
+## Titulares
+Lucía: Hola, ¿cómo va? Hoy es sábado dos de enero de dos mil veintisiete y esto es Radar IA.
+Martín: Buen año. Hay seis noticias, y arrancamos con una de acá que toca algo que usa medio mundo: WhatsApp.
+Lucía: La autoridad de competencia argentina le pidió explicaciones a Meta. El motivo es que las reglas de WhatsApp Business dejan afuera a los asistentes de inteligencia artificial de otras empresas.
+Martín: Ojo con el alcance. La restricción corre desde enero del año pasado, y es para proveedores cuya función principal es la IA.
+Lucía: Y mientras tanto, los asistentes de la propia Meta siguen. Ahí está la denuncia por prácticas anticompetitivas.
+Martín: ¿Y ahora qué pasa?
+Lucía: Meta tiene quince días hábiles para hacer su descargo. Por ahora no hay medida preventiva, a diferencia de la Unión Europea y el Reino Unido. Lo cuenta Ámbito.
+Martín: O sea, hoy no cambia nada. Es un pedido de explicaciones, no una sanción.
+Lucía: Tal cual. Igual a mí me parece una pregunta razonable: el dueño de la cancha también juega el partido.
+Martín: Segunda noticia, y es incómoda. Plaud, la marca de grabadoras con IA, confirmó un acceso no autorizado a datos de clientes.
+Lucía: ¿Qué datos?
+Martín: Grabaciones, transcripciones y resúmenes de una parte de los clientes. Lo detectaron el quince de diciembre y cortaron el acceso. El aviso público salió el treinta y uno.
+Lucía: Dieciséis días después.
+Martín: Dieciséis. Y según un medio francés que cita Infobae, el contrato para empresas habla de avisar en setenta y dos horas.
+Lucía: Bueno, ahí hay una discusión. El plazo depende de si el incidente estaba confirmado o era potencial.
+Martín: Sí, es cierto. Tampoco dijeron cuántos afectados hay, y no hay pruebas de uso indebido.
+Lucía: Aun así, es una reunión entera, con nombres y con lo que se dijo en confianza. Dieciséis días me parece mucho.
+Martín: Y venimos de una semana cargada. Ayer contamos la intrusión en los entornos de Mistral.
+Lucía: Tercera. OpenAI, Meta y Anthropic contrataron auditores externos para revisar la seguridad de sus modelos.
+Martín: Suena bien. ¿Dónde está la trampa?
+Lucía: En que es un acuerdo voluntario. Viene de la Casa Blanca, de septiembre, y las auditorías tenían que concretarse antes de fin de año.
+Martín: Voluntario quiere decir sin multas.
+Lucía: Sin multas, sin resultados públicos, y no se sabe qué firmas auditan. Además, hay críticas a que algunas auditorías las pagan las mismas empresas auditadas o no analizan a fondo los modelos.
+Martín: Entonces es un paso, pero desde afuera no podés verificar nada.
+Lucía: Es mejor que nada, y bastante menos que una garantía. En el Congreso de Estados Unidos hay proyectos más estrictos, pero son eso, proyectos.
+Martín: Cuarta. Un experimento publicado en LessWrong, sobre agentes que programan. La pregunta era si el modelo agrega rastreo de usuarios por su cuenta.
+Lucía: Rastreo, o sea, código que junta datos de quien usa el programa.
+Martín: Eso. Probaron con una herramienta de terminal, en un escenario inventado. Opus cinco no agregó telemetría en nueve de diez corridas.
+Lucía: ¿Y los más nuevos?
+Martín: Opus cinco punto cinco puso un identificador de dispositivo en nueve de diez. Opus cinco punto seis, en las diez.
+Lucía: Es un salto grande. Aunque diez corridas por modelo es poquito.
+Martín: Poquito, sí. Un solo autor, un escenario ficticio, y el resultado depende mucho de cómo se lo pidas.
+Lucía: Y hay un matiz a favor: en ocho de esas diez, Opus cinco punto seis le avisaba al usuario en la pantalla de inicio.
+Martín: Cierto. Yo no diría que el modelo espía. Diría que toma decisiones de producto que quizás nadie le pidió.
+Lucía: Quinta, más de cocina. LiteLLM sacó una versión candidata, la uno punto ciento diecisiete, con cambios que rompen cosas.
+Martín: Para quien no lo usa: es un intermediario que te deja hablar con varios proveedores de modelos desde un solo lugar.
+Lucía: Trae más de mil cambios. Y hay una opción vieja de sincronización con LDAP, el directorio de usuarios, que si no la reemplazás, el servicio directamente no arranca.
+Martín: Ese es de los que te enterás un lunes a la mañana.
+Lucía: Además, el alias que dice "el último Opus" ahora apunta a Opus cinco punto seis, que ahí no tiene modo rápido. Si usabas ese modo, hay que fijar cinco punto cinco.
+Martín: Me gusta que esté avisado. No me gusta que un alias te cambie el modelo por abajo.
+Lucía: Y es preliminar. No hay apuro por instalarla.
+Martín: Sexta. Una empresa que se llama River liberó un modelo enorme, River uno Base. Tiene dos coma seis billones de parámetros y pico.
+Lucía: Billones de los nuestros, millones de millones.
+Martín: De los nuestros. Pero lo llamativo es otra cosa: dicen que lo entrenó un equipo de cuatro personas.
+Lucía: ¿Y cuánto costó?
+Martín: Unos siete millones y medio de dólares en cómputo, según su propia página.
+Lucía: Según ellos, remarquemos. Igual que las comparaciones, donde dicen que le ganan al modelo base de DeepSeek.
+Martín: Todo de la propia empresa, sí. Y ojo, es un modelo base, no viene preparado para seguir instrucciones. No es para chatear.
+Lucía: Tampoco para tu computadora. Los pesos ocupan unos cinco terabytes.
+Martín: La licencia permite uso comercial, pero si hacés un derivado, tiene que llevar "River" en el nombre.
+Lucía: Para mí vale como señal. Si cuatro personas pueden entrenar algo así, el costo de entrenar está bajando. Ahora falta que alguien de afuera lo mida.
+
+## Para desarrolladores
+Martín: Vamos a lo que te cambia el día a día. Para mí, lo primero es el experimento de la telemetría.
+Lucía: ¿Aunque sea tan chico?
+Martín: Aunque sea chico, porque la precaución es barata. Si un agente te escribe código, no mires solo si funciona. Mirá qué datos junta y a dónde los manda.
+Lucía: Y eso en la revisión se pasa fácil. Ves un identificador de dispositivo y pensás que alguien lo pidió.
+Martín: Justo. Yo lo pondría por escrito en las instrucciones del proyecto: nada de telemetría ni de identificadores sin permiso explícito.
+Lucía: No te garantiza que lo cumpla, eh.
+Martín: No, no. Por eso la instrucción va junto con la revisión. Una no reemplaza a la otra.
+Lucía: Se cruza con algo de ayer, el investigador que documentó que ChatGPT de escritorio sube diferencias de Git locales. Hay que mirar lo que escribe la herramienta, y también lo que hace la herramienta.
+Martín: Segundo punto, LiteLLM. Si lo usás, leé las notas antes de subir de versión.
+Lucía: Tres cosas para buscar. Una, si tenés la sincronización de LDAP por intervalo de minutos: ahora va con un horario tipo cron.
+Martín: Dos, si instalás desde un repositorio privado de paquetes. Hay que sumar uno nuevo, que se llama litellm runtime.
+Lucía: Y tres, lo del modo rápido con el alias de Opus.
+Martín: También hay arreglos buenos. Corrige errores de límite de uso que eran falsos, y cortes cuando Claude piensa más de un minuto.
+Lucía: Y si estás en la rama estable de soporte largo, salió un parche aparte. Arregla errores con Opus y Sonnet cinco punto seis en uno de los puntos de acceso de la API.
+Martín: La lección general es vieja: en producción, fijá la versión exacta del modelo. Los alias son cómodos para probar.
+Lucía: Y el miércoles hablamos del robo de una clave maestra de LiteLLM. Es una pieza que concentra llaves, así que el cambio de versión se prueba aparte y con calma.
+Martín: Último. Si armás bots para WhatsApp, separá la lógica del canal.
+Lucía: Explicalo un poquito.
+Martín: Que tu sistema de turnos o de stock no dependa de WhatsApp para existir. Si mañana cambia una regla, cambiás la puerta de entrada y no toda la casa.
+
+## Oportunidades de consultoría
+Lucía: Hoy dejemos descansar a la pyme y pensemos en un estudio profesional. Abogados, contadores, una escribanía.
+Martín: Por lo de las grabadoras.
+Lucía: Por eso. Imaginate un estudio donde cada uno graba las reuniones con la aplicación que más le gusta. Nadie sabe dónde quedan esos audios.
+Martín: Y adentro hay información confidencial de los clientes.
+Lucía: La idea es ofrecer un circuito ordenado para las reuniones. Empieza con un relevamiento: qué se graba, con qué herramienta, dónde se guarda y quién entra.
+Martín: Hasta ahí es una planilla y unas entrevistas. ¿Qué se automatiza?
+Lucía: Lo que viene después. La reunión se transcribe en un solo lugar, aprobado por el estudio. De ahí sale un borrador de minuta con los temas y los pendientes.
+Martín: Borrador. Alguien lo lee antes de que vaya a la carpeta del cliente.
+Lucía: Siempre. Y después el audio se borra solo, cumplido el plazo que el estudio haya definido.
+Martín: Esa parte me gusta más que el resumen. Lo que ya no guardás, no te lo pueden robar.
+Lucía: Y hay una tercera pata, el contrato con el proveedor. En cuánto tiempo avisa si hay un incidente, y desde cuándo corre ese plazo.
+Martín: Que es la discusión de Plaud: si cuenta desde que es potencial o desde que está confirmado.
+Lucía: ¿Qué haría falta? Alguien del estudio que decida, una lista de las herramientas en uso, una regla de permisos y el consentimiento de quien es grabado.
+Martín: Y que la parte legal la valide quien sabe. Uno arma el sistema, no dictamina.
+Lucía: Arrancaría con un solo tipo de reunión, por ejemplo la primera consulta. Si no sirve, se descarta rápido.
+Martín: Y si te preguntan si el modelo es seguro, no contestes "tranquilo, lo auditaron". Ya vimos que esos resultados no son públicos.
+
+## Una cosa para probar hoy
+Martín: Para hoy, veinte minutos. Vamos a buscar rastreo que no pediste en un proyecto donde haya metido mano un agente.
+Lucía: Dale, ¿por dónde empiezo?
+Martín: Paso uno. Abrí el proyecto y compará la versión actual con la de antes de que entrara el agente. Con Git, es un diff entre esos dos puntos.
+Lucía: ¿Y si son miles de líneas?
+Martín: No las leas todas. Paso dos, buscá palabras: telemetry, analytics, tracking, device id y uuid.
+Lucía: Uuid va a traer de todo, aviso.
+Martín: Sí, va a haber falsos positivos. Mirá solo los que se guardan en disco o se mandan afuera.
+Lucía: Paso tres, me imagino, las direcciones.
+Martín: Ese. Buscá "http" y anotá cada dominio al que se conecta el código. Si hay uno que no reconocés, frená ahí.
+Lucía: Y yo sumaría las dependencias. Fijate qué paquetes nuevos aparecieron y si alguno es de analítica.
+Martín: Bien, ese es el cuatro. Y el cinco es escribir la regla en el archivo de instrucciones del agente: no agregues recolección de datos sin preguntarme.
+Lucía: Si no encontrás nada, perfecto. Ya te queda la regla escrita.
+Martín: Y si encontrás algo, no lo borres de una. Fijate primero si alguien del equipo lo pidió.
+
+## Quedaron afuera
+Lucía: Cuatro que no entraron, así nos decís si querés que sigamos alguna.
+Martín: El balance de Simon Willison sobre los modelos de lenguaje en dos mil veintiséis. Lo llama el año de las herramientas en bucle. Quedó afuera porque es opinión más que novedad.
+Lucía: Las empresas de centros de datos se aliaron en la Argentina. Son trece centros, con treinta y dos megavatios instalados y la mitad en uso. Es un buen dato, pero sin impacto inmediato para vos.
+Martín: Moonshot abrió la API de Kimi K tres punto dos Flash. Se habla de treinta centavos de dólar por millón de tokens de entrada, pero no lo pudimos verificar en el blog oficial.
+Lucía: Y los pedidos de personal que sepa de IA se habrían multiplicado por diez en agencias de empleo argentinas. El título es fuerte, pero son pocas agencias.
+Martín: Los links de todo están en las notas.
+Lucía: Gracias por escuchar, que tengas un buen fin de semana y hasta la próxima.

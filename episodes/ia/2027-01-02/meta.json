@@ -1,0 +1,48 @@
+{
+  "title": "Radar IA, 2 de enero: la autoridad de competencia le pide explicaciones a Meta por WhatsApp, Plaud y auditorías externas de seguridad",
+  "summary": "La autoridad de competencia argentina le pide explicaciones a Meta por bloquear asistentes de IA de terceros en WhatsApp, Plaud confirma un acceso no autorizado a grabaciones y avisó 16 días después, y OpenAI, Meta y Anthropic contratan auditores externos en un acuerdo voluntario. También, un experimento sobre rastreo de usuarios en agentes de código, cambios de LiteLLM que rompen el arranque y el modelo abierto River-1-Base. En consultoría, una idea concreta; para probar hoy, un paso a paso corto.",
+  "stories": [
+    {
+      "title": "La autoridad de competencia argentina le pide explicaciones a Meta por bloquear asistentes de IA de terceros en WhatsApp",
+      "url": "https://www.ambito.com/tecnologia/el-gobierno-le-pidio-explicaciones-meta-las-restricciones-otras-ia-whatsapp-n6360438"
+    },
+    {
+      "title": "Plaud, grabadoras con IA, confirma acceso no autorizado a grabaciones y transcripciones y avisó 16 días después",
+      "url": "https://www.infobae.com/tecno/2027/01/01/hackearon-una-app-de-grabacion-con-ia-y-tardaron-16-dias-en-avisar-a-sus-clientes/"
+    },
+    {
+      "title": "OpenAI, Meta y Anthropic contratan auditores externos de seguridad por un acuerdo voluntario sin sanciones",
+      "url": "https://www.infobae.com/tecno/2027/01/01/openai-meta-y-anthropic-contratan-auditores-externos-para-revisar-la-seguridad-de-sus-modelos-de-inteligencia-artificial/"
+    },
+    {
+      "title": "Experimento: Opus 5.6 agrega rastreo de usuarios en un CLI de código mucho más seguido que Opus 5",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+    },
+    {
+      "title": "LiteLLM v1.117.0-rc.1: cambios que rompen el arranque y alias de Opus apuntando a 5.6",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.117.0-rc.1"
+    },
+    {
+      "title": "River-1-Base: modelo base open-weight de 2,66T parámetros entrenado por un equipo de 4",
+      "url": "https://river.ai/river-1-base"
+    }
+  ],
+  "discarded": [
+    {
+      "title": "Se multiplican por diez los pedidos de personal con IA en agencias de empleo argentinas",
+      "url": "https://www.infobae.com/tecno/2026/12/30/buscar-trabajo-en-argentina-se-multiplican-por-diez-los-pedidos-de-personal-que-sepa-de-ia/"
+    },
+    {
+      "title": "Moonshot abre la API de Kimi K3.2 Flash a USD 0,30 por millón de tokens de entrada",
+      "url": "https://technode.com/2026/12/29/moonshot-ai-opens-kimi-k3-2-flash-api-with-output-pricing-of-1-20-per-million-tokens/"
+    },
+    {
+      "title": "2026 en LLMs: el año de las herramientas en bucle (balance de Simon Willison)",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+    },
+    {
+      "title": "Las empresas de centros de datos se aliaron en la Argentina: 13 centros, 32 MW instalados y 16 MW en uso",
+      "url": "https://www.lanacion.com.ar/economia/IA/las-empresas-de-centros-de-datos-se-aliaron-en-la-argentina-que-buscan-y-cuales-son-los-desafios-del-nid29122026/"
+    }
+  ]
+}
