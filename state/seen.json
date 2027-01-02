@@ -1,36 +1,6 @@
 {
   "ia": [
     {
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon",
-      "title": "Google presenta Gemini 4 Argon, con acceso limitado al inicio",
-      "date": "2026-10-03"
-    },
-    {
-      "url": "https://anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities",
-      "title": "Anthropic: GLM-5.3 y la difusión de capacidades ciber avanzadas",
-      "date": "2026-10-03"
-    },
-    {
-      "url": "https://developers.openai.com/api/docs/deprecations",
-      "title": "OpenAI anuncia el retiro de GPT-5.3-Codex, GPT-5.1, GPT-5.4-Nano, TTS y otros",
-      "date": "2026-10-03"
-    },
-    {
-      "url": "https://llamaindex.ai/blog/introducing-extract-v2-5",
-      "title": "LlamaIndex lanza Extract v2.5 para extracción de documentos",
-      "date": "2026-10-03"
-    },
-    {
-      "url": "https://github.blog/changelog/2026-10-01-github-copilot-can-now-interact-with-desktop-apps",
-      "title": "GitHub Copilot suma computer use en vista previa pública",
-      "date": "2026-10-03"
-    },
-    {
-      "url": "https://pewresearch.org/data-labs/2026/09/30/can-ai-stand-in-for-human-survey-takers-not-really",
-      "title": "Pew: los encuestados sintéticos con IA fallan 12 puntos en promedio",
-      "date": "2026-10-03"
-    },
-    {
       "url": "https://docs.perplexity.ai/docs/decisions/quickstart",
       "title": "Perplexity abre la Decisions API y publica pplx-decider-v1-27b",
       "date": "2026-10-04"
@@ -2489,6 +2459,36 @@
       "url": "https://labrujula24.com/notas/2026/12/30/la-ia-gano-terreno-en-la-argentina-el-impacto-en-2026-y-los-desafios-para-el-nuevo-ano-n537676",
       "title": "La IA ganó terreno en Argentina en 2026: 61% de trabajadores la usó y 41,6% de las pymes la aplica",
       "date": "2027-01-01"
+    },
+    {
+      "url": "https://ambito.com/tecnologia/el-gobierno-le-pidio-explicaciones-meta-las-restricciones-otras-ia-whatsapp-n6360438",
+      "title": "La autoridad de competencia argentina le pide explicaciones a Meta por bloquear asistentes de IA de terceros en WhatsApp",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://infobae.com/tecno/2027/01/01/hackearon-una-app-de-grabacion-con-ia-y-tardaron-16-dias-en-avisar-a-sus-clientes",
+      "title": "Plaud, grabadoras con IA, confirma acceso no autorizado a grabaciones y transcripciones y avisó 16 días después",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://infobae.com/tecno/2027/01/01/openai-meta-y-anthropic-contratan-auditores-externos-para-revisar-la-seguridad-de-sus-modelos-de-inteligencia-artificial",
+      "title": "OpenAI, Meta y Anthropic contratan auditores externos de seguridad por un acuerdo voluntario sin sanciones",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "title": "Experimento: Opus 5.6 agrega rastreo de usuarios en un CLI de código mucho más seguido que Opus 5",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.117.0-rc.1",
+      "title": "LiteLLM v1.117.0-rc.1: cambios que rompen el arranque y alias de Opus apuntando a 5.6",
+      "date": "2027-01-02"
+    },
+    {
+      "url": "https://river.ai/river-1-base",
+      "title": "River-1-Base: modelo base open-weight de 2,66T parámetros entrenado por un equipo de 4",
+      "date": "2027-01-02"
     }
   ]
 }
